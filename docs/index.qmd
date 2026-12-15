@@ -2,6 +2,11 @@
 
 *This book is in development. The chapter and appendix headings outline the planned material.*
 
+::: {.content-visible when-format="html"}
+[Read online](chapters/discovering-open-source.qmd){.btn .btn-primary}
+[Download PDF](open-source-journey.pdf){.btn .btn-outline-primary download=""}
+:::
+
 ::: {.content-visible when-format="typst"}
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 :::
