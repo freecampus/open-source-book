@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
 
-*This book is in development. The chapter and appendix headings outline the planned material.*
+*This book is in development. The chapters and appendices are currently outlines.*
 
 ::: {.content-visible when-format="html"}
 [Read online](chapters/discovering-open-source.qmd){.btn .btn-primary}
@@ -11,10 +11,94 @@
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 :::
 
+Imagine you and a friend have just recorded the first episode of a podcast.
+You edit the interview in an open source audio editor, save your work, and
+send her the file. A minute later, she writes back.
+
+> How do I play this on my phone?
+
+You open the file on your computer. It plays perfectly. You send it again.
+Same problem.
+
+Eventually, you find an answer in the editor’s community forum. **Save**
+keeps your project so you can edit it later. **Export** creates an audio file
+you can share. You export an MP3. A few minutes later, your friend writes
+back again.
+
+> Sounds great. Can we cut the part where your dog barks?
+
+A week later, someone in the forum asks the same question about playing a
+recording on a phone. You remember exactly which two words confused you.
+You explain the difference, link to the instructions, and ask whether they
+can play the recording now.
+
+You’ve just made your first contribution.
+
+It’s easy to overlook moments like that one.
+Using the editor gave you something valuable to share. You knew where a
+beginner might get stuck, and you knew which words would have helped you
+get past it. If the question keeps coming up, you may even know where to
+add a sentence to the editor’s getting-started guide.
+
 ## Who This Book Is For
 
-<!-- Include first-time contributors and Google Summer of Code candidates here only. -->
+We wrote this book for first-time contributors, including
+Google Summer of Code (GSoC) candidates. You might use a tool every day and
+know very little about the people who make it. You might be an experienced
+programmer joining a public project for the first time. You might still be
+looking for a project that interests you.
+
+Learning a skill, finding a mentor, and building a portfolio are all good
+reasons to begin. As you explore a project, take time to find out what the
+people there hope to accomplish, too. Where do your interests overlap?
+
+You can start without knowing how to program. If you can describe where you
+got stuck, translate a confusing instruction, or show a friend how to use a
+tool, you already have something to offer.
 
 ## What You Will Learn
 
+You’ll learn what makes software open source, how to choose a project,
+and where to find the people who use and maintain it.
+
+Suppose you want to add that sentence to the audio editor’s guide. How
+would you find out whether someone is already updating it? Where would you
+suggest the change? What if a reviewer thinks the instructions belong
+somewhere else?
+
+We’ll follow a change from the first question in a community forum to the
+conversation with the people who review it. Along the way, you’ll learn
+how to report a problem others can reproduce, what automated checks can
+tell you, and how to respond when someone disagrees with you.
+
+We’ll also look at what keeps a project going. Who decides which changes
+to accept? What does the license let you do with the software? How do
+people pay for the work, share responsibilities, and make room for new
+contributors?
+
 ## How to Use This Book
+
+Choose one piece of software you’d like to use for a real task. Keep it in
+mind as you read. If you’re new to open source, start with
+[Discovering Open Source](chapters/discovering-open-source.qmd).
+If you already have a project in mind,
+[Finding Your Place](chapters/finding-your-place.qmd) will help you explore it.
+
+Keep a few notes while you work. Write down what you wanted to do, what you
+tried, and the moment something surprised you. If you couldn’t get started,
+record the last step that made sense. That detail can be hard to remember
+once you know the answer.
+
+Your notes can stay private. You can read the whole book without opening
+an issue or submitting a change. When you do have something to share,
+look for an existing conversation first.
+
+Imagine a maintainer has already suggested a fix and is waiting to hear
+whether it worked. Trying it on your phone and reporting what happened
+could save them an evening of guesswork. A single reply can be enough.
+
+And if you’re wondering whether your answer in the audio editor’s forum
+made a difference, imagine coming back a month later. Someone else has asked
+how to share a recording. This time, there’s already a clear, friendly answer.
+
+You recognize the name. It’s the person you helped.
