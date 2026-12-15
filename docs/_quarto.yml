@@ -10,7 +10,7 @@ project:
 book:
   title: The Open Source Journey
   subtitle: Communities, Culture, and Contributions
-  author: FreeCampus contributors
+  author: Ivan Ogasawara
   output-file: open-source-journey
   downloads: [pdf]
   page-footer:
