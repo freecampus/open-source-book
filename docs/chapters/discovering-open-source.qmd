@@ -258,6 +258,26 @@ the **open source ecosystem**. You’ve traced a small part of it by
 following a single command from a library workshop to the tools behind
 the book you’re reading.
 
+### Two questions about sharing a change
+
+Suppose a city employee who helps the library writes a clearer example
+for Sugar’s documentation during work hours. She has two questions.
+
+*“Can I share this example as part of my job?”* Some cities, universities,
+and companies have an **Open Source Program Office (OSPO)**, a team that
+helps people use and contribute to open source projects. If her city has
+one, it can help her find out what she can share and how to credit the
+people who worked on it.
+
+*“Would this example help other people using Sugar?”* That’s a question
+for Sugar’s community. She can look for a discussion about profiles and
+explain where the library volunteers got stuck. The project’s maintainers
+might suggest adding one sentence to an existing example.
+
+The way a project assigns responsibilities and makes decisions is called
+**governance**. For a closer look at how projects and public institutions
+work together, see [Recommended Reading](../appendices/recommended-reading.qmd).
+
 ## Principles and Values
 
 Back at the library, you help six volunteers try the website guide. The

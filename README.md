@@ -3,9 +3,9 @@
 _Communities, Culture, and Contributions_
 
 FreeCampus is developing this book for first-time open source contributors. The
-[preface](docs/index.qmd) and
-[chapter 1](docs/chapters/discovering-open-source.qmd) are ready to read. The
-remaining chapters and appendices are outlines.
+[preface](docs/index.qmd), [chapter 1](docs/chapters/discovering-open-source.qmd),
+and the first [recommended readings](docs/appendices/recommended-reading.qmd)
+are ready to read. Chapters 2–12 and the other appendices are outlines.
 
 ## Preview the book
 
