@@ -30,6 +30,19 @@ For the full local checks, create the environment with
 `conda env create --file conda.yaml`, run `conda activate freecampus-course`,
 then run `poetry install` and `poetry run makim all.ci`.
 
+## Preview pull requests on Netlify
+
+Open the **Deploy Preview** check on a pull request to read the proposed changes
+online. The same preview URL updates after each successful build. The preview
+includes the PDF generated from that revision.
+
+For initial setup, connect `freecampus/open-source-book` to Netlify, use `main`
+as the production branch, and enable Deploy Previews for pull requests. Leave
+the base directory at the repository root. [netlify.toml](netlify.toml) installs
+Quarto and Poetry, runs the same `makim docs.build` task as CI, and publishes
+`docs/_site/`. Fork previews may need approval under the project's
+[untrusted deploys policy](https://docs.netlify.com/deploy/deploy-overview/#untrusted-deploys-policy).
+
 ## Publish to GitHub Pages
 
 The **Documentation** workflow builds the site and PDF on every pull request.

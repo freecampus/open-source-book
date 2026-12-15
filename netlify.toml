@@ -1,0 +1,22 @@
+[build.environment]
+PYTHON_VERSION = "3.13"
+
+[build]
+publish = "docs/_site"
+command = '''
+set -eu
+quarto_version=1.11.9
+quarto_sha256=9d037baa3b38ffac7217edca1d2e53760b0fab4d5749220740a32056e03a1530
+tools_dir=$(mktemp -d)
+archive="$tools_dir/quarto.tar.gz"
+curl -fsSL --retry 3 -o "$archive" \
+  "https://github.com/quarto-dev/quarto-cli/releases/download/v${quarto_version}/quarto-${quarto_version}-linux-amd64.tar.gz"
+echo "$quarto_sha256  $archive" | sha256sum --check
+tar -xzf "$archive" -C "$tools_dir"
+export PATH="$tools_dir/quarto-$quarto_version/bin:$PATH"
+quarto --version
+python -m pip install poetry==2.5.2
+poetry check --lock
+poetry install --no-interaction
+poetry run makim docs.build
+'''
