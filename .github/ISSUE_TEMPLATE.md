@@ -1,4 +1,4 @@
-- Course page or commit:
+- Book page or commit:
 - Operating system and browser:
 - Tool and version, if relevant:
 

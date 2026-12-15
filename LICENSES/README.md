@@ -8,5 +8,5 @@ The upstream portions retain their [BSD 3-Clause notice](BSD-3-Clause.txt).
 - `.github/ISSUE_TEMPLATE/` bug, documentation, and feature forms
 - `.github/PULL_REQUEST_TEMPLATE.md`
 
-The repository's [license](../LICENSE) applies to the template and example
-course materials, subject to the upstream notice above.
+The repository's [license](../LICENSE) applies to the book and its
+infrastructure, subject to the upstream notice above.

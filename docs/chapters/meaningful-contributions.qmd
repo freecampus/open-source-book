@@ -1,0 +1,19 @@
+# Making Meaningful Contributions
+
+## Ways to Contribute
+
+## Identifying a Real Need
+
+## Reporting Bugs
+
+## Proposing Improvements
+
+## Contributing Code
+
+## Testing and Reviewing Changes
+
+## The Cost of Maintenance
+
+## Using AI Responsibly
+
+## When to Contribute and When to Wait

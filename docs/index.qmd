@@ -1,16 +1,15 @@
----
-title: Reading Small Datasets
----
+# Preface {.unnumbered}
 
-Learn how to compare measurements recorded in different units and explain your
-conclusion using the original data.
-
-[Start the course](courses/reading-data/index.qmd)
-
-::: {.content-visible when-format="html"}
-[Download the course PDF](/downloads/course.pdf)
-:::
+*This book is in development. The chapter and appendix headings outline the planned material.*
 
 ::: {.content-visible when-format="typst"}
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 :::
+
+## Who This Book Is For
+
+<!-- Include first-time contributors and Google Summer of Code candidates here only. -->
+
+## What You Will Learn
+
+## How to Use This Book

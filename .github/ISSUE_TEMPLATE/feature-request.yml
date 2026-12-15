@@ -1,13 +1,13 @@
 ---
 name: Feature Request
-description: Suggest a course, documentation, tooling, or package improvement
+description: Suggest a book, documentation, tooling, or package improvement
 labels: ["enhancement", "needs-triage"]
 
 body:
   - type: markdown
     attributes:
       value: >
-        Thank you for suggesting an improvement for this FreeCampus course.
+        Thank you for suggesting an improvement for this FreeCampus book.
 
   - type: textarea
     attributes:
@@ -21,10 +21,9 @@ body:
       label: Area
       description: Which part of the project would this improve?
       options:
-        - Beginner course content
-        - Exercises or quizzes
-        - Debugging material
-        - Course topics or learning paths
+        - Chapter content
+        - Appendices and references
+        - Book organization
         - Documentation website
         - Python helper package
         - CI / developer tooling
