@@ -1,13 +1,13 @@
 ---
 name: Bug Report
-description: Report a problem with the course, package, docs, or tooling
+description: Report a problem with the book, package, docs, or tooling
 labels: ["bug", "needs-triage"]
 
 body:
   - type: markdown
     attributes:
       value: >
-        Thank you for reporting a problem in this FreeCampus course.
+        Thank you for reporting a problem in this FreeCampus book.
 
         Check the Issues tab for a similar report before opening a new one.
 
@@ -23,7 +23,7 @@ body:
       label: Area
       description: Which part of the project is affected?
       options:
-        - Course lesson or exercise
+        - Book chapter or appendix
         - Documentation website
         - Python package code
         - Installation or environment setup
@@ -38,9 +38,9 @@ body:
       description: Provide your operating system, Python version, and tool used.
       render: console
       placeholder: |
-        OS: Ubuntu 24.04 / macOS / Windows / Colab
+        OS: Ubuntu 24.04 / macOS / Windows
         Python: 3.13
-        Tool: Colab / VS Code / Jupyter / terminal
+        Tool: Browser / PDF reader / Quarto / terminal
     validations:
       required: true
 

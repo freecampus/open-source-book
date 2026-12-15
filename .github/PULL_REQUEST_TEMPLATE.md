@@ -6,7 +6,7 @@
 
 ## Type of change
 
-- [ ] Course lesson or exercise update
+- [ ] Book chapter or appendix update
 - [ ] Documentation website update
 - [ ] Python package change
 - [ ] CI / developer tooling change
@@ -21,7 +21,7 @@
 - [ ] `makim tests.unit`
 - [ ] `makim package.build`
 - [ ] `makim docs.build`
-- [ ] Manual lesson review, if content changed
+- [ ] Manual book review, if content changed
 
 ## Pull Request checklist
 

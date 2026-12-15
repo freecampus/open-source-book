@@ -1,4 +1,4 @@
-"""Verify that the published course PDF opens and contains readable text."""
+"""Verify that the book PDF opens and contains readable text."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
-PDF = Path("docs/downloads/course.pdf")
+PDF = Path("docs/_site/open-source-journey.pdf")
 
 
 def main() -> None:

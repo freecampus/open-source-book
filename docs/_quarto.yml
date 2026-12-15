@@ -1,46 +1,46 @@
 project:
-  type: website
+  type: book
   output-dir: _site
-  render:
-    - "**/*.qmd"
-    - "!_includes/**"
-    - "!_templates/**"
-  resources:
-    - downloads/course.pdf
-    - notebooks/**/*.ipynb
 
-freecampus:
-  schema-version: 1
-  kind: course
-
-website:
-  title: Reading Small Datasets
-  page-navigation: true
-  sidebar:
-    style: docked
-    search: true
-    contents:
-      - href: index.qmd
-        text: Start here
-      - href: courses/reading-data/index.qmd
-        text: Course overview
-      - section: Compare measurements
-        contents:
-          - href: courses/reading-data/milestones/compare-measurements/index.qmd
-            text: Milestone overview
-          - section: Work with consistent units
-            contents:
-              - href: courses/reading-data/milestones/compare-measurements/units/consistent-units/index.qmd
-                text: Unit overview
-              - courses/reading-data/milestones/compare-measurements/units/consistent-units/convert-measurements.qmd
-              - href: courses/reading-data/milestones/compare-measurements/units/consistent-units/challenge.qmd
-                text: Unit challenge
-          - href: courses/reading-data/milestones/compare-measurements/challenge.qmd
-            text: Milestone challenge
+book:
+  title: The Open Source Journey
+  subtitle: Communities, Culture, and Contributions
+  author: FreeCampus contributors
+  output-file: open-source-journey
+  downloads: [pdf]
   page-footer:
     center: "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+  chapters:
+    - index.qmd
+    - chapters/discovering-open-source.qmd
+    - chapters/finding-your-place.qmd
+    - chapters/the-human-side.qmd
+    - chapters/communication-and-collaboration.qmd
+    - chapters/tools-and-workflows.qmd
+    - chapters/meaningful-contributions.qmd
+    - chapters/documentation-and-knowledge-sharing.qmd
+    - chapters/licenses-and-responsibilities.qmd
+    - chapters/healthy-communities.qmd
+    - chapters/governance-and-organizations.qmd
+    - chapters/economics-of-open-source.qmd
+    - chapters/growing-through-open-source.qmd
+  appendices:
+    - appendices/glossary.qmd
+    - appendices/contribution-checklist.qmd
+    - appendices/experience-report.qmd
+    - appendices/bug-report.qmd
+    - appendices/pull-request.qmd
+    - appendices/recommended-reading.qmd
+    - appendices/resources.qmd
+    - appendices/bibliography.qmd
 
-format: html
+format:
+  html:
+    toc: true
+  typst:
+    toc: true
+    toc-depth: 1
+    papersize: a4
 
 execute:
   enabled: false

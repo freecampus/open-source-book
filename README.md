@@ -1,75 +1,33 @@
-# FreeCampus Course Template
+# The Open Source Journey
 
-A Quarto starter for a FreeCampus Community Course, based on
-[FreeCampus Python](https://github.com/freecampus/python). It includes an
-[example course on reading data](docs/courses/reading-data/index.qmd) with a
-lesson, unit challenge, milestone challenge, practice notebook, and PDF edition.
+_Communities, Culture, and Contributions_
 
-## Preview the course
+FreeCampus is developing this book for first-time open source contributors. The
+outline includes a preface, 12 chapters, and eight appendices. Chapter text will
+follow in later contributions.
 
-Install [Conda](https://docs.conda.io/) and create the authoring environment. On
-Windows, use WSL for the Bash-based tasks.
+## Preview the book
+
+With [Quarto](https://quarto.org/) 1.11.9 installed, run the following command
+from the repository root.
 
 ```sh
-conda env create --file conda.yaml
-conda activate freecampus-course
-poetry install
-poetry run makim docs.preview
+quarto preview docs --to html
 ```
 
-Run `poetry run makim docs.build` to build the site in `docs/_site/` without
-starting the preview server. Authors who manage their own environment can
-install Python 3.10–3.13, Poetry 2.5.2, Node.js 22 or later, Bash, and Quarto
-1.11.9 instead of creating the Conda environment.
+To build both editions, run `quarto render docs --to all`. Open
+`docs/_site/index.html` or `docs/_site/open-source-journey.pdf`.
 
-## Adapt the example
+## Work on the outline
 
-1. Create a repository from this template or copy the files into a new
-   repository. Update the learner home, the site and book titles, and your
-   course audience, prerequisites, and outcomes.
-2. Under `docs/courses/<course-id>/`, give the course, each milestone, and each
-   unit an `index.qmd`. Put lessons directly in each unit folder. Give every
-   unit and milestone a `challenge.qmd`.
-3. Use lowercase kebab-case for folder and lesson names. Update page links, the
-   sidebar in `docs/_quarto.yml`, and the reading order in
-   `docs/_quarto-book.yml` when you rename or add pages.
-4. Give learners a concrete example, a chance to practice, and a way to check
-   their results. Use the [lesson](docs/_templates/lesson.qmd),
-   [unit challenge](docs/_templates/unit-challenge.qmd), and
-   [milestone challenge](docs/_templates/milestone-challenge.qmd) authoring
-   templates. Community courses and their challenges are ungraded.
-5. Keep `freecampus.kind: course` for a single course. For a journey, add a
-   second complete course, set `freecampus.kind: journey`, and update the home
-   page, sidebar, and book order. Keep `freecampus.schema-version: 1`.
+The [preface](docs/index.qmd), [chapters](docs/chapters/), and
+[appendices](docs/appendices/) are Quarto Markdown files. Both editions follow
+the [same reading order](docs/_quarto.yml). Edit the existing file for each
+chapter and let Quarto generate the numbering.
 
-Use the [Course Author Guide](https://freecampus.org/course-author-guide/) and
-[Lesson Editorial Guidelines](https://freecampus.org/lesson-editorial-guidelines/)
-when writing material.
-
-## Course downloads
-
-To generate a Colab-compatible practice notebook, set a unique
-`colab_notebook: notebooks/<path>.ipynb` in a lesson's front matter. Use
-runnable Quarto Python fences (`{python}`) and follow the example lesson's
-pattern for including `docs/_includes/colab-link.qmd`. Use
-`poetry run makim docs.site` to render the website and build the opted-in
-notebooks. Learners can download them and open them in Colab or Jupyter.
-
-The `poetry run makim docs.pdf` task renders the same QMD files using the Typst
-book profile and checks the resulting download. Keep the book order aligned with
-the course sequence.
-
-## Contributor checks
-
-Run `poetry run makim all.ci` for pre-commit, Prettier, Ruff, mypy, pytest, the
-optional Python package build, and the website and downloads. Install the Git
-hooks with `poetry run pre-commit install`. See the
-[structure checker troubleshooting guide](https://github.com/freecampus/freecampus-course-check/blob/main/TROUBLESHOOTING.md)
-for course structure errors.
-
-If you build a package for your course, rename the project and sample module in
-`pyproject.toml`, `src/course_template/`, and the package test, then run
-`poetry lock`. The Release workflow leaves package publishing disabled.
+For the full local checks, create the environment with
+`conda env create --file conda.yaml`, run `conda activate freecampus-course`,
+then run `poetry install` and `poetry run makim all.ci`.
 
 ## Publish to GitHub Pages
 
@@ -80,7 +38,6 @@ pushes to `main`, set the Actions repository variable `PUBLISH_COURSE_SITE` to
 
 ## License
 
-The template and example course are licensed under
+The book is licensed under
 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE).
-See [upstream notices](LICENSES/README.md) for infrastructure adapted from
-FreeCampus Python.
+See the [upstream notices](LICENSES/README.md) for the project infrastructure.

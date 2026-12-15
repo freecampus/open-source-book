@@ -17,35 +17,27 @@ groups:
         help: Clean generated site, book, package, and lint/test caches
         run: |
           rm -rf docs/_site docs/_book docs/.quarto docs/notebooks build dist
-          rm -f docs/downloads/course.pdf
           rm -rf .mypy_cache .pytest_cache .ruff_cache
 
   docs:
     tasks:
       build:
-        help: Build the site, notebooks, and downloadable PDF
-        hooks:
-          pre-run:
-            - task: docs.pdf
-            - task: docs.site
-
-      site:
-        help: Render the website and generate practice notebooks
-        run: quarto render docs
-        hooks:
-          pre-run:
-            - task: docs.notebooks
-
-      notebooks:
-        help: Generate practice notebooks from lesson sources
-        run: python scripts/build_colab_notebooks.py
-
-      pdf:
-        help: Build and verify the downloadable PDF
+        help: Render the HTML and PDF book and check the PDF
         run: |
           set -e
-          python scripts/build_course_pdf.py
-          python scripts/verify_course_pdf.py
+          quarto render docs --to all
+          python scripts/verify_book_pdf.py
+
+      site:
+        help: Render the HTML book
+        run: quarto render docs --to html
+
+      pdf:
+        help: Build and verify the printable book
+        run: |
+          set -e
+          quarto render docs --to typst
+          python scripts/verify_book_pdf.py
 
       render:
         help: Alias for docs.build
@@ -54,7 +46,7 @@ groups:
             - task: docs.build
 
       preview:
-        help: Build course downloads and preview the Quarto site
+        help: Build and preview the book
         hooks:
           pre-run:
             - task: docs.build
