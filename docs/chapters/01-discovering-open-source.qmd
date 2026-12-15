@@ -1,170 +1,135 @@
 # Discovering Open Source
 
-On the library’s history walk, Ana showed you where to find the old
-cinema ticket window at the bakery. A few days later, you take the
-same route on your own. This time you’re following the guide on your
-phone. It tells you the bakery used to be a cinema, but it leaves out
-the part you liked best.
+Suppose an app you use every day is available in six languages. Yours
+isn’t one of them. You’d like to translate the menus so your friends
+can use it too.
 
-You send Ana a suggestion for the next edition.
+Can you make a version in your language and share it with them? How
+would you get your translation into the next release so everyone could
+choose it?
 
-> Look behind the newspaper rack, just to the left of the bakery door.
-> Can you spot the little brass grille where the cashier sold tickets?
-
-Ana adds the clue to the guide. She makes the web pages, then starts a
-separate job to make the PDF. She can see how easy it was for the last
-volunteer to miss that second step. She asks the group a question.
-
-“We already write each clue once. Could we make both editions in one go?”
-
-The library and its history walk are fictional. The book you’re
-reading offers a real answer to Ana’s question. We use a tool called
-[Makim](https://github.com/sciops-org/makim) to save the steps for
-preparing both editions and run them with one command.
-
-Makim is open source. What does that let Ana and the other volunteers
-do with it?
+For the first question, look at the software’s **license**. For the
+second, get to know the **community** that looks after the project.
+You can have permission to change a program and still need to persuade
+other people that your change belongs in the version they maintain.
 
 ## What Is Open Source?
 
-**Open source software** gives people the right to use the software for any
-purpose, study how it works, change it, and share copies of the original or
-modified program. To understand how that works in practice, look for two things
-that come with the version you plan to use.
+**Open source software** gives you the freedom to use the program for
+any purpose, study how it works, change it, and share the original or
+a modified version under the terms of its license.
 
-The first is its **source code**, the form of the program that developers
-work with when they make changes. Think about how Ana added the clue.
-She edited the manuscript that both editions come from. In much the same
-way, someone who wants to change how Makim works would start with its
-source code.
+Two things make those freedoms practical.
 
-The second is its **license**. A software license tells you what the copyright
-holders allow you to do with their work and what conditions apply. For example,
-when you share copies, you may need to keep copyright notices intact or
-provide the corresponding source code to the people receiving the software.
+The **source code** is the form of a program that developers work with
+when they make changes. If you’re translating an app, you might find a
+file containing the words on its buttons and menus. Editing that file
+lets you change what people see when the team prepares a new version
+of the app.
+
+The **license** sets out the permissions the copyright holders give
+you and the conditions you need to follow. For example, when you share
+a modified program, you may need to preserve notices or provide the
+corresponding source code to the people who receive it.
+
+### What makes a license open source?
 
 The Open Source Initiative (OSI) maintains the
 [Open Source Definition](https://opensource.org/osd). Its ten criteria
-explain what a license must allow to qualify as open source. One useful
-example is the rule against restricting how people put the software to work.
-If a license lets a library use a tool but forbids a business from using
-it, the license fails that test, even if anyone can read every line of
-code. You may see the term *source available* used for
-software whose code you can inspect but whose terms restrict what you
-can do with it.
+cover questions such as who may use a program, what they may use it for,
+and whether they may distribute modified versions.
 
-### One command, two editions
+Imagine a license that lets anyone read the code, change it, and share
+copies, but limits use to education and research. A student could use
+the program in class. A shop owner couldn’t use it to manage inventory.
+That restriction fails the sixth criterion of the definition, which
+protects the freedom to use the software in any field of work.
 
-To make this book, we use a program called **Quarto**. It turns the
-manuscript into web pages and a PDF. Then we run a small program that
-checks whether the PDF opens and contains text. Preparing files for
-readers this way is called a **build**.
+You may see the term *source available* applied to software whose code
+you can inspect but whose terms restrict how you may use or share it.
+Read the actual terms before deciding what you can do.
 
-We want anyone on the team to be able to repeat those steps in the
-right order. That’s where Makim comes in. It’s a **task runner**.
-We write down the steps in a file, give the task a name, and ask Makim
-to carry it out. On a computer set up to work on this book, one command
-runs the whole task.
+### How to check what you can share
 
-```bash
-makim docs.build
-```
+A **repository** is where a project keeps its files and the history of
+changes to them. Many projects keep the license in a file called
+`LICENSE` or `COPYING`. A `README` often introduces the project and
+points to the relevant terms. Look for the license that covers the
+version and files you want to use.
 
-You can follow along on a phone. There’s nothing to install.
-Open [this book’s task file](https://github.com/freecampus/open-source-book/blob/6341912b9b86b2106fb47140a0916649ce6e7f73/.makim.yaml#L22-L33).
-It’s called `.makim.yaml`. Find the group named `docs` and look for
-the task named `build` inside it. Those two names give us `docs.build`.
+Take the [BSD 3-Clause License](https://opensource.org/license/bsd-3-clause)
+as an example. Its three conditions cover different ways you might
+share or promote a program.
 
-The lines labeled `help` explain when to use each task.
+- When sharing source code, keep the copyright notice, license
+  conditions, and disclaimer with it.
+- When sharing a compiled program, include those items in the
+  accompanying documentation or other materials.
+- Get specific written permission before using the copyright holder’s
+  or contributors’ names to promote a product derived from the software.
 
-- **`docs.build`** makes both editions and checks the PDF. It’s the
-  one to choose when you’re getting a new edition ready for readers.
-- **`docs.site`** makes just the web pages. It’s handy when you want
-  to see how a paragraph looks in a browser.
+The [OSI’s list of approved licenses](https://opensource.org/licenses)
+is a useful place to look up a license by name. Other licenses have
+different conditions.
 
-If you’re curious, look under `run` in the `build` task. You can spot
-the line that calls Quarto and the one that runs the
-[PDF check](https://github.com/freecampus/open-source-book/blob/6341912b9b86b2106fb47140a0916649ce6e7f73/scripts/verify_book_pdf.py#L12-L17).
-
-At the library, Ana and a volunteer put the two commands they already
-use for the guide into a single task. They call it `docs.build` too.
-Now, when the next volunteer runs `makim docs.build` in the guide’s
-project folder, Makim reads the library’s instructions and runs both
-commands in order.
-
-The volunteer still needs to publish the files and check what readers
-actually get. A PDF can open perfectly and still send everyone to the
-wrong meeting place.
-
-### What can the library share?
-
-Suppose a neighboring library wants to try Makim too. Can Ana give
-them a copy? Could the two libraries adapt it together? Here’s how
-you can find out in a browser.
-
-1. Open [Makim’s repository](https://github.com/sciops-org/makim).
-   A **repository** stores a project’s files and their history. The
-   `README.md` file introduces the tool and shows how to use it.
-2. Find the [Makim license](https://github.com/sciops-org/makim/blob/48e09d4d57f69b7247531460b31d82aa58fecf20/LICENSE).
-   The link opens a snapshot of the file so we can read the same version
-   together. Look for the name at the top and the three numbered conditions.
-3. Compare them with the OSI’s entry for the
-   [BSD 3-Clause License](https://opensource.org/license/bsd-3-clause).
-   You can use the [OSI’s license list](https://opensource.org/licenses)
-   to look up other projects’ licenses in the same way.
-
-Yes, Ana can share Makim, including a version her team has changed.
-If she shares the source code, she must keep the copyright notice,
-conditions, and disclaimer with it. If she distributes a compiled
-version, she must reproduce those items in the accompanying documentation
-or other materials. The third condition concerns endorsement. She needs specific
-written permission to use the names of the copyright holder or contributors
-to promote a product derived from the software.
-
-Now imagine Ana wants to translate this chapter for the volunteers.
-Which license should she read?
-
-Look at the license on **this book**. It’s
-[Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-She can share her translation with appropriate credit, a link to the
-license, and a note describing her changes. She can meet the ShareAlike
+The material you’re sharing matters, too. A project can use one license
+for its code and another for its handbook. For example, the text of
+this book uses [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+If you publish a translation, give appropriate credit, link to the
+license, and describe your changes. You can meet the ShareAlike
 condition by releasing the translation under the same license.
 
-Makim helps produce the book. The people who wrote the book chose the
-terms for sharing their text. It’s worth getting into the habit of asking
-*which work am I about to share?* before you look for a license.
+### How does a change reach other users?
+
+An open source license lets you share your version under its terms.
+The people responsible for the original project decide what goes into
+their next **release**, a version they make available to users.
+
+Think about the translation. Someone may already be coordinating work
+in your language. The team might have a list of preferred terms or a
+way to check that translated labels fit on small screens. Finding that
+out early could save you hours and give you someone to work with.
+
+A good place to look is the contribution guide, often called
+`CONTRIBUTING`. It may tell you where to ask questions, how to propose
+a change, and who can review it. If the guide leaves you unsure where
+to begin, you might ask a question like this.
+
+> I use the app in English and would like to help translate it into
+> Portuguese. I found the list of supported languages. Is anyone
+> already working on Portuguese? I’d be glad to help review a draft.
 
 ## A Brief History of Open Source
 
-People shared software long before anyone called it open source. What
-changed over time was how people made sure the next person could keep
-sharing it.
+People shared software long before the term *open source* came into
+use. One of the hardest problems was how to make sure the next person
+could keep sharing it.
 
 ### Building a system people could share
 
 In 1983, Richard Stallman [announced the GNU Project](https://www.fsf.org/news/fsf-celebrates-forty-years-of-gnu-with-a-hackday-for-families-hackers-and-hackers-to-be).
-The goal was to build a complete operating system that its users would be
-free to study, change, and share. The Free Software Foundation (FSF),
+The goal was to build a complete operating system that its users would
+be free to study, change, and share. The Free Software Foundation (FSF),
 founded in 1985, helped support this work.
 
-An operating system brings together many programs. One essential piece is
-the **kernel**, which manages resources such as memory and gives programs
-access to hardware. In 1991, Linus Torvalds began developing a kernel
-called Linux. People combined Linux with tools from GNU and other projects
-to assemble systems they could use and pass on to others.
+An operating system brings together many programs. One essential piece
+is the **kernel**, which manages resources such as memory and gives
+programs access to hardware. In 1991, Linus Torvalds began developing
+a kernel called Linux. People combined Linux with tools from GNU and
+other projects to assemble operating systems they could use and share.
 
-There’s a revealing detail in a [1998 interview with Torvalds](https://www.ibiblio.org/pub/linux/docs/LDP/linuxfocus/English/March1998/article27.html).
-The early Linux license restricted commercial distribution. In 1992,
-Torvalds switched to the GNU General Public License (GPL). Imagine trying
-to get software to a library with poor internet access. A local business
-could now sell a disc containing the software and charge for preparing and
-delivering it. The library kept the right to share copies under the GPL.
+In a [1998 interview](https://www.ibiblio.org/pub/linux/docs/LDP/linuxfocus/English/March1998/article27.html),
+Torvalds recalled that the early Linux license restricted commercial
+distribution. In 1992, he switched to the GNU General Public License
+(GPL). That choice mattered to anyone who needed help getting a copy.
+For instance, a local business could sell discs containing the software.
+Customers could pass copies on to others under the GPL.
 
 ### Giving a shared practice a name
 
-The people building Debian faced a practical problem. They were assembling
-an operating system from software written by many different groups. How
-could they decide which programs belonged in it?
+The people building Debian faced a practical problem. They were
+assembling an operating system from software written by many different
+groups. How could they decide which programs belonged in it?
 
 In 1997, the Debian community adopted its
 [Social Contract and Debian Free Software Guidelines](https://www.debian.org/social_contract).
@@ -172,232 +137,244 @@ The contract set out commitments to users and the wider community. The
 guidelines gave contributors a common way to evaluate the terms of each
 program they wanted to include.
 
-In February 1998, after Netscape announced plans to release the code for its
-browser, a group met to discuss how to explain the benefits of developing
-software openly. Christine Peterson suggested the term *open source*.
-Later that month, Bruce Perens and Eric Raymond founded the Open Source
-Initiative.
+In February 1998, after Netscape announced plans to release the source
+code for its browser, a group met to discuss how to explain the benefits
+of developing software openly. Christine Peterson suggested the term
+*open source*. Later that month, Bruce Perens and Eric Raymond founded
+the Open Source Initiative.
 
 As the [OSI’s account of its beginnings](https://opensource.org/about/history-of-the-open-source-initiative)
-explains, the first Open Source Definition grew out of Debian’s guidelines.
-A group of people had written down how they made a difficult decision.
-Other communities could now use their work to make similar decisions.
+explains, the first Open Source Definition grew out of Debian’s
+guidelines. A community had written down how it made a difficult
+decision. Other communities could now use that work to make similar
+decisions.
 
 ## Free Software and Open Source
 
-You may hear two people recommend Makim. One calls it *free
-software*. The other calls it *open source*. They might agree on everything
-you can do with it and still care deeply about which words they use.
+Two people can recommend the same program and describe it differently.
+One calls it *free software*. The other calls it *open source*. They
+may agree on everything you can do with it and still care deeply about
+which words they use.
 
-In the free software movement, *free* refers to the freedom of the person
-using the program. The FSF describes
-[four essential freedoms](https://static.fsf.org/nosvn/posters/handout-four-freedoms.pdf).
-Here’s what they could mean at the library.
+In the free software movement, *free* refers to the freedom of the
+person using the program. The FSF describes
+[four essential freedoms](https://static.fsf.org/nosvn/posters/handout-four-freedoms.pdf),
+numbered from zero.
 
-- **Freedom 0.** You can run Makim for any purpose, from preparing the
-  library’s walking guide to building a website for a paying client.
-- **Freedom 1.** You can study how Makim reads a task file and change
-  the program to handle a feature your team needs.
-- **Freedom 2.** You can give another library a copy of Makim.
-- **Freedom 3.** You can share your modified version so other libraries
-  can use the new feature too.
+- **Freedom 0.** Run the program for any purpose.
+- **Freedom 1.** Study how the program works and adapt it to your needs.
+- **Freedom 2.** Give other people copies of the original program.
+- **Freedom 3.** Share your modified versions so others can benefit
+  from your changes.
 
-For free software advocates, these freedoms matter because people should
-have control over the software they depend on. Even if you never learn to
-program, you can ask someone you trust to study the code or make a change
-for you.
+Access to the source code makes freedoms 1 and 3 possible. Even if
+you never learn to program, you can ask someone you trust to study
+the code or make a change for you.
 
-Advocates of the term *open source* have often emphasized what people can
-accomplish by working together. For example, volunteers at several libraries
-could compare their experiences, test the same change on different websites,
-and share the cost of improving it.
+For free software advocates, having that control is an ethical concern.
+People should be able to decide what the software they depend on does
+on their behalf. Advocates of the term *open source* have often
+emphasized the practical benefits of working together, such as sharing
+the cost of improvements and learning from people who use the program
+in different settings.
 
-These perspectives overlap. A librarian might care equally about the right
-to adapt a tool and the practical benefits of sharing that work. The
-[OSI’s discussion of the two terms](https://opensource.org/faq) gives
-some background on why people choose different language. You’ll also see
+These concerns often go together. A school might want the freedom to
+adapt a program to its students’ needs. Several schools working together
+might be able to afford a translation that none could fund alone.
+
+The [OSI’s discussion of the two terms](https://opensource.org/faq)
+explains why people choose different language. You’ll also encounter
 **FOSS** (free and open source software) and **FLOSS** (free/libre and
-open source software). The word *libre* makes the sense of freedom explicit.
+open source software). The word *libre* makes the sense of freedom
+explicit.
 
 ## The Open Source Ecosystem
 
-### Who decides what `docs.build` does?
+A person using an app may depend on the work of hundreds of people
+they’ll never meet. The relationships among those people, the projects
+they work on, and the organizations that support them form the **open
+source ecosystem**.
 
-Imagine you’re helping another project with its documentation. You
-recognize `makim docs.build` in the instructions. Can you promise the
-team a PDF?
+### How projects depend on one another
 
-Take a look at [Sugar](https://github.com/sciops-org/sugar), a project
-in the same [SciOps organization](https://github.com/sciops-org) as
-Makim. Sugar helps developers manage **containers**, environments that
-let them run programs together with the software those programs need.
+Consider a calendar app that shows the time of a meeting in another
+country. Its developers might use a separate collection of code, called
+a **library**, to handle time zones. The app depends on that library
+to do part of its work. Software a project relies on is called a
+**dependency**.
 
-Open [Sugar’s task file](https://github.com/sciops-org/sugar/blob/dec4aa8c93db65a349b8bdd03d24bcdeafe5b283/.makim.yaml#L23-L28)
-and find `build` under `docs`. The line that starts with `run` calls
-**MkDocs**, which builds a documentation website. There’s no step here
-to make a PDF.
+If a country changes the date when its clocks go forward, several
+apps might start showing the wrong meeting time. A correction to the
+shared library could help all of them once they adopt the update.
 
-The name `docs.build` was familiar because two teams chose it for a
-similar job. Each team decides what that job involves. If you wanted a
-PDF of Sugar’s documentation, a good place to start would be a
-conversation with Sugar’s users about how they read the documentation
-offline. They might already have a solution you could try.
+You might hear the calendar developers refer to the library as
+**upstream**. From the library team’s perspective, the calendar app
+is a **downstream** user. The same project can be upstream of one
+project and downstream of another.
 
-### The people behind the tools
+Where would you report a meeting time that looks wrong? Start with
+the app you used. You can give its team the date, the two time zones,
+and the time you expected to see. The developers can investigate
+whether the problem is in the app, the library, or the data it uses.
+You can be precise about what happened while leaving the cause open.
 
-Sugar’s contributors use Makim to build their documentation. Makim’s
-contributors also use Sugar. In one of
-[Makim’s automated tests](https://github.com/sciops-org/makim/blob/48e09d4d57f69b7247531460b31d82aa58fecf20/tests/smoke/.makim-sugar.yaml),
-Sugar starts the services the test needs and runs a command inside a
-container. The people developing each tool are users of the other.
+### Who looks after a project?
 
-Sharing the work of building, testing, and running software is part
-of a practice called **DevOps**. A shared task file gives the people
-who write the software and the people who keep it running a way to
-repeat the same steps and suggest improvements.
+A **user** relies on the software to get something done. A
+**contributor** helps the project in some way. A **maintainer** takes
+ongoing responsibility for part or all of the project. These roles
+overlap. A maintainer of the calendar app might be a first-time
+contributor to the time zone library.
 
-The acknowledgments in the
-[Makim README](https://github.com/sciops-org/makim#support--acknowledgments)
-and the [Sugar README](https://github.com/sciops-org/sugar#support--acknowledgments)
-credit contributors, describe SciStitch’s role in
-development and maintenance, and recognize institutional support from
-Open Science Labs. They also explain how financial contributions can
-support testing, documentation, and ongoing care.
+Much of the work happens between releases. Someone reads incoming
+reports, checks which ones describe the same problem, helps people
+test a fix, and explains the change in language users can understand.
+Some people do this work as volunteers. Others do it as part of a
+paid job.
 
-These connections between users, projects, and organizations form
-part of the **open source ecosystem**. You can start exploring it
-with a simple question about a project you use. What do the people
-who make it depend on to do their work?
+**Governance** describes how a project assigns responsibility and makes
+decisions. One project may trust a single maintainer to decide what to
+release. Another may ask a group to discuss proposals in public and
+vote when they disagree. GitHub’s *Open Source Guides* explores these
+choices in [Leadership and Governance](https://opensource.guide/leadership-and-governance/).
 
-### Two decisions about sharing a change
+To see how a community works in practice, read a recent proposal and
+the discussion that followed. Look for who asked questions, how the
+group handled objections, and where someone recorded the decision.
 
-Ana has written a short explanation of how the library volunteers set
-up their first task. She thinks it might help other people learning
-Makim.
+### How organizations participate
 
-Since she wrote it as part of her job at the city library, she asks
-who can give her permission to share it. Some public institutions,
-universities, and companies have an **Open Source Program Office
-(OSPO)**. This team helps staff use and contribute to open source
-projects. If Ana’s city has one, it can help her find out what she
-can share and whom to credit.
+Companies, universities, and public institutions use open source
+software. They can support the projects they depend on by funding
+maintenance, giving employees time to contribute, or sharing tools
+they developed for their own use.
 
-There’s a second decision. Would a story about a walking guide make
-Makim’s introduction easier to follow? Ana can ask in the project’s
-public discussion space. A **maintainer**, someone who takes ongoing
-responsibility for a project, might invite her to try the example
-with a newcomer and report where they get stuck.
+Some organizations have an **Open Source Program Office (OSPO)**, a
+team that helps people use and contribute to open source software.
+Suppose you’ve fixed a problem as part of your job and want to share
+the change. Your organization’s OSPO can help you understand its
+policies. The project’s maintainers can tell you how they review
+proposed fixes.
 
-How a project assigns responsibilities and makes decisions is called
-**governance**. For examples from open source projects and public
-institutions, see [Recommended Reading](../appendices/recommended-reading.qmd).
+The TODO Group’s [*OSPO Book*](https://ospobook.todogroup.org/) describes
+how these offices work. [Recommended Reading](../appendices/recommended-reading.qmd)
+also explores cooperation across public institutions, including open
+source work at the United Nations.
 
 ## Principles and Values
 
-A month later, you get a message from Ana.
+The license tells you what freedoms you have. The experience of joining
+a community depends on how people treat one another. A few habits make
+a difference on both sides of a conversation.
 
-> We’ve just made both editions of next month’s guide. Could you try
-> the bakery stop again using the PDF on your phone? You spotted
-> something we missed last time.
+### Use the project and listen first
 
-The volunteers have used their new Makim task. The PDF opens, and both
-versions say “courtyard.”
+Trying to accomplish something gives you a way to judge whether a
+change would help. Reading earlier discussions gives you a chance to
+learn why things work the way they do.
 
-You scroll down to the bakery stop. “Look behind the newspaper rack.”
-The bakery replaced it with a bench last week.
+Imagine you want to add a shortcut for a common action. A search turns
+up an earlier attempt. People using a different keyboard layout found
+that the shortcut prevented them from typing a letter they needed.
+Suddenly you have a more useful design question. How could people
+choose a shortcut that works on their own keyboards?
 
-The clue you suggested is now wrong in both editions.
+### Make your observations easy to check
 
-**Start with what you know.** You walked past the bakery yesterday and
-saw the bench. You can still see the ticket window from the pavement.
-You have no idea how long the bench will be there.
+Suppose someone has already reported a problem saving a document.
+You try the steps they described and notice a detail. Here’s a reply
+you could add to the existing discussion.
 
-**Look for work already in progress.** Before starting a new discussion,
-you check the volunteers’ notes on the bakery. Someone has already
-asked for directions that will work even when the shop is closed.
-That’s a good place to offer what you’ve learned.
+> I tried this twice with the same document. If I save it before
+> closing the app, my changes are there when I reopen it. If I close
+> the app and choose Save when it asks, the last paragraph is missing.
+> I’m using version 2.1 on Windows 11.
 
-**Make it easy for others to help.** You go back to the bakery with a
-friend who has never taken the walk. You read her a new version of the
-clue. Later, you reply in the discussion.
+This reply gives the next person two cases to compare. It also keeps
+the evidence in one place. If another contributor suggests a fix,
+trying both cases again and sharing the result can be just as useful.
 
-> The newspaper rack is gone. I tried this clue with a friend who’d
-> never seen the ticket window.
->
-> “Stand on the pavement facing the bakery. Look just to the left of
-> the door for a little brass grille.”
->
-> She spotted it straight away. Could someone try those directions
-> after the bakery closes?
+### Respect the time a change takes
 
-**Follow up.** Another volunteer visits that evening and discovers
-that a metal shutter covers the grille at closing time. You thank him
-and agree to add “during opening hours” to the clue. Once the team
-publishes the update, you open the public page and download a fresh
-copy of the PDF to check that readers can find the new wording in both.
+A change that takes you ten minutes to write may take someone else
+an afternoon to check. A reviewer might need to test it in several
+languages, check how it affects older versions, or find someone who
+understands that part of the code.
 
-Think about Ana’s invitation. She remembered what you’d helped with,
-told you why she was asking, and gave you a task you could do on your
-phone. You can do the same for the next person who helps you. For
-more ideas, see *The Open Source Way* on
-[helping users become contributors](https://guidebook.theopensourceway.org/growing-contributors/from-users-to-contributors).
+Before starting a large change, describe the problem and ask how it
+fits the project’s plans. If you find an existing report with all the
+details you were going to share, it’s fine to follow the discussion
+and wait. A second report would give someone two conversations to
+keep up with.
+
+For more on deciding when and where to join a discussion, see
+[How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
+in GitHub’s *Open Source Guides*.
+
+### Help the next person participate
+
+If you’ve just learned how to do something, you may remember exactly
+which instruction was hard to follow. That puts you in a good position
+to help someone else.
+
+Consider the difference between “It’s in the settings” and “Open
+Settings, choose Language, and look for the list at the bottom. Which
+languages do you see there?” The second answer gives someone a next
+step and a way to tell you if their screen looks different.
+
+Give credit to the person whose explanation helped you. If you
+summarize a public discussion, link back to it so others can see
+how the group reached its conclusion. For more on welcoming newcomers,
+see [From Users to Contributors](https://guidebook.theopensourceway.org/growing-contributors/from-users-to-contributors)
+in *The Open Source Way*.
 
 ## Common Misconceptions
 
-### “I can see the code on GitHub, so I can reuse it.”
+### “I can see the code online, so I can reuse it.”
 
-GitHub and GitLab are places where people host repositories. A project
-can make its code visible there without granting the permissions you need
+A project can make its code visible without granting you permission
 to redistribute a modified version. [GitHub’s guide to licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
-explains what happens when a project provides no license. If you can’t find
-clear terms, ask before you build something that depends on those rights.
+explains what happens when a project provides no license. If you can’t
+find clear terms, ask the project which license covers the files you
+want to reuse.
 
 ### “If someone charges money, the software can’t be open source.”
 
-A consultant can charge for setting up a library website. A developer can
-earn a salary maintaining a tool like Sugar. A company can even sell copies
-of the program under its open source license. The question to ask is what
-rights the person receiving a copy has. A program you download at no
-charge might give you very few of those rights.
+A company can sell copies of open source software under its license.
+People also earn a living hosting software, adapting it for customers,
+or providing support. A program you download at no charge, meanwhile,
+may give you very little freedom to change it. Price alone tells you
+little about your rights.
 
-### “If I’m allowed to change the program, the project has to accept my change.”
+### “The project has to accept my change.”
 
-You can make your own version under the terms of the license. A version
-that develops independently of the original is often called a **fork**.
-The people who maintain the original project decide which changes they’re
-prepared to support.
-
-Suppose a volunteer changes Makim to ask “Are you sure?” before every
-task. That might reassure someone publishing the library guide for the
-first time. But this book’s [automated build](https://github.com/freecampus/open-source-book/blob/6341912b9b86b2106fb47140a0916649ce6e7f73/.github/workflows/docs.yml#L34-L37)
-runs on a computer where nobody is waiting to type “yes.” Discussing
-the idea early might lead the volunteer to make the prompt optional.
+A proposed feature may work well for you and still be costly for a
+team to support over time. Maintainers can decline the proposal. You
+can continue using your version and share it under the license. A
+version that develops independently of the original project is often
+called a **fork**.
 
 ### “I need a long list of contributions before I belong here.”
 
-Think about the volunteer who walked past the bakery after closing.
-It took one reply to explain why a walker following the guide in the
-evening would never find the ticket window.
+Someone who answers a single question can save dozens of people from
+getting stuck at the same step. That work may never appear in a count
+of code changes.
 
-It’s reasonable to want a record of your work. Keep one that tells a
-useful story. Save the original clue, the change you made, and a note
-about what happened when you tried it. Mention who helped you and what you
-still don’t know. You now have something another team can use and a
-concrete example of how you work with others.
+If you’re keeping a record of your experience, describe the problem,
+what you tried, who helped you, and what happened afterward. A link
+to a discussion where another user confirmed the solution gives a
+future collaborator a sense of how you work.
 
 ### A habit to take with you {.unnumbered}
 
-The next time a piece of software surprises you, write down what you were
-trying to do in the words you used *before* you learned the answer.
+The next time you pause while using a piece of software, write down
+the question you have *before* you learn the answer. Try searching the
+project’s help pages in those words.
 
-Think back to the question you might have asked on the library steps.
+You may discover that the answer is easy to find once you know what
+the project calls a feature. The words you tried first are a clue
+to how someone else might look for it.
 
-> Why does the guide I downloaded say to meet somewhere else?
-
-At that point, you’d never heard of Makim. You knew which link you
-had tapped, what you expected, and where you ended up. That was enough
-for the volunteer to find the missing step.
-
-Keep that note for [Finding Your Place](02-finding-your-place.qmd). It gives
-you a way to begin with a project you already use and a question you
-genuinely want to answer.
+Keep that question for [Finding Your Place](02-finding-your-place.qmd).
+It gives you a way to begin with a project you already use and something
+you genuinely want to understand.

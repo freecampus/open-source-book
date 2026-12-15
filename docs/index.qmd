@@ -11,109 +11,82 @@
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 :::
 
-It’s five past nine on Saturday morning. You’re sitting on the front
-steps of your local library. The only other person there keeps looking
-at his watch. Finally, he turns to you.
+Imagine you’re applying for your first internship. One question gives
+you pause.
 
-“Are you here for the history walk too?”
+> Tell us about a time you worked with someone else to solve a problem.
 
-You open the neighborhood guide you saved on your phone last night
-so you could follow the route offline. The first line says, “Meet on
-the front steps of the library at 9 a.m.”
+You could talk for an hour about what you’ve learned on your own.
+You’ve followed tutorials, built a few things, and spent an entire
+afternoon tracking down a mistake that took seconds to fix. But where
+do you get experience working with other people?
 
-Just then, Ana, the librarian who leads the walk, comes around the
-corner. “I thought I’d better check the old meeting place,” she says.
-She opens the library website on her phone. The first line of the
-guide reads, “Meet in the library courtyard at 9 a.m.”
+“Try contributing to open source” is common advice. It leaves out the
+part many of us find hardest. How do you join a group of people who are
+already working together?
 
-“Could you tap *Download PDF*?” you ask.
+One way in is to start as a user. Choose something you’d like to do
+and try doing it with software that interests you. You’ll have a reason
+to read the instructions, a way to judge whether they work, and a
+question worth asking if they don’t.
 
-She does. “Meet on the front steps.”
+For instance, you might find a discussion about a form you’ve had
+trouble using. Someone has asked whether the problem still happens on
+a phone. You try it again and reply.
 
-The three of you catch up with the group. Over the next hour you learn
-that the bakery used to be a cinema and that you can still see the old
-ticket window if you know where to look.
+> I can fill in every field on my phone, but I can’t see the Send
+> button. When I turn the phone sideways, it appears.
 
-On the way home, you notice a link at the end of the guide labeled
-*Tell us about a problem*. You leave a short message for the volunteers
-who maintain the guide.
-
-> On the history walk page, the meeting place is the courtyard. If you
-> tap *Download PDF* on that page, the first line still says to meet on
-> the front steps. Two of us waited there this morning.
-
-That afternoon, a volunteer replies.
-
-> Thanks for telling us where you got the file. We write the guide once
-> and make two editions from it. I updated the web pages on Thursday
-> and forgot to make a new PDF. I’ve replaced it now. Could you check?
-
-You download a fresh copy. It says “courtyard.” You write back to let
-the volunteer know.
-
-The guide is a community project. The volunteers share the text and
-the open source tools they use to publish it. They invite readers to
-help improve both. You came to learn about your neighborhood. In the
-process, you found a problem the people who made the guide had missed,
-showed them how to see it for themselves, and checked their fix.
-
-That’s a contribution. It began with using the guide.
+Someone who tested the form on a laptop now has a way to see the
+problem for themselves. If they suggest a fix, you’re in a good
+position to check it. That’s one way collaboration begins.
 
 ## Who This Book Is For
 
-We wrote this book for first-time contributors, including
-Google Summer of Code (GSoC) candidates. You might use a tool every day and
-know very little about the people who make it. You might be an experienced
-programmer joining a public project for the first time. You might still be
-looking for a project that interests you.
+We wrote this book for first-time open source contributors, including
+Google Summer of Code (GSoC) candidates. You might be learning on your
+own, bringing years of experience to a new community, or working with
+people across languages and time zones for the first time.
 
-Learning a skill, finding a mentor, and building a portfolio are all good
-reasons to begin. As you explore a project, take time to find out what the
-people there hope to accomplish, too. Where do your interests overlap?
+You can start without knowing how to program. People who translate
+instructions, answer questions, test changes, and explain what they
+find confusing all help shape the software others use.
 
-You can start without knowing how to program. If you can describe where you
-got stuck, translate a confusing instruction, or show a friend how to use a
-tool, you already have something to offer.
+Wanting to build a portfolio, meet a mentor, or find work is a good
+reason to begin. As you get to know a project, pay attention to what
+its community hopes to accomplish. Look for work that helps someone
+else while teaching you something you want to learn.
 
 ## What You Will Learn
 
-You’ll learn what makes software open source, how to choose a project,
-and where to find the people who use and maintain it.
+We’ll explore what makes software open source, how people decide which
+changes to accept, and what keeps a project going. We’ll also look at
+the everyday decisions you face as a contributor.
 
-Suppose you’d like to help the library keep the two editions in step.
-How would you find out what the volunteers have already tried? Which
-parts could a tool handle for them? Where would a reader’s eye help most?
+- Where can you find out whether someone is already working on a problem?
+- When is it worth starting a new discussion?
+- What information helps another person check your work?
+- How do you respond when a reviewer suggests a different approach?
 
-We’ll follow a change from the first question in a community forum to the
-conversation with the people who review it. Along the way, you’ll learn
-how to report a problem others can reproduce, what automated checks can
-tell you, and how to respond when someone disagrees with you.
-
-We’ll also look at what keeps a project going. Who decides which changes
-to accept? What does the license let you do with the software? How do
-people pay for the work, share responsibilities, and make room for new
-contributors?
+Along the way, you’ll learn how people use tools to discuss, test, and
+share changes. Each community has its own habits. Learning how to
+recognize them will help you wherever you choose to participate.
 
 ## How to Use This Book
 
-Choose one piece of software you’d like to use for a real task. Keep it in
-mind as you read. If you’re new to open source, start with
-[Discovering Open Source](chapters/01-discovering-open-source.qmd).
-If you already have a project in mind,
-[Finding Your Place](chapters/02-finding-your-place.qmd) will help you explore it.
+Start with [Discovering Open Source](chapters/01-discovering-open-source.qmd).
+You can follow the examples on a phone or read the PDF offline.
+There’s no need to create an account or install any software.
 
-Keep a few notes while you work. Write down what you wanted to do, what you
-tried, and the moment something surprised you. If you couldn’t get started,
-record the last step that made sense. That detail can be hard to remember
-once you know the answer.
+As you read, think of a tool you use for a real task. Keep a few notes
+in your own words. What were you trying to do? What did you try first?
+Where did you have to stop and think?
 
-Your notes can stay private. You can read the whole book without opening
-an issue or submitting a change. When you do have something to share,
-look for an existing conversation first.
+Your notes can stay private. You may find an answer in an earlier
+discussion, discover that someone needs help testing a fix, or decide
+to explore a different project. Give yourself time to find out which
+response would help.
 
-Think back to the library steps. You could have told the volunteers
-that the meeting place was wrong. They might have opened the website,
-seen “courtyard,” and wondered what you meant.
-
-What made the difference was a detail you knew because you’d used the
-guide yourself. You’d tapped *Download PDF*.
+Once you know how something works, it can be surprisingly hard to
+remember what puzzled you the first time. Those early notes are worth
+keeping.
