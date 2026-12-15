@@ -3,7 +3,7 @@
 *This book is in development. Chapter 1 and the first [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 2–12 and the other appendices are outlines.*
 
 ::: {.content-visible when-format="html"}
-[Read online](chapters/discovering-open-source.qmd){.btn .btn-primary}
+[Read online](chapters/01-discovering-open-source.qmd){.btn .btn-primary}
 [Download PDF](open-source-journey.pdf){.btn .btn-outline-primary download=""}
 :::
 
@@ -94,9 +94,9 @@ contributors?
 
 Choose one piece of software you’d like to use for a real task. Keep it in
 mind as you read. If you’re new to open source, start with
-[Discovering Open Source](chapters/discovering-open-source.qmd).
+[Discovering Open Source](chapters/01-discovering-open-source.qmd).
 If you already have a project in mind,
-[Finding Your Place](chapters/finding-your-place.qmd) will help you explore it.
+[Finding Your Place](chapters/02-finding-your-place.qmd) will help you explore it.
 
 Keep a few notes while you work. Write down what you wanted to do, what you
 tried, and the moment something surprised you. If you couldn’t get started,

@@ -11,6 +11,8 @@ def test_book_reading_order() -> None:
     preface, *chapters = book["chapters"]
     assert preface == "index.qmd"
     assert len(chapters) == 12
+    for number, chapter in enumerate(chapters, start=1):
+        assert chapter.startswith(f"chapters/{number:02d}-"), chapter
 
     for directory, entries in [
         ("chapters", chapters),

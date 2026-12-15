@@ -4,7 +4,7 @@ _Communities, Culture, and Contributions_
 
 FreeCampus is developing this book for first-time open source contributors. The
 [preface](docs/index.qmd),
-[chapter 1](docs/chapters/discovering-open-source.qmd), and the first
+[chapter 1](docs/chapters/01-discovering-open-source.qmd), and the first
 [recommended readings](docs/appendices/recommended-reading.qmd) are ready to
 read. Chapters 2–12 and the other appendices are outlines.
 
@@ -24,8 +24,9 @@ To build both editions, run `quarto render docs --to all`. Open
 
 The [preface](docs/index.qmd), [chapters](docs/chapters/), and
 [appendices](docs/appendices/) are Quarto Markdown files. Both editions follow
-the [same reading order](docs/_quarto.yml). Edit the existing file for each
-chapter and let Quarto generate the numbering.
+the [same reading order](docs/_quarto.yml). Start each chapter filename with its
+two-digit position and a dash, as in `01-discovering-open-source.qmd`. Quarto
+numbers the headings automatically.
 
 For the full local checks, create the environment with
 `conda env create --file conda.yaml`, run `conda activate freecampus-course`,

@@ -382,6 +382,6 @@ Try those words in the project’s help pages. Notice where they take you.
 You may find exactly the answer you needed. You may discover that the
 answer makes perfect sense once you know to search for *local preview*.
 
-Keep that note for [Finding Your Place](finding-your-place.qmd). It gives
+Keep that note for [Finding Your Place](02-finding-your-place.qmd). It gives
 you a way to begin with a project you already use and a question you
 genuinely want to answer.

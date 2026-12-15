@@ -12,18 +12,18 @@ book:
     center: "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
   chapters:
     - index.qmd
-    - chapters/discovering-open-source.qmd
-    - chapters/finding-your-place.qmd
-    - chapters/the-human-side.qmd
-    - chapters/communication-and-collaboration.qmd
-    - chapters/tools-and-workflows.qmd
-    - chapters/meaningful-contributions.qmd
-    - chapters/documentation-and-knowledge-sharing.qmd
-    - chapters/licenses-and-responsibilities.qmd
-    - chapters/healthy-communities.qmd
-    - chapters/governance-and-organizations.qmd
-    - chapters/economics-of-open-source.qmd
-    - chapters/growing-through-open-source.qmd
+    - chapters/01-discovering-open-source.qmd
+    - chapters/02-finding-your-place.qmd
+    - chapters/03-the-human-side.qmd
+    - chapters/04-communication-and-collaboration.qmd
+    - chapters/05-tools-and-workflows.qmd
+    - chapters/06-meaningful-contributions.qmd
+    - chapters/07-documentation-and-knowledge-sharing.qmd
+    - chapters/08-licenses-and-responsibilities.qmd
+    - chapters/09-healthy-communities.qmd
+    - chapters/10-governance-and-organizations.qmd
+    - chapters/11-economics-of-open-source.qmd
+    - chapters/12-growing-through-open-source.qmd
   appendices:
     - appendices/glossary.qmd
     - appendices/contribution-checklist.qmd
