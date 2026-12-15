@@ -1,5 +1,7 @@
 # The Open Source Journey
 
+- Follow the [editorial guidelines](EDITORIAL_GUIDELINES.md) when writing or
+  reviewing the book.
 - Keep front matter in `docs/index.qmd`, one QMD file per chapter in
   `docs/chapters/`, and reference material in `docs/appendices/`.
 - Use the single reading order in `docs/_quarto.yml` for HTML and PDF. Update it
