@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
 
-*This book is in development. The chapters and appendices are currently outlines.*
+*This book is in development. Chapter 1 is ready to read. The remaining chapters and appendices are outlines.*
 
 ::: {.content-visible when-format="html"}
 [Read online](chapters/discovering-open-source.qmd){.btn .btn-primary}

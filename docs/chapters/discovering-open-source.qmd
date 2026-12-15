@@ -1,13 +1,341 @@
 # Discovering Open Source
 
+Your friend likes the first episode of your podcast. She likes it enough to
+volunteer you both to teach a workshop at the local library.
+
+The library has six computers and an unreliable internet connection. You
+offer to bring the audio editor on a USB drive. A librarian asks if the
+students can take copies home. A teacher wants to translate the instructions
+for her class. Your friend has a more ambitious idea. Could the editor itself
+explain the difference between **Save** and **Export** the first time someone
+tries to share a recording?
+
+You know how to use the editor. You have no idea how to answer these questions.
+
+The librarian wants to share a program. The teacher wants to adapt a document.
+Your friend wants to change how the program works. Each of them has found a
+different way into the same project.
+
 ## What Is Open Source?
+
+**Open source software** gives people the right to use the software for any
+purpose, study how it works, change it, and share copies of the original or
+modified program. To understand how that works in practice, look for two things
+that come with the version you plan to use.
+
+The first is its **source code**, the form of the program that developers
+work with when they make changes. Think about the difference between your
+finished podcast and the project you saved in the editor. A listener can
+play the MP3. With the project files, an editor can go back to the separate
+tracks and turn down the music under the interview. Having the source code
+gives a programmer a similar starting point for changing the editor itself.
+
+The second is its **license**. A software license tells you what the copyright
+holders allow you to do with their work and what conditions apply. For example,
+when you share copies, you may need to keep copyright notices intact or
+provide the corresponding source code to the people receiving the software.
+
+The Open Source Initiative (OSI) maintains the
+[Open Source Definition](https://opensource.org/osd). Its ten criteria
+explain what a license must allow to qualify as open source. One useful
+example is the rule against restricting how people put the software to work.
+If the library can use an editor but a commercial recording studio is
+forbidden to use it, the license fails that test, even if anyone can read
+every line of code. You may see the term *source available* used for
+software whose code you can inspect but whose terms restrict what you
+can do with it.
+
+### A real example you can inspect
+
+The podcast story is fictional. The question about saving and exporting is
+real. The [Audacity manual](https://manual.audacityteam.org/man/audacity_projects.html)
+explains how to keep an editable project and how to make a file that plays
+in other applications.
+
+You can follow the next few steps in a browser, including on a phone. You
+don’t need to install Audacity or create an account.
+
+1. Open the [source files for Audacity 3.7.3](https://github.com/audacity/audacity/tree/Audacity-3.7.3).
+   A **repository** stores the project’s files and their history.
+   We’re looking at a particular release so we can check the terms that
+   came with it.
+2. Open [`LICENSE.txt`](https://github.com/audacity/audacity/blob/Audacity-3.7.3/LICENSE.txt).
+   Read the short introduction above the full license texts. It identifies
+   the license for the program, mentions exceptions for individual files,
+   and gives separate terms for the documentation.
+3. Find the [GNU General Public License version 3](https://opensource.org/license/gpl-3.0)
+   (GPLv3) on the OSI’s [list of approved licenses](https://opensource.org/licenses).
+   This is the license the project names for that release of the program.
+
+Now we can give the librarian a better answer. Yes, the GPL permits sharing
+copies. If the library hands out the program on USB drives, one
+way to meet the source requirement is to include the complete corresponding
+source on the same drives. The library also needs to preserve the required
+notices and include the license. Section 6 of the GPL describes the options
+for distributing the program in this form.
+
+The teacher has a different starting point. That release names a
+[Creative Commons Attribution 3.0 license](https://creativecommons.org/licenses/by/3.0/)
+for its documentation. If the guide she wants to translate carries those
+terms, she can share her translation with credit to the original authors,
+a link to the license, and a note explaining what she changed.
+
+And the interview you recorded? Editing your own recording with a GPL
+program doesn’t, by itself, put the recording under the GPL.
+
+Your friend’s idea raises a question that no license can answer. **Would
+a hint about exporting help people at the moment they need it?** Before
+deciding where to put a message, it would help to watch a few people try
+to share their work.
 
 ## A Brief History of Open Source
 
+People shared software long before anyone called it open source. What
+changed over time was how people made sure the next person could keep
+sharing it.
+
+### Building a system people could share
+
+In 1983, Richard Stallman [announced the GNU Project](https://www.fsf.org/news/fsf-celebrates-forty-years-of-gnu-with-a-hackday-for-families-hackers-and-hackers-to-be).
+The goal was to build a complete operating system that its users would be
+free to study, change, and share. The Free Software Foundation (FSF),
+founded in 1985, helped support this work.
+
+An operating system brings together many programs. One essential piece is
+the **kernel**, which manages resources such as memory and gives programs
+access to hardware. In 1991, Linus Torvalds began developing a kernel
+called Linux. People combined Linux with tools from GNU and other projects
+to assemble systems they could use and pass on to others.
+
+There’s a revealing detail in a [1998 interview with Torvalds](https://www.ibiblio.org/pub/linux/docs/LDP/linuxfocus/English/March1998/article27.html).
+The early Linux license restricted commercial distribution. In 1992,
+Torvalds switched to the GNU GPL. Imagine trying to get software to a
+library with poor internet access. A local business could now sell a disc
+containing the software and charge for the work of preparing and delivering
+it, while the library kept the right to make further copies under the GPL.
+
+### Giving a shared practice a name
+
+The people building Debian faced a practical problem. They were assembling
+an operating system from software written by many different groups. How
+could they decide which programs belonged in it?
+
+In 1997, the Debian community adopted its
+[Social Contract and Debian Free Software Guidelines](https://www.debian.org/social_contract).
+The contract set out commitments to users and the wider community. The
+guidelines gave contributors a common way to evaluate the terms of each
+program they wanted to include.
+
+In February 1998, after Netscape announced plans to release the code for its
+browser, a group met to discuss how to explain the benefits of developing
+software openly. Christine Peterson suggested the term *open source*.
+Later that month, Bruce Perens and Eric Raymond founded the Open Source
+Initiative.
+
+As the [OSI’s account of its beginnings](https://opensource.org/about/history-of-the-open-source-initiative)
+explains, the first Open Source Definition grew out of Debian’s guidelines.
+A group of people had written down how they made a difficult decision.
+Other communities could now use their work to make similar decisions.
+
 ## Free Software and Open Source
+
+You may hear two people recommend the same editor. One calls it *free
+software*. The other calls it *open source*. They might agree on everything
+you can do with the editor and still care deeply about which words they use.
+
+In the free software movement, *free* refers to the freedom of the person
+using the program. The FSF describes
+[four essential freedoms](https://static.fsf.org/nosvn/posters/handout-four-freedoms.pdf).
+Here’s what they could mean at the library.
+
+- **Freedom 0.** You can run the editor to record a family story, teach a
+  class, or produce a paid advertisement.
+- **Freedom 1.** You can study the code and adapt the editor to the way
+  your class works.
+- **Freedom 2.** You can give a copy of the editor to a student.
+- **Freedom 3.** You can share your adapted version with teachers at other
+  libraries.
+
+For free software advocates, these freedoms matter because people should
+have control over the software they depend on. Even if you never learn to
+program, you can ask someone you trust to study the code or make a change
+for you.
+
+Advocates of the term *open source* have often emphasized what people can
+accomplish by working together. For example, teachers at several libraries
+could compare their experiences, test the same change in different classes,
+and share the cost of improving it.
+
+These perspectives overlap. A teacher might care equally about the right
+to adapt a tool and the practical benefits of sharing that work. The
+[OSI’s discussion of the two terms](https://opensource.org/faq) gives
+some background on why people choose different language. You’ll also see
+**FOSS** (free and open source software) and **FLOSS** (free/libre and
+open source software). The word *libre* makes the sense of freedom explicit.
 
 ## The Open Source Ecosystem
 
+At the workshop, a student can find **Export** on the teacher’s screen
+but can’t find the same word on her own computer. Her copy of the editor
+is in Portuguese. The teacher switches languages and discovers that the
+screenshot in the handout also shows an older version.
+
+Who could help? Start with the student. She knows what she was trying to
+do and where the instructions stopped making sense. A bilingual classmate
+can check the menu label. The teacher can update the handout. A volunteer
+on the project’s forum may know when the menu changed.
+
+If the instructions in the program itself need work, a translator can
+suggest new wording. A developer can check whether the new text fits in
+the window. Someone who uses a screen reader can check what they hear
+when they reach that control. A **maintainer**, someone who takes ongoing
+responsibility for the project, can help decide which changes to include
+in the next release.
+
+These are roles people take on. A student in one class might be the person
+who maintains the translation that thousands of other students use.
+[Audacity’s contribution guide](https://www.audacityteam.org/contribute/)
+gives a real example of how a project connects people who translate, answer
+questions, test changes, and write code.
+
+### When users start the project
+
+Consider [the story of NV Access](https://www.nvaccess.org/about-nv-access/).
+Michael Curran and James Teh met as children at a music camp. Both are blind
+and shared an interest in computers. At the time, a screen reader could
+cost more than the computer it ran on. A screen reader makes information
+on a computer available through speech or a braille display.
+
+In 2006, Curran started developing a free screen reader for Windows called
+NVDA, short for NonVisual Desktop Access. He invited Teh to work with him.
+They founded a nonprofit organization, NV Access, to support the project.
+Grants and individual donations helped them work on it full time.
+Volunteers translated the software into dozens of languages.
+
+Think about what it takes for someone to use a screen reader on their
+first day at school. The software needs to work with the programs the
+school uses. The student needs instructions they can follow in a language
+they understand. Someone needs to keep the software working as those other
+programs change.
+
+The **ecosystem** is the network of people, projects, and organizations
+that make all of this possible. Following one person’s experience can show
+you connections you’d never see in a list of code changes.
+
 ## Principles and Values
 
+Remember your friend’s idea for a message about exporting audio? At the
+end of the workshop, you have a chance to find out whether it would help.
+
+You watch six students try to send their recordings to a friend. Four
+choose **Save**. Two of those four have already used **Export** earlier
+in the class. When you ask one student why she chose **Save**, she says,
+“I want to save it on my phone.”
+
+That’s a useful observation. It suggests that even someone who has seen
+the instructions might reasonably expect **Save** to do the job. It also
+gives you a way to practice some habits that communities value.
+
+**Be precise about what you know.** You saw four people choose the same
+menu item. You heard one person explain why. You have a theory about the
+wording. Keep those three things separate. Six people in one workshop can
+give you a good reason to investigate a problem without telling you how
+common it is.
+
+**Look for the work people have already done.** Search the help forum
+using the student’s words. Someone may have written a guide, tried a
+different label, or explained why a previous suggestion was difficult to
+implement. If you find a useful answer, bring it back to the class and
+credit the person who wrote it.
+
+**Make it easy for others to help.** Suppose you try a small change to the
+handout and it helps. The project welcomes questions about its documentation
+in a public forum. After checking earlier discussions, you might write
+something like this.
+
+> I helped teach a podcast workshop at our library. Four of six beginners
+> chose Save when they wanted a file they could play on a phone. We added
+> “To listen on another device, choose Export Audio” just before the last
+> step in our handout. Everyone finished the exercise with that hint.
+>
+> Is there a beginner’s guide where a sentence like this would help? I can
+> try the existing instructions with our next group.
+
+The message gives readers a situation they can picture, a small change you
+tried, and an offer to follow up. You can share all of that without posting
+a student’s name, voice, or recording. Include the software version and
+the language of the interface if they matter to the discussion.
+
+**Respect the answer.** A maintainer might point you to an existing page
+and explain that the team is trying to keep the menus short. You could
+link that page from the handout and see whether the next class finds it
+useful. The workshop might have been the best place to make the change
+all along.
+
+Those habits depend on effort from both sides. If you’re the experienced
+person answering, imagine how much easier it is for a newcomer to act on
+“Here’s the guide we use. Could you tell us where your students got stuck?”
+than on “Read the docs.”
+
+For a view from the other side of the conversation, the people who wrote
+*The Open Source Way* offer practical advice on
+[helping users become contributors](https://guidebook.theopensourceway.org/growing-contributors/from-users-to-contributors).
+One habit you can borrow right away is to explain where to find a setting
+when you suggest changing it.
+
 ## Common Misconceptions
+
+### “I can see the code on GitHub, so I can reuse it.”
+
+GitHub and GitLab are places where people host repositories. A project
+can make its code visible there without granting the permissions you need
+to redistribute a modified version. [GitHub’s guide to licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+explains what happens when a project provides no license. If you can’t find
+clear terms, ask before you build something that depends on those rights.
+
+### “If someone charges money, the software can’t be open source.”
+
+A studio can charge for editing your podcast. A developer can earn a salary
+maintaining the editor. A company can even sell copies of the program under
+its open source license. The question to ask is what rights the person
+receiving a copy has. A program you download at no charge might give you
+very few of those rights.
+
+### “If I’m allowed to change the program, the project has to accept my change.”
+
+You can make your own version under the terms of the license. A version
+that develops independently of the original is often called a **fork**.
+The people who maintain the original project decide which changes they’re
+prepared to support.
+A message that helps a first-time user might interrupt someone who exports
+fifty recordings a day. Discussing the problem early gives both people a
+chance to be heard before anyone spends a weekend writing code.
+
+### “I need a long list of contributions before I belong here.”
+
+Imagine you’re preparing the next library workshop. Would you rather know
+how many edits someone made last month, or which instruction helped a
+student finish the exercise?
+
+It’s reasonable to want a record of your work. Keep one that tells a
+useful story. Save the original handout, the change you made, and a note
+about what happened when you tried it. Mention who helped you and what you
+still don’t know. You now have something another teacher can use and a
+concrete example of how you work with others.
+
+### A habit to take with you {.unnumbered}
+
+The next time a piece of software surprises you, write down what you were
+trying to do in the words you used *before* you learned the answer.
+
+For the workshop, that might be just one line.
+
+> I finished editing. How do I put this on my phone?
+
+Try those words in the project’s help pages. Notice where they take you.
+You may find exactly the answer you needed. You may discover that the
+answer makes perfect sense once you know to search for *export*.
+
+Keep that note for [Finding Your Place](finding-your-place.qmd). It gives
+you a way to begin with a project you already use and a question you
+genuinely want to answer.

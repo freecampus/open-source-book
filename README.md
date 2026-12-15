@@ -3,8 +3,9 @@
 _Communities, Culture, and Contributions_
 
 FreeCampus is developing this book for first-time open source contributors. The
-outline includes a preface, 12 chapters, and eight appendices. Chapter text will
-follow in later contributions.
+[preface](docs/index.qmd) and
+[chapter 1](docs/chapters/discovering-open-source.qmd) are ready to read. The
+remaining chapters and appendices are outlines.
 
 ## Preview the book
 
