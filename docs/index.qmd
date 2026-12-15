@@ -11,34 +11,48 @@
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 :::
 
-Imagine you and a friend have just recorded the first episode of a podcast.
-You edit the interview in an open source audio editor, save your work, and
-send her the file. A minute later, she writes back.
+Imagine your local library runs a website where volunteers share free
+workshop materials. They maintain the site as an open source project. On
+Friday afternoon, a friend on the team sends you a message.
 
-> How do I play this on my phone?
+> Could you check the page for tomorrow’s workshop? We moved it to Room 12.
 
-You open the file on your computer. It plays perfectly. You send it again.
-Same problem.
+You open the page on your phone. The heading says Room 12. The directions
+at the bottom still say Room 8.
 
-Eventually, you find an answer in the editor’s community forum. **Save**
-keeps your project so you can edit it later. **Export** creates an audio file
-you can share. You export an MP3. A few minutes later, your friend writes
-back again.
+You send her a screenshot. A minute later, she sends one back. On her
+screen, both places say Room 12.
 
-> Sounds great. Can we cut the part where your dog barks?
+You spend the next ten minutes refreshing the page, trying another browser,
+and wondering whether you’re looking at the same website. Eventually, you
+ask her to send you the address at the top of her screen.
 
-A week later, someone in the forum asks the same question about playing a
-recording on a phone. You remember exactly which two words confused you.
-You explain the difference, link to the instructions, and ask whether they
-can play the recording now.
+Where you expected to see the library’s web address, you see `localhost`.
 
-You’ve just made your first contribution.
+Your friend has been looking at a preview on her own computer. You’ve been
+looking at the page the public can see. That explains why you agree on the
+heading and disagree about the directions.
 
-It’s easy to overlook moments like that one.
-Using the editor gave you something valuable to share. You knew where a
-beginner might get stuck, and you knew which words would have helped you
-get past it. If the question keeps coming up, you may even know where to
-add a sentence to the editor’s getting-started guide.
+The library team uses [Makim](https://github.com/sciops-org/makim), an
+open source tool that lets people give short names to jobs they do over
+and over. The volunteers chose the name `docs.preview` for the task that
+lets them check their edits on their own computers. Publishing the changes
+takes a separate step. Your friend publishes the correction, and you
+check the public page again.
+
+> Room 12, top and bottom. See you tomorrow!
+
+A week later, a new volunteer asks in the team’s group chat why her changes
+aren’t showing up. You know just what to ask. Once you’ve figured it out
+together, you suggest adding a line to the volunteer guide.
+
+> If you see `localhost` in place of the library’s web address, you’re
+> looking at a local preview. Open the public calendar to check what
+> visitors see.
+
+You’ve just helped improve the library’s project. All it took was a phone,
+a reason to check the page, and a question that two people could answer
+together.
 
 ## Who This Book Is For
 
@@ -61,7 +75,7 @@ tool, you already have something to offer.
 You’ll learn what makes software open source, how to choose a project,
 and where to find the people who use and maintain it.
 
-Suppose you want to add that sentence to the audio editor’s guide. How
+Suppose you want to add that note to the volunteer guide. How
 would you find out whether someone is already updating it? Where would you
 suggest the change? What if a reviewer thinks the instructions belong
 somewhere else?
@@ -97,8 +111,8 @@ Imagine a maintainer has already suggested a fix and is waiting to hear
 whether it worked. Trying it on your phone and reporting what happened
 could save them an evening of guesswork. A single reply can be enough.
 
-And if you’re wondering whether your answer in the audio editor’s forum
-made a difference, imagine coming back a month later. Someone else has asked
-how to share a recording. This time, there’s already a clear, friendly answer.
+A month later, another volunteer asks why the page on her phone looks
+different from the one on her computer. By the time you open the group
+chat, someone has already asked her to check the two addresses.
 
 You recognize the name. It’s the person you helped.
