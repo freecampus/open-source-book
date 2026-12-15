@@ -3,8 +3,11 @@
 *This book is in development. Chapter 1 and the first [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 2–12 and the other appendices are outlines.*
 
 ::: {.content-visible when-format="html"}
+::: {.fc-actions}
 [Read online](chapters/01-discovering-open-source.qmd){.btn .btn-primary}
 [Download PDF](open-source-journey.pdf){.btn .btn-outline-primary download=""}
+[Install app](install.html){.btn .btn-outline-primary data-fc-install=""}
+:::
 :::
 
 ::: {.content-visible when-format="typst"}
@@ -76,7 +79,6 @@ recognize them will help you wherever you choose to participate.
 
 Start with [Discovering Open Source](chapters/01-discovering-open-source.qmd).
 You can follow the examples on a phone or read the PDF offline.
-There’s no need to create an account or install any software.
 
 As you read, think of a tool you use for a real task. Keep a few notes
 in your own words. What were you trying to do? What did you try first?

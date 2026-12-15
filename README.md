@@ -8,6 +8,10 @@ FreeCampus is developing this book for first-time open source contributors. The
 [recommended readings](docs/appendices/recommended-reading.qmd) are ready to
 read. Chapters 2–12 and the other appendices are outlines.
 
+Choose **Install app** on the book’s home page or in a page footer to open the
+book from your home screen. The app uses the internet. Choose **Download PDF**
+for offline reading.
+
 ## Preview the book
 
 With [Quarto](https://quarto.org/) 1.11.9 installed, run the following command

@@ -1,6 +1,11 @@
 project:
   type: book
   output-dir: _site
+  resources:
+    - manifest.webmanifest
+    - sw.js
+    - install.html
+    - assets/freecampus-*.png
 
 book:
   title: The Open Source Journey
@@ -10,6 +15,7 @@ book:
   downloads: [pdf]
   page-footer:
     center: "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+    right: '[Install app](/install.html){data-fc-install=""}'
   chapters:
     - index.qmd
     - chapters/01-discovering-open-source.qmd
@@ -37,6 +43,7 @@ book:
 format:
   html:
     toc: true
+    include-in-header: _includes/pwa-head.html
   typst:
     toc: true
     toc-depth: 1
