@@ -1,22 +1,29 @@
 # Discovering Open Source
 
-Everyone found Room 12. A few weeks later, the library invites volunteers
-from two neighboring towns to a workshop on keeping a community website
-up to date.
+On the library’s history walk, Ana showed you where to find the old
+cinema ticket window at the bakery. A few days later, you take the
+same route on your own. This time you’re following the guide on your
+phone. It tells you the bakery used to be a cinema, but it leaves out
+the part you liked best.
 
-Your friend offers to show them [Makim](https://github.com/sciops-org/makim).
-She types `makim docs.preview` on the workshop computer and opens a local
-copy of the site. A librarian in the front row writes down the command.
+You send Ana a suggestion for the next edition.
 
-“Will that work for our website too?”
+> Look behind the newspaper rack, just to the left of the bakery door.
+> Can you spot the little brass grille where the cashier sold tickets?
 
-It’s a good question. Does the command come with Makim, or did someone at
-the library create it? Can you give her a copy of the software to take
-home? Would that be enough to get the same result?
+Ana adds the clue to the guide. She makes the web pages, then starts a
+separate job to make the PDF. She can see how easy it was for the last
+volunteer to miss that second step. She asks the group a question.
 
-The library is fictional. Makim is real, and the people who put this book
-together use it for much the same reason as the volunteers. You can follow
-their work from this page, even on a phone.
+“We already write each clue once. Could we make both editions in one go?”
+
+The library and its history walk are fictional. The book you’re
+reading offers a real answer to Ana’s question. We use a tool called
+[Makim](https://github.com/sciops-org/makim) to save the steps for
+preparing both editions and run them with one command.
+
+Makim is open source. What does that let Ana and the other volunteers
+do with it?
 
 ## What Is Open Source?
 
@@ -26,10 +33,9 @@ modified program. To understand how that works in practice, look for two things
 that come with the version you plan to use.
 
 The first is its **source code**, the form of the program that developers
-work with when they make changes. Think about the page for the library
-workshop. A screenshot can tell you the room number. To correct it for
-everyone, you’d want the file the volunteers edit. In much the same way,
-a programmer who wants to change how Makim works needs access to its
+work with when they make changes. Think about how Ana added the clue.
+She edited the manuscript that both editions come from. In much the same
+way, someone who wants to change how Makim works would start with its
 source code.
 
 The second is its **license**. A software license tells you what the copyright
@@ -47,10 +53,54 @@ code. You may see the term *source available* used for
 software whose code you can inspect but whose terms restrict what you
 can do with it.
 
-### What comes with a copy of Makim?
+### One command, two editions
 
-You can explore this example in a browser. You don’t need to install
-anything or create an account.
+To make this book, we use a program called **Quarto**. It turns the
+manuscript into web pages and a PDF. Then we run a small program that
+checks whether the PDF opens and contains text. Preparing files for
+readers this way is called a **build**.
+
+We want anyone on the team to be able to repeat those steps in the
+right order. That’s where Makim comes in. It’s a **task runner**.
+We write down the steps in a file, give the task a name, and ask Makim
+to carry it out. On a computer set up to work on this book, one command
+runs the whole task.
+
+```bash
+makim docs.build
+```
+
+You can follow along on a phone. There’s nothing to install.
+Open [this book’s task file](https://github.com/freecampus/open-source-book/blob/6341912b9b86b2106fb47140a0916649ce6e7f73/.makim.yaml#L22-L33).
+It’s called `.makim.yaml`. Find the group named `docs` and look for
+the task named `build` inside it. Those two names give us `docs.build`.
+
+The lines labeled `help` explain when to use each task.
+
+- **`docs.build`** makes both editions and checks the PDF. It’s the
+  one to choose when you’re getting a new edition ready for readers.
+- **`docs.site`** makes just the web pages. It’s handy when you want
+  to see how a paragraph looks in a browser.
+
+If you’re curious, look under `run` in the `build` task. You can spot
+the line that calls Quarto and the one that runs the
+[PDF check](https://github.com/freecampus/open-source-book/blob/6341912b9b86b2106fb47140a0916649ce6e7f73/scripts/verify_book_pdf.py#L12-L17).
+
+At the library, Ana and a volunteer put the two commands they already
+use for the guide into a single task. They call it `docs.build` too.
+Now, when the next volunteer runs `makim docs.build` in the guide’s
+project folder, Makim reads the library’s instructions and runs both
+commands in order.
+
+The volunteer still needs to publish the files and check what readers
+actually get. A PDF can open perfectly and still send everyone to the
+wrong meeting place.
+
+### What can the library share?
+
+Suppose a neighboring library wants to try Makim too. Can Ana give
+them a copy? Could the two libraries adapt it together? Here’s how
+you can find out in a browser.
 
 1. Open [Makim’s repository](https://github.com/sciops-org/makim).
    A **repository** stores a project’s files and their history. The
@@ -63,16 +113,16 @@ anything or create an account.
    You can use the [OSI’s license list](https://opensource.org/licenses)
    to look up other projects’ licenses in the same way.
 
-Yes, you can give the librarian a copy of Makim. You can even share a
-version you’ve changed. If you give her the source code, keep the copyright
-notice, conditions, and disclaimer with it. If you distribute a compiled
-version, reproduce those items in the accompanying documentation or other
-materials. The third condition concerns endorsement. You need specific
+Yes, Ana can share Makim, including a version her team has changed.
+If she shares the source code, she must keep the copyright notice,
+conditions, and disclaimer with it. If she distributes a compiled
+version, she must reproduce those items in the accompanying documentation
+or other materials. The third condition concerns endorsement. She needs specific
 written permission to use the names of the copyright holder or contributors
 to promote a product derived from the software.
 
-Now imagine the librarian wants to translate this chapter for her
-volunteers. Which license should she read?
+Now imagine Ana wants to translate this chapter for the volunteers.
+Which license should she read?
 
 Look at the license on **this book**. It’s
 [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -83,30 +133,6 @@ condition by releasing the translation under the same license.
 Makim helps produce the book. The people who wrote the book chose the
 terms for sharing their text. It’s worth getting into the habit of asking
 *which work am I about to share?* before you look for a license.
-
-### Where does the command come from?
-
-Makim is a **task runner**. A team writes out a set of instructions once,
-gives the task a name, and can then ask Makim to run it. That’s one small
-part of **DevOps**, the practice of bringing together the people who develop
-software and the people who keep it running.
-
-Open [this book’s task file](https://github.com/freecampus/open-source-book/blob/6341912b9b86b2106fb47140a0916649ce6e7f73/.makim.yaml#L22-L53).
-The file is called `.makim.yaml`. The indentation shows which tasks belong
-to which group. Look for the group called `docs`, then find the task called
-`preview` beneath it. Put those two names together and you get `docs.preview`.
-
-You can learn a lot by reading just two entries in a task. The `help` entry
-describes its purpose. The `run` entry tells Makim which command to run.
-Here you’ll find `quarto preview docs`. Quarto is the tool that turns the
-manuscript into pages you can read.
-
-That gives us an answer for the librarian in the front row. Installing
-Makim gives her a way to run tasks. Her team gets to decide which tasks
-its website needs and what to call them. To see what a command will do
-in another project, start with **that project’s task file**. Check what
-tools it calls, too. Our preview needs Quarto installed on the computer
-where it runs.
 
 ## A Brief History of Open Source
 
@@ -168,8 +194,8 @@ using the program. The FSF describes
 [four essential freedoms](https://static.fsf.org/nosvn/posters/handout-four-freedoms.pdf).
 Here’s what they could mean at the library.
 
-- **Freedom 0.** You can run Makim for any purpose, from preparing a
-  library workshop to building a website for a paying client.
+- **Freedom 0.** You can run Makim for any purpose, from preparing the
+  library’s walking guide to building a website for a paying client.
 - **Freedom 1.** You can study how Makim reads a task file and change
   the program to handle a feature your team needs.
 - **Freedom 2.** You can give another library a copy of Makim.
@@ -195,55 +221,40 @@ open source software). The word *libre* makes the sense of freedom explicit.
 
 ## The Open Source Ecosystem
 
-### The same task in another project
+### Who decides what `docs.build` does?
 
-Follow the librarian’s question one step further. Open
-[the task file for Sugar](https://github.com/sciops-org/sugar/blob/dec4aa8c93db65a349b8bdd03d24bcdeafe5b283/.makim.yaml#L23-L35),
-another project in the [SciOps organization](https://github.com/sciops-org).
-Can you spot `docs` and `preview` again?
+Imagine you’re helping another project with its documentation. You
+recognize `makim docs.build` in the instructions. Can you promise the
+team a PDF?
 
-This time the `run` entry begins with `mkdocs serve`. Sugar uses **MkDocs**
-to preview its documentation. The book uses **Quarto**.
-Two teams chose the same name for a familiar task, and each team chose
-the tool that suited its own documentation. Someone who moves between
-the two projects can recognize the task even if they’ve never used one
-of the tools.
+Take a look at [Sugar](https://github.com/sciops-org/sugar), a project
+in the same [SciOps organization](https://github.com/sciops-org) as
+Makim. Sugar helps developers manage **containers**, environments that
+let them run programs together with the software those programs need.
 
-[Sugar](https://github.com/sciops-org/sugar) solves a related problem.
-Imagine the library adds a searchable catalog to its website. To test
-a change on a computer, a volunteer might need to start both the website
-and a database. Each can run in a **container**, an isolated environment
-for running a program with the software it needs.
+Open [Sugar’s task file](https://github.com/sciops-org/sugar/blob/dec4aa8c93db65a349b8bdd03d24bcdeafe5b283/.makim.yaml#L23-L28)
+and find `build` under `docs`. The line that starts with `run` calls
+**MkDocs**, which builds a documentation website. There’s no step here
+to make a PDF.
 
-A team can use Sugar to group those services into a named **profile**.
-For example, a profile for working on the catalog could start the website
-and database together. A volunteer checking the opening hours might need
-only the website. The team can record those choices in `.sugar.yaml` so
-the next person can use them without reconstructing a long command.
+The name `docs.build` was familiar because two teams chose it for a
+similar job. Each team decides what that job involves. If you wanted a
+PDF of Sugar’s documentation, a good place to start would be a
+conversation with Sugar’s users about how they read the documentation
+offline. They might already have a solution you could try.
 
-### Following the people behind a task
+### The people behind the tools
 
-Suppose a newcomer can start the website but can’t search the catalog.
-She notices that the guide for editing pages and the guide for testing
-the catalog both tell her to use the same profile. Another volunteer tries the
-catalog profile with her. The search works.
+Sugar’s contributors use Makim to build their documentation. Makim’s
+contributors also use Sugar. In one of
+[Makim’s automated tests](https://github.com/sciops-org/makim/blob/48e09d4d57f69b7247531460b31d82aa58fecf20/tests/smoke/.makim-sugar.yaml),
+Sugar starts the services the test needs and runs a command inside a
+container. The people developing each tool are users of the other.
 
-Who could help next? The newcomer can point out the step where the two
-guides should differ. The volunteer can check the correction on another
-computer. A **maintainer**, someone who takes ongoing responsibility for
-a project, can review the change and make sure the next version of the
-guide includes it.
-
-In this example, the library team can fix the problem itself. If Sugar
-behaved differently from its own documentation, the team could share a
-small example with Sugar’s maintainers instead. Finding out *where* to
-bring an observation is a contribution in its own right.
-
-There’s a connection in the other direction, too. Sugar’s contributors
-use Makim to work on their documentation. Meanwhile, one of
-[Makim’s automated tests](https://github.com/sciops-org/makim/blob/48e09d4d57f69b7247531460b31d82aa58fecf20/tests/smoke/.makim-sugar.yaml)
-uses Sugar to start services and run a command inside a container. The
-people developing one tool are users of the other.
+Sharing the work of building, testing, and running software is part
+of a practice called **DevOps**. A shared task file gives the people
+who write the software and the people who keep it running a way to
+repeat the same steps and suggest improvements.
 
 The acknowledgments in the
 [Makim README](https://github.com/sciops-org/makim#support--acknowledgments)
@@ -253,81 +264,83 @@ development and maintenance, and recognize institutional support from
 Open Science Labs. They also explain how financial contributions can
 support testing, documentation, and ongoing care.
 
-This network of people, projects, and organizations is what we mean by
-the **open source ecosystem**. You’ve traced a small part of it by
-following a single command from a library workshop to the tools behind
-the book you’re reading.
+These connections between users, projects, and organizations form
+part of the **open source ecosystem**. You can start exploring it
+with a simple question about a project you use. What do the people
+who make it depend on to do their work?
 
-### Two questions about sharing a change
+### Two decisions about sharing a change
 
-Suppose a city employee who helps the library writes a clearer example
-for Sugar’s documentation during work hours. She has two questions.
+Ana has written a short explanation of how the library volunteers set
+up their first task. She thinks it might help other people learning
+Makim.
 
-*“Can I share this example as part of my job?”* Some cities, universities,
-and companies have an **Open Source Program Office (OSPO)**, a team that
-helps people use and contribute to open source projects. If her city has
-one, it can help her find out what she can share and how to credit the
-people who worked on it.
+Since she wrote it as part of her job at the city library, she asks
+who can give her permission to share it. Some public institutions,
+universities, and companies have an **Open Source Program Office
+(OSPO)**. This team helps staff use and contribute to open source
+projects. If Ana’s city has one, it can help her find out what she
+can share and whom to credit.
 
-*“Would this example help other people using Sugar?”* That’s a question
-for Sugar’s community. She can look for a discussion about profiles and
-explain where the library volunteers got stuck. The project’s maintainers
-might suggest adding one sentence to an existing example.
+There’s a second decision. Would a story about a walking guide make
+Makim’s introduction easier to follow? Ana can ask in the project’s
+public discussion space. A **maintainer**, someone who takes ongoing
+responsibility for a project, might invite her to try the example
+with a newcomer and report where they get stuck.
 
-The way a project assigns responsibilities and makes decisions is called
-**governance**. For a closer look at how projects and public institutions
-work together, see [Recommended Reading](../appendices/recommended-reading.qmd).
+How a project assigns responsibilities and makes decisions is called
+**governance**. For examples from open source projects and public
+institutions, see [Recommended Reading](../appendices/recommended-reading.qmd).
 
 ## Principles and Values
 
-Back at the library, you help six volunteers try the website guide. The
-guide asks them to preview their changes and then check the public page.
-Four volunteers pause after the preview. One of them asks, “How do I
-know when it’s safe to tell people the room has changed?”
+A month later, you get a message from Ana.
 
-You remember the two screenshots from Friday afternoon. You also remember
-how easy it was to assume you were both looking at the same page.
+> We’ve just made both editions of next month’s guide. Could you try
+> the bakery stop again using the PDF on your phone? You spotted
+> something we missed last time.
 
-**Be precise about what you know.** Four people paused. One told you why.
-You have a theory about what confused the others. Keep those observations
-separate. You can learn a lot from six people in a workshop without
-assuming that everyone has the same problem.
+The volunteers have used their new Makim task. The PDF opens, and both
+versions say “courtyard.”
 
-**Look for the work people have already done.** Search the team’s shared
-conversations for phrases like “still seeing the old page.” Someone may
-have explained how the team publishes updates or written instructions for
-checking the public site. If you use their explanation, give them credit.
+You scroll down to the bakery stop. “Look behind the newspaper rack.”
+The bakery replaced it with a bench last week.
 
-**Make it easy for others to help.** Suppose you try adding the note about
-`localhost` to a copy of the guide. You might follow up in the library’s
-existing discussion with a message like this.
+The clue you suggested is now wrong in both editions.
 
-> Four people in today’s workshop paused at “Preview your changes.” One
-> asked when visitors would see the new room number. We tried adding a
-> sentence about the preview address and a link to the public calendar.
-> Everyone could then tell which page visitors would see.
+**Start with what you know.** You walked past the bakery yesterday and
+saw the bench. You can still see the ticket window from the pavement.
+You have no idea how long the bench will be there.
+
+**Look for work already in progress.** Before starting a new discussion,
+you check the volunteers’ notes on the bakery. Someone has already
+asked for directions that will work even when the shop is closed.
+That’s a good place to offer what you’ve learned.
+
+**Make it easy for others to help.** You go back to the bakery with a
+friend who has never taken the walk. You read her a new version of the
+clue. Later, you reply in the discussion.
+
+> The newspaper rack is gone. I tried this clue with a friend who’d
+> never seen the ticket window.
 >
-> Would it help to put that link next to the preview instructions? I can
-> try the revised guide with the next group.
+> “Stand on the pavement facing the bakery. Look just to the left of
+> the door for a little brass grille.”
+>
+> She spotted it straight away. Could someone try those directions
+> after the bakery closes?
 
-The message gives people a situation they can picture, a small change
-you tried, and an offer to follow up. You can explain what happened
-without sharing anyone’s private messages or screenshots.
+**Follow up.** Another volunteer visits that evening and discovers
+that a metal shutter covers the grille at closing time. You thank him
+and agree to add “during opening hours” to the clue. Once the team
+publishes the update, you open the public page and download a fresh
+copy of the PDF to check that readers can find the new wording in both.
 
-**Respect the answer.** A maintainer might explain that the library has
-a separate checklist for publishing changes. Linking to it could save
-the team from having to update the same instructions in two places.
-
-Those habits depend on effort from both sides. If you’re the experienced
-person answering, imagine how much easier it is for a newcomer to act on
-“Here’s the guide we use. Could you tell us where the volunteers got stuck?”
-than on “Read the docs.”
-
-For a view from the other side of the conversation, the people who wrote
-*The Open Source Way* offer practical advice on
+Think about Ana’s invitation. She remembered what you’d helped with,
+told you why she was asking, and gave you a task you could do on your
+phone. You can do the same for the next person who helps you. For
+more ideas, see *The Open Source Way* on
 [helping users become contributors](https://guidebook.theopensourceway.org/growing-contributors/from-users-to-contributors).
-One habit you can borrow right away is to explain where to find a setting
-when you suggest changing it.
 
 ## Common Misconceptions
 
@@ -352,19 +365,22 @@ charge might give you very few of those rights.
 You can make your own version under the terms of the license. A version
 that develops independently of the original is often called a **fork**.
 The people who maintain the original project decide which changes they’re
-prepared to support. Imagine asking Makim to open a browser every time
-a task finishes. That might be handy when you’re previewing a website.
-What should happen when the task runs overnight on a computer with no
-screen? Discussing the idea early can uncover uses you hadn’t considered.
+prepared to support.
+
+Suppose a volunteer changes Makim to ask “Are you sure?” before every
+task. That might reassure someone publishing the library guide for the
+first time. But this book’s [automated build](https://github.com/freecampus/open-source-book/blob/6341912b9b86b2106fb47140a0916649ce6e7f73/.github/workflows/docs.yml#L34-L37)
+runs on a computer where nobody is waiting to type “yes.” Discussing
+the idea early might lead the volunteer to make the prompt optional.
 
 ### “I need a long list of contributions before I belong here.”
 
-Imagine you’re preparing the next library workshop. Would you rather know
-how many edits someone made last month, or which instruction helped a
-volunteer check the public page?
+Think about the volunteer who walked past the bakery after closing.
+It took one reply to explain why a walker following the guide in the
+evening would never find the ticket window.
 
 It’s reasonable to want a record of your work. Keep one that tells a
-useful story. Save the original guide, the change you made, and a note
+useful story. Save the original clue, the change you made, and a note
 about what happened when you tried it. Mention who helped you and what you
 still don’t know. You now have something another team can use and a
 concrete example of how you work with others.
@@ -374,13 +390,13 @@ concrete example of how you work with others.
 The next time a piece of software surprises you, write down what you were
 trying to do in the words you used *before* you learned the answer.
 
-For the workshop, that might be just one line.
+Think back to the question you might have asked on the library steps.
 
-> Why does my phone still show the old room number?
+> Why does the guide I downloaded say to meet somewhere else?
 
-Try those words in the project’s help pages. Notice where they take you.
-You may find exactly the answer you needed. You may discover that the
-answer makes perfect sense once you know to search for *local preview*.
+At that point, you’d never heard of Makim. You knew which link you
+had tapped, what you expected, and where you ended up. That was enough
+for the volunteer to find the missing step.
 
 Keep that note for [Finding Your Place](02-finding-your-place.qmd). It gives
 you a way to begin with a project you already use and a question you

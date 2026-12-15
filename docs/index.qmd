@@ -11,48 +11,53 @@
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 :::
 
-Imagine your local library runs a website where volunteers share free
-workshop materials. They maintain the site as an open source project. On
-Friday afternoon, a friend on the team sends you a message.
+It’s five past nine on Saturday morning. You’re sitting on the front
+steps of your local library. The only other person there keeps looking
+at his watch. Finally, he turns to you.
 
-> Could you check the page for tomorrow’s workshop? We moved it to Room 12.
+“Are you here for the history walk too?”
 
-You open the page on your phone. The heading says Room 12. The directions
-at the bottom still say Room 8.
+You open the neighborhood guide you saved on your phone last night
+so you could follow the route offline. The first line says, “Meet on
+the front steps of the library at 9 a.m.”
 
-You send her a screenshot. A minute later, she sends one back. On her
-screen, both places say Room 12.
+Just then, Ana, the librarian who leads the walk, comes around the
+corner. “I thought I’d better check the old meeting place,” she says.
+She opens the library website on her phone. The first line of the
+guide reads, “Meet in the library courtyard at 9 a.m.”
 
-You spend the next ten minutes refreshing the page, trying another browser,
-and wondering whether you’re looking at the same website. Eventually, you
-ask her to send you the address at the top of her screen.
+“Could you tap *Download PDF*?” you ask.
 
-Where you expected to see the library’s web address, you see `localhost`.
+She does. “Meet on the front steps.”
 
-Your friend has been looking at a preview on her own computer. You’ve been
-looking at the page the public can see. That explains why you agree on the
-heading and disagree about the directions.
+The three of you catch up with the group. Over the next hour you learn
+that the bakery used to be a cinema and that you can still see the old
+ticket window if you know where to look.
 
-The library team uses [Makim](https://github.com/sciops-org/makim), an
-open source tool that lets people give short names to jobs they do over
-and over. The volunteers chose the name `docs.preview` for the task that
-lets them check their edits on their own computers. Publishing the changes
-takes a separate step. Your friend publishes the correction, and you
-check the public page again.
+On the way home, you notice a link at the end of the guide labeled
+*Tell us about a problem*. You leave a short message for the volunteers
+who maintain the guide.
 
-> Room 12, top and bottom. See you tomorrow!
+> On the history walk page, the meeting place is the courtyard. If you
+> tap *Download PDF* on that page, the first line still says to meet on
+> the front steps. Two of us waited there this morning.
 
-A week later, a new volunteer asks in the team’s group chat why her changes
-aren’t showing up. You know just what to ask. Once you’ve figured it out
-together, you suggest adding a line to the volunteer guide.
+That afternoon, a volunteer replies.
 
-> If you see `localhost` in place of the library’s web address, you’re
-> looking at a local preview. Open the public calendar to check what
-> visitors see.
+> Thanks for telling us where you got the file. We write the guide once
+> and make two editions from it. I updated the web pages on Thursday
+> and forgot to make a new PDF. I’ve replaced it now. Could you check?
 
-You’ve just helped improve the library’s project. All it took was a phone,
-a reason to check the page, and a question that two people could answer
-together.
+You download a fresh copy. It says “courtyard.” You write back to let
+the volunteer know.
+
+The guide is a community project. The volunteers share the text and
+the open source tools they use to publish it. They invite readers to
+help improve both. You came to learn about your neighborhood. In the
+process, you found a problem the people who made the guide had missed,
+showed them how to see it for themselves, and checked their fix.
+
+That’s a contribution. It began with using the guide.
 
 ## Who This Book Is For
 
@@ -75,10 +80,9 @@ tool, you already have something to offer.
 You’ll learn what makes software open source, how to choose a project,
 and where to find the people who use and maintain it.
 
-Suppose you want to add that note to the volunteer guide. How
-would you find out whether someone is already updating it? Where would you
-suggest the change? What if a reviewer thinks the instructions belong
-somewhere else?
+Suppose you’d like to help the library keep the two editions in step.
+How would you find out what the volunteers have already tried? Which
+parts could a tool handle for them? Where would a reader’s eye help most?
 
 We’ll follow a change from the first question in a community forum to the
 conversation with the people who review it. Along the way, you’ll learn
@@ -107,12 +111,9 @@ Your notes can stay private. You can read the whole book without opening
 an issue or submitting a change. When you do have something to share,
 look for an existing conversation first.
 
-Imagine a maintainer has already suggested a fix and is waiting to hear
-whether it worked. Trying it on your phone and reporting what happened
-could save them an evening of guesswork. A single reply can be enough.
+Think back to the library steps. You could have told the volunteers
+that the meeting place was wrong. They might have opened the website,
+seen “courtyard,” and wondered what you meant.
 
-A month later, another volunteer asks why the page on her phone looks
-different from the one on her computer. By the time you open the group
-chat, someone has already asked her to check the two addresses.
-
-You recognize the name. It’s the person you helped.
+What made the difference was a detail you knew because you’d used the
+guide yourself. You’d tapped *Download PDF*.
