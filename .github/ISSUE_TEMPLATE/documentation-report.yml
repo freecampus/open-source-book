@@ -19,7 +19,7 @@ body:
   - type: input
     attributes:
       label: Documentation page or file
-      description: Paste the URL or repository path, such as docs/chapters/finding-your-place.qmd.
+      description: Paste the URL or repository path, such as docs/chapters/02-finding-your-place.qmd.
     validations:
       required: true
 

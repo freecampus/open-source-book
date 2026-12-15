@@ -1,104 +1,94 @@
 # Preface {.unnumbered}
 
-*This book is in development. The chapters and appendices are currently outlines.*
+*This book is in development. Chapter 1 and the first [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 2–12 and the other appendices are outlines.*
 
 ::: {.content-visible when-format="html"}
-[Read online](chapters/discovering-open-source.qmd){.btn .btn-primary}
+::: {.fc-actions}
+[Read online](chapters/01-discovering-open-source.qmd){.btn .btn-primary}
 [Download PDF](open-source-journey.pdf){.btn .btn-outline-primary download=""}
+[Install app](install.html){.btn .btn-outline-primary data-fc-install=""}
+:::
 :::
 
 ::: {.content-visible when-format="typst"}
 Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 :::
 
-Imagine you and a friend have just recorded the first episode of a podcast.
-You edit the interview in an open source audio editor, save your work, and
-send her the file. A minute later, she writes back.
+Imagine you’re applying for your first internship. One question gives
+you pause.
 
-> How do I play this on my phone?
+> Tell us about a time you worked with someone else to solve a problem.
 
-You open the file on your computer. It plays perfectly. You send it again.
-Same problem.
+You could talk for an hour about what you’ve learned on your own.
+You’ve followed tutorials, built a few things, and spent an entire
+afternoon tracking down a mistake that took seconds to fix. But where
+do you get experience working with other people?
 
-Eventually, you find an answer in the editor’s community forum. **Save**
-keeps your project so you can edit it later. **Export** creates an audio file
-you can share. You export an MP3. A few minutes later, your friend writes
-back again.
+“Try contributing to open source” is common advice. It leaves out the
+part many of us find hardest. How do you join a group of people who are
+already working together?
 
-> Sounds great. Can we cut the part where your dog barks?
+One way in is to start as a user. Choose something you’d like to do
+and try doing it with software that interests you. You’ll have a reason
+to read the instructions, a way to judge whether they work, and a
+question worth asking if they don’t.
 
-A week later, someone in the forum asks the same question about playing a
-recording on a phone. You remember exactly which two words confused you.
-You explain the difference, link to the instructions, and ask whether they
-can play the recording now.
+For instance, you might find a discussion about a form you’ve had
+trouble using. Someone has asked whether the problem still happens on
+a phone. You try it again and reply.
 
-You’ve just made your first contribution.
+> I can fill in every field on my phone, but I can’t see the Send
+> button. When I turn the phone sideways, it appears.
 
-It’s easy to overlook moments like that one.
-Using the editor gave you something valuable to share. You knew where a
-beginner might get stuck, and you knew which words would have helped you
-get past it. If the question keeps coming up, you may even know where to
-add a sentence to the editor’s getting-started guide.
+Someone who tested the form on a laptop now has a way to see the
+problem for themselves. If they suggest a fix, you’re in a good
+position to check it. That’s one way collaboration begins.
 
 ## Who This Book Is For
 
-We wrote this book for first-time contributors, including
-Google Summer of Code (GSoC) candidates. You might use a tool every day and
-know very little about the people who make it. You might be an experienced
-programmer joining a public project for the first time. You might still be
-looking for a project that interests you.
+We wrote this book for first-time open source contributors, including
+Google Summer of Code (GSoC) candidates. You might be learning on your
+own, bringing years of experience to a new community, or working with
+people across languages and time zones for the first time.
 
-Learning a skill, finding a mentor, and building a portfolio are all good
-reasons to begin. As you explore a project, take time to find out what the
-people there hope to accomplish, too. Where do your interests overlap?
+You can start without knowing how to program. People who translate
+instructions, answer questions, test changes, and explain what they
+find confusing all help shape the software others use.
 
-You can start without knowing how to program. If you can describe where you
-got stuck, translate a confusing instruction, or show a friend how to use a
-tool, you already have something to offer.
+Wanting to build a portfolio, meet a mentor, or find work is a good
+reason to begin. As you get to know a project, pay attention to what
+its community hopes to accomplish. Look for work that helps someone
+else while teaching you something you want to learn.
 
 ## What You Will Learn
 
-You’ll learn what makes software open source, how to choose a project,
-and where to find the people who use and maintain it.
+We’ll explore what makes software open source, how people decide which
+changes to accept, and what keeps a project going. We’ll also look at
+the everyday decisions you face as a contributor.
 
-Suppose you want to add that sentence to the audio editor’s guide. How
-would you find out whether someone is already updating it? Where would you
-suggest the change? What if a reviewer thinks the instructions belong
-somewhere else?
+- Where can you find out whether someone is already working on a problem?
+- When is it worth starting a new discussion?
+- What information helps another person check your work?
+- How do you respond when a reviewer suggests a different approach?
 
-We’ll follow a change from the first question in a community forum to the
-conversation with the people who review it. Along the way, you’ll learn
-how to report a problem others can reproduce, what automated checks can
-tell you, and how to respond when someone disagrees with you.
-
-We’ll also look at what keeps a project going. Who decides which changes
-to accept? What does the license let you do with the software? How do
-people pay for the work, share responsibilities, and make room for new
-contributors?
+Along the way, you’ll learn how people use tools to discuss, test, and
+share changes. Each community has its own habits. Learning how to
+recognize them will help you wherever you choose to participate.
 
 ## How to Use This Book
 
-Choose one piece of software you’d like to use for a real task. Keep it in
-mind as you read. If you’re new to open source, start with
-[Discovering Open Source](chapters/discovering-open-source.qmd).
-If you already have a project in mind,
-[Finding Your Place](chapters/finding-your-place.qmd) will help you explore it.
+Start with [Discovering Open Source](chapters/01-discovering-open-source.qmd).
+You can follow the examples on a phone or read the PDF offline.
 
-Keep a few notes while you work. Write down what you wanted to do, what you
-tried, and the moment something surprised you. If you couldn’t get started,
-record the last step that made sense. That detail can be hard to remember
-once you know the answer.
+As you read, think of a tool you use for a real task. Keep a few notes
+in your own words. What were you trying to do? What did you try first?
+Where did you have to stop and think?
 
-Your notes can stay private. You can read the whole book without opening
-an issue or submitting a change. When you do have something to share,
-look for an existing conversation first.
+Your notes can stay private. You may find an answer in an earlier
+discussion, discover that someone needs help testing a fix, or decide
+to explore a different project. Give yourself time to find out which
+response would help.
 
-Imagine a maintainer has already suggested a fix and is waiting to hear
-whether it worked. Trying it on your phone and reporting what happened
-could save them an evening of guesswork. A single reply can be enough.
-
-And if you’re wondering whether your answer in the audio editor’s forum
-made a difference, imagine coming back a month later. Someone else has asked
-how to share a recording. This time, there’s already a clear, friendly answer.
-
-You recognize the name. It’s the person you helped.
+Once you know how something works, it can be surprisingly hard to
+remember what puzzled you the first time. Those early notes are worth
+keeping.

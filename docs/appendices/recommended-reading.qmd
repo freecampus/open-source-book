@@ -1,1 +1,50 @@
 # Recommended Reading
+
+## Who decides what a project accepts?
+
+Start with [Leadership and Governance](https://opensource.guide/leadership-and-governance/)
+in GitHub’s *Open Source Guides*. Look for the different ways people can
+take responsibility for a project, from sorting incoming reports to
+organizing community events.
+
+Then read how [PostgreSQL’s core team](https://www.postgresql.org/developer/core/)
+describes its own responsibilities. The team coordinates releases and
+can step in when people can’t reach agreement. It generally leaves
+discussions about technical direction to public forums. Knowing that
+distinction can help you decide where to bring an idea.
+
+## How do organizations contribute?
+
+The TODO Group’s [*OSPO Book*](https://ospobook.todogroup.org/) explains
+how an Open Source Program Office (OSPO) helps people participate in
+open source through their work.
+[Chapter 4](https://ospobook.todogroup.org/04-chapter/) describes four
+stages of engagement. Here’s what each could look like in a library system.
+
+- **Consumer.** The libraries use a shared catalog tool.
+- **Participant.** They help fund a gathering of the tool’s users.
+- **Contributor.** A librarian writes a missing example for the user guide.
+- **Leadership.** The libraries publish a tool they built for importing
+  catalog records and commit staff time to maintaining it.
+
+The same library system could do all four at once across different
+projects. These stages describe an organization’s involvement. They
+tell you little about how welcome a newcomer feels or how much a single
+contribution matters.
+
+For the background to this model, see Ibrahim Haddad’s
+[*A Guide to Enterprise Open Source*](https://www.linuxfoundation.org/research/guide-to-enterprise-open-source),
+published by the Linux Foundation.
+
+## Open source at the United Nations
+
+[Open Source United](https://opensource.un.org/en/about-us) brings people
+from United Nations agencies together to share software and experience.
+The [UN Open Source Principles](https://opensource.un.org/en/news/united-nations-open-source-principles)
+encourage teams to contribute back to the projects they use and to
+provide documentation.
+
+The [UN Open Source Week 2025 program](https://www.un.org/digital-emerging-technologies/content/open-source-week-2025)
+includes a track called *OSPOs for Good*. It offers a wider view of how
+public institutions in different countries can work together through
+their open source offices.

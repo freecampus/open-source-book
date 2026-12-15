@@ -3,8 +3,14 @@
 _Communities, Culture, and Contributions_
 
 FreeCampus is developing this book for first-time open source contributors. The
-outline includes a preface, 12 chapters, and eight appendices. Chapter text will
-follow in later contributions.
+[preface](docs/index.qmd),
+[chapter 1](docs/chapters/01-discovering-open-source.qmd), and the first
+[recommended readings](docs/appendices/recommended-reading.qmd) are ready to
+read. Chapters 2–12 and the other appendices are outlines.
+
+Choose **Install app** on the book’s home page or in a page footer to open the
+book from your home screen. The app uses the internet. Choose **Download PDF**
+for offline reading.
 
 ## Preview the book
 
@@ -22,12 +28,26 @@ To build both editions, run `quarto render docs --to all`. Open
 
 The [preface](docs/index.qmd), [chapters](docs/chapters/), and
 [appendices](docs/appendices/) are Quarto Markdown files. Both editions follow
-the [same reading order](docs/_quarto.yml). Edit the existing file for each
-chapter and let Quarto generate the numbering.
+the [same reading order](docs/_quarto.yml). Start each chapter filename with its
+two-digit position and a dash, as in `01-discovering-open-source.qmd`. Quarto
+numbers the headings automatically.
 
 For the full local checks, create the environment with
 `conda env create --file conda.yaml`, run `conda activate freecampus-course`,
 then run `poetry install` and `poetry run makim all.ci`.
+
+## Preview pull requests on Netlify
+
+Open the **Deploy Preview** check on a pull request to read the proposed changes
+online. The same preview URL updates after each successful build. The preview
+includes the PDF generated from that revision.
+
+For initial setup, connect `freecampus/open-source-book` to Netlify, use `main`
+as the production branch, and enable Deploy Previews for pull requests. Leave
+the base directory at the repository root. [netlify.toml](netlify.toml) installs
+Quarto and Poetry, runs the same `makim docs.build` task as CI, and publishes
+`docs/_site/`. Fork previews may need approval under the project's
+[untrusted deploys policy](https://docs.netlify.com/deploy/deploy-overview/#untrusted-deploys-policy).
 
 ## Publish to GitHub Pages
 
