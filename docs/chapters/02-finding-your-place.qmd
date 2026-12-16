@@ -1,47 +1,67 @@
 # Becoming a User
 
-“How do I get all the passages I highlighted into one file?”
+“How bright was the star at 9:25?”
 
-Suppose you’re reading a book for a class. You search the help pages
-of your reading app for *highlights*. Eventually you find a section
-called *Export annotations*. A few moments later, every passage you
-marked is in a document you can open on your phone.
+You trace the line on your graph. “About 95% as bright as it was
+at nine.”
 
-A week later, you sit down to write your essay. You find just the
-quotation you need. Which page did it come from?
+Your lab partner checks the observing log. The entry for 9:25 is
+one word. *Clouds.*
 
-It took a few minutes to learn how to export your highlights. It took
-a week to discover what you needed to keep with them.
+Imagine you’re preparing a report for an astronomy class. Last
+night your group set out to measure a star’s brightness every five
+minutes. Clouds rolled in just after the reading at 9:10. By the
+time you could take another, it was 9:40.
+
+To make the graph, you used a notebook your instructor shared, a
+document that combines explanations with code you can run. You
+replaced the sample data with your group’s six readings. An open
+source **plotting library**, a collection of code for drawing
+graphs, did the rest.
+
+The library drew a line from each reading to the next. What happens
+if you ask it to draw just one dot for each reading instead?
+
+![](../assets/star-brightness.svg){fig-alt="The line crosses 95% at 9:25. The same six readings shown as dots leave a gap between 9:10 and 9:40, when no measurements were taken."}
+
+Now you can see the half hour your group spent waiting for the sky
+to clear. The star appeared dimmer at 9:40 than at 9:10. How quickly
+did its brightness change? Those six readings can’t tell you.
 
 ## Why Users Matter
 
+The library drew the line across the gap because the readings at
+9:10 and 9:40 were next to each other in your data. The person who
+wrote that part of the library knows how it connects the points.
+You know how easy it was to mistake a point on the line for a
+measurement your group took.
+
+Suppose the library’s tutorial uses an example with a reading every
+five minutes, all evening long. The instructions work just as well
+with your data. Only when you use them to answer a question for
+your class do you see what the example leaves out.
+
+If the people writing the tutorial asked what would have helped
+you, you’d have a specific example to share.
+
+> Clouds interrupted our observations, but you couldn’t tell from
+> our graph. Could you include an example with a gap in the data?
+> Seeing the dots on their own helped me understand what the line
+> was doing.
+
+A student working with readings from a weather station that lost
+power might find that example useful, too. You can recognize the
+problem and explain why it matters long before you know how the
+library draws a line.
+
 If you kept a question from [Discovering Open Source](01-discovering-open-source.qmd),
-think about what happened after you found the answer. What did you do
-with the result?
+think about what you were doing when it came up. What would someone
+who writes the software need to know about your situation to
+understand why you asked?
 
-That part of your experience can be hard for the people who build
-software to see. They can open the exported document and check that
-every passage is there. They may never see you searching the book
-again for a page number the document left out.
-
-Someone reading a novel for a book club might use the same feature
-to choose passages for a discussion. They’d love to keep the questions
-they wrote in the margins next to each passage. A teacher preparing a
-handout might want to leave those personal notes out.
-
-All three readers could have followed the same instructions and
-successfully exported their highlights. Each knows something different
-about what makes the result useful. If the team ever considers changing
-what goes into that file, those differences matter.
-
-You bring that kind of knowledge to a project through the things you
-already do. You know what your teacher expects in an essay, how your
-colleagues share files, or where your phone loses its connection on
-the way home. It can take someone outside your situation a long time
-to discover what seems obvious to you.
-
-You can read a hundred books with that app and never contact the
-people who made it. Being a reader is reason enough to use it.
+You may simply want to finish your astronomy assignment. That’s a
+good reason to use the library, whether or not you ever decide to
+join a discussion about it.
 
 ## Finding Something Worth Using
 
@@ -132,20 +152,35 @@ your first question might be “Where will people watch it?”
 
 ## Developing a User’s Perspective
 
-There are things you’re especially well placed to notice on your first
-day with a project. A month later, you’ll have a different kind of
-knowledge. Both are valuable.
+Suppose you’re using a statistics library for a biology field course.
+Your group counts herons at a pond for ten minutes each morning.
+On Monday you see four. On Tuesday you see none. On Wednesday
+nobody makes it to the pond.
 
-On the first day, you remember looking for *highlights* before you
-learned the word *annotations*. If you show a friend how to use the
-reading app that evening, you’ll probably mention both words. A month
-later, you may go straight to the menu without remembering that you
-ever had to look for it.
+You want the average number of herons seen per visit. Tuesday’s
+zero belongs in the calculation. Counting Wednesday as another zero
+would mean telling the library you made three visits. You made two,
+so your average is two herons per visit.
 
-By then you may have discovered that you can tap a passage in the
-app’s list of highlights to return to its place in the book. You’ve
-found a quick way to look up those missing page numbers. You also
-know to do it while you still have the book on loan.
+When you first open the documentation, you might search for “how
+to skip empty cells.” A classmate shows you the section called
+*Missing values*. That’s where you learn how to tell the library to
+leave Wednesday out of the average.
+
+A month later, you may go straight to that section. By then you’ve
+learned something else. When someone leaves a box blank on the
+group’s field sheet, you can’t tell whether they saw no birds or
+stayed home.
+
+The next time your group prepares a sheet, you might add a short
+instruction.
+
+> Write 0 if you visited the pond and saw no herons. If you missed
+> the visit, mark it as “no visit.”
+
+On your first day, you knew which words a newcomer might search
+for. After a month, you know how a small change in the way people
+collect observations can make the results easier to trust.
 
 ### Notice what works well
 
