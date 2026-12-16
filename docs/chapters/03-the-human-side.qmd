@@ -181,11 +181,15 @@ as a template for their code of conduct. The Django community,
 for example, adapted version 3.0 of the Covenant to write
 [its own code of conduct](https://www.djangoproject.com/conduct/).
 
-If you experience or witness harassment, look for the project’s
-private reporting channel. You can ask for help without confronting
-the person first. [Django’s reporting guide](https://www.djangoproject.com/conduct/reporting/)
-explains where to report a possible violation, what information
-to include, and what happens next.
+For an example of how one community handles reports of misconduct,
+see [Django’s reporting guide](https://www.djangoproject.com/conduct/reporting/).
+It explains what to include in a report and how the Django team
+responds.
+
+If you experience or witness harassment, **follow your own
+community’s reporting instructions** and use the private channel
+it recommends. You can ask for help without confronting the
+person first.
 
 What does respectful disagreement sound like when you’re writing
 to someone you’ve never met? We’ll explore that in
