@@ -19,8 +19,11 @@ replaced the sample data with your group’s six readings. An open
 source **plotting library**, a collection of code for drawing
 graphs, did the rest.
 
-The library drew a line from each reading to the next. What happens
-if you ask it to draw just one dot for each reading instead?
+So where did that 95% come from? You search the project’s forum for
+“gaps in a line graph.” Someone working with weather data had a
+similar question. In one of the replies, a user suggests drawing a
+dot for each reading and leaving out the lines. You find the
+instructions in the library’s guide and run the notebook again.
 
 ![](../assets/star-brightness.svg){fig-alt="The line crosses 95% at 9:25. The same six readings shown as dots leave a gap between 9:10 and 9:40, when no measurements were taken."}
 
@@ -30,38 +33,65 @@ did its brightness change? Those six readings can’t tell you.
 
 ## Why Users Matter
 
-The library drew the line across the gap because the readings at
-9:10 and 9:40 were next to each other in your data. The person who
-wrote that part of the library knows how it connects the points.
-You know how easy it was to mistake a point on the line for a
-measurement your group took.
+In your table, the row after 9:10 is the one for 9:40. The library
+joined those two readings with a straight line. Halfway between
+them, the line crosses 95%. That’s an estimate you’d get if you
+assumed the brightness changed at a steady rate.
 
-Suppose the library’s tutorial uses an example with a reading every
-five minutes, all evening long. The instructions work just as well
-with your data. Only when you use them to answer a question for
-your class do you see what the example leaves out.
+You go back to the library’s tutorial. Its example has a reading
+every five minutes, all evening long. It shows you how to draw
+both graphs. Your night at the telescope gave you something the
+tutorial was missing. You can show another student *when* the
+choice matters.
 
-If the people writing the tutorial asked what would have helped
-you, you’d have a specific example to share.
+### An explanation another student can use
 
-> Clouds interrupted our observations, but you couldn’t tell from
-> our graph. Could you include an example with a gap in the data?
-> Seeing the dots on their own helped me understand what the line
-> was doing.
+Imagine you decide to write a short blog post called *What a Line
+Graph Can Hide on a Cloudy Night*. You open with the question about
+9:25, show how you made both graphs, and link to the tutorial and
+the forum reply that helped you.
 
-A student working with readings from a weather station that lost
-power might find that example useful, too. You can recognize the
-problem and explain why it matters long before you know how the
-library draws a line.
+A classmate reads your draft and asks, “What did you put in the
+table for 9:25? Did you leave that cell blank?”
+
+There wasn’t a row for 9:25. You add the six rows to your draft so
+readers can see exactly what went into the graphs. This time your
+classmate can recreate both graphs without borrowing your notebook.
+You publish the post and share it with your class.
+
+### Would it help the project, too?
+
+Suppose the project’s contribution guide invites suggestions in
+a public discussion about the tutorial. You read the discussion
+and see that nobody has mentioned gaps in the data. You could
+share a link to your post with a short offer.
+
+> In our astronomy class, a line graph made it look as if we’d
+> measured a star’s brightness while it was behind clouds. Plotting
+> the readings as dots made the gap visible. I wrote up the example
+> with both graphs and the six readings we used.
+>
+> Would a short comparison like this fit after the tutorial’s first
+> graph? I’d be happy to draft it using a copy of the tutorial’s
+> data with a few readings removed.
+
+The team can understand the idea without reading the whole post.
+They might welcome the example, suggest a different place for it,
+or want to keep the tutorial short. Even if nobody replies, your
+classmate already has an example they can use.
+
+In this case, the discussion is enough. Some projects ask people
+to propose a change by opening an **issue**, a record the team
+uses to track work. Follow the project’s guidance and check for an
+existing conversation before starting another one.
 
 If you kept a question from [Discovering Open Source](01-discovering-open-source.qmd),
-think about what you were doing when it came up. What would someone
-who writes the software need to know about your situation to
-understand why you asked?
+think about what helped you find the answer. What detail would
+you want to pass along to someone facing the same problem?
 
-You may simply want to finish your astronomy assignment. That’s a
-good reason to use the library, whether or not you ever decide to
-join a discussion about it.
+Sometimes a few words between classmates are enough. You can ask
+for help or report a problem at any point. Writing about what you
+learn is always your choice.
 
 ## Finding Something Worth Using
 

@@ -32,48 +32,19 @@ challenges.
 
 Start with a question someone has a reason to care about. A surprising result, a
 decision with consequences, or a mismatch between two observations can draw
-readers in. In chapter 2, a graph seems to tell students how bright a star was
-at the very moment clouds blocked their view.
+readers in. Make clear what depends on the answer.
 
-Vary the fields across the book. Draw from engineering, digital signal
-processing (DSP), biology, physics, chemistry, finance, statistics, mathematics,
-astronomy, weather and climate, public health, medicine, and other areas of
-study, work, or everyday life.
-
-Show how a user’s knowledge of the field shapes what they notice and what they
-can offer the community. Consider questions like these.
-
-- **Weather.** The storm ended before midnight. Why does the chart show the rain
-  falling the next day?
-- **Public health.** Why do different neighborhoods stand out when we switch the
-  map from total clinic visits to visits per 1,000 residents?
-- **Medicine.** A medical student exports lab results from a fictional patient’s
-  chart. Where did the units of measurement go?
+Vary the fields and settings across the book, from science and engineering to
+health, finance, and everyday life. Show how a user’s experience shapes what
+they notice. Give readers enough context to follow the example without
+specialist knowledge.
 
 ## Keep contribution examples project-neutral
 
-Be specific about the task and keep the software generic. Give readers enough
-context to understand the stakes without prior knowledge of the field. A lesson
-on giving useful feedback could open with a student’s question.
-
-> Why did the quieter bird call disappear when I filtered out the hiss?
-
-Imagine the project invites feedback on its noise reduction tutorial in a public
-forum. Here’s how the student might reply there.
-
-> I tried the tutorial on a recording from our bird survey. At the suggested
-> setting, I could hear only one of the two calls. A gentler setting left a
-> little hiss, but I could hear both calls. Would a short clip comparing the two
-> settings help other readers hear the difference?
-
-The survey gives the student a reason to listen for something the tutorial
-authors might have missed. Readers can understand the offer without knowing how
-the filter works or which audio library the student used.
-
-Explain the purpose of a tool before introducing its interface. For instance,
-explain what reviewers need to know about a proposed change before describing
-pull requests or merge requests. Keep commands and screenshots to the minimum
-needed to understand the idea.
+Be specific about the task and keep the software generic. Explain what the
+person wants to accomplish and how the tool helps before introducing its
+interface. Keep commands and screenshots to the minimum needed to understand the
+idea.
 
 ## Choose references for their teaching value
 
@@ -82,10 +53,7 @@ still works, keep the example generic. Avoid promotional language and tours of
 particular repositories.
 
 Name a project or organization when its definition, documented practice, or
-historical role is the subject of the discussion. For example, use the Open
-Source Initiative’s _Open Source Definition_ for licensing criteria, GitHub’s
-_Open Source Guides_ for governance, and the TODO Group’s _OSPO Book_ for Open
-Source Program Offices.
+historical role is the subject of the discussion.
 
 Link to the original source near the claim it supports. Explain why it matters
 in the text so readers can follow the argument offline. Distinguish a
@@ -94,9 +62,29 @@ identify invented scenarios and verify examples attributed to real projects.
 
 ## Show what makes a contribution useful
 
-Start with using the project and listening to the community. Show how readers
-can check existing discussions, respect maintainers’ time, and follow up.
-Sometimes confirming a fix in an existing thread is enough.
+Start with a real need. Show what the user tries, what they learn from existing
+resources and other people, and how that changes their understanding.
+
+Show how users can take initiative with the time and knowledge they have. Make
+it clear who benefits from their work and what they learn from the people they
+help. Look for ways that work can remain useful even if the project never adopts
+it.
+
+When a proposal makes sense, show the contributor checking for related work,
+explaining the need, and offering to take on a specific part of the work. Keep
+the proposal brief and self-contained so maintainers can judge how it fits their
+priorities. Leave room for them to suggest another approach or decline.
+
+Treat using a project as a worthwhile goal in itself. Sharing knowledge outside
+the project is a contribution in its own right. Keep participation voluntary.
+Readers should feel free to ask for help or report a problem at any stage.
+
+Give attention to documentation, translation, testing, mentoring, and support
+alongside code. When discussing portfolios, describe the problem, the people
+involved, and what improved. Counts of issues and pull requests tell readers
+little about the value of that work.
+
+## Respect communication boundaries
 
 In examples of everyday questions, use the public channel the project
 recommends. Explain how other users can help and why a shared answer matters.
@@ -104,17 +92,6 @@ Show direct messages to a mentor or maintainer only when that person has
 explicitly invited private contact about that topic. Keep personal details out
 of public examples. For sensitive concerns, point to the project’s private
 reporting process.
-
-Treat using a project as a worthwhile goal in itself. Show how people can help
-each other outside the repository. A tutorial in a local language or a workshop
-at a university can introduce a project to a new audience. Present these as
-contributions in their own right and leave readers free to decide whether to
-share what they learn.
-
-Give attention to documentation, translation, testing, mentoring, and support
-alongside code. When discussing portfolios, describe the problem, the people
-involved, and what improved. Counts of issues and pull requests tell readers
-little about the value of that work.
 
 ## Before submitting a chapter
 
@@ -125,3 +102,4 @@ little about the value of that work.
 - Do the sources support the claims?
 - Can someone reading offline follow the explanation without opening a link?
 - Is it clear who benefits from the contribution and how?
+- Does the example leave readers free to choose how much to contribute?
