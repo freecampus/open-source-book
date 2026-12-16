@@ -1,13 +1,196 @@
 # The Human Side of Open Source
 
-## Building Meaningful Relationships
+## People matter more than software
 
-## Collaboration and Competition
+You can get the right answer to a question and still leave a
+project’s forum thinking, *I’m never asking anything here again.*
 
-## Empathy, Diversity, and Inclusion
+When you answer someone in public, think of the people reading
+along who haven’t spoken yet. A friendly “I got stuck there,
+too” can help someone decide, *I could ask my question here.*
 
-## The Maintainer’s Perspective
+[Community Over Code](https://www.apache.org/theapacheway/) is
+one of the Apache Software Foundation’s guiding principles.
+[Rich Bowen recalls](https://news.apache.org/foundation/entry/asf_15_community_over_code)
+how Brian Behlendorf explained it. If a project lost
+all its code, a strong community could write it again. If the
+community fell apart, who would look after the software?
 
-## Respecting Time and Boundaries
+## A reason to come back
 
-## Codes of Conduct
+Suppose you’re using an open source mapping tool in a geography
+class. A rainfall map in the tutorial is hard to read. You’d like
+to redraw it, but a contributor named Lina has already posted a
+new version in the project’s forum.
+
+Did you miss your chance to help?
+
+You print the map for your study group and reply in the forum.
+
+> Lina, I can tell light rain from heavy rain on my phone. When
+> I print the map in black and white, both look the same.
+
+Lina writes back.
+
+> I don’t have a printer. If I add stripes for heavy rain, could
+> you try it again?
+
+Finding a first contribution can feel like a race. When someone
+else starts the task you wanted, take a look at their work.
+**What can you check that they can’t easily check themselves?**
+
+You print the revised map and let Lina know the stripes worked.
+She’s learned she can count on you to follow up. You’ve learned
+a way to make your own maps easier to read without color.
+
+When Lina shares the finished map, she thanks you for catching
+something she’d missed. The next time you visit the forum,
+there’s a familiar name you’re happy to see.
+
+In [*Producing Open Source Software*](https://producingoss.com/en/credit.html),
+Karl Fogel recommends being specific when you give credit. That
+advice works for your portfolio, too. Lina designed the map.
+You found a problem and tested her solution.
+
+## Who’s missing from the conversation?
+
+Imagine everyone on a project’s video call likes the idea of
+replacing a written guide with a recorded demonstration.
+
+**The people who most need the written guide may be the ones
+who couldn’t join the call.**
+
+A slow connection can make both meetings and recordings hard
+to follow. A reader who uses a translation tool may also rely
+on the text.
+
+Sometimes a simple question can help the group consider another
+perspective.
+
+> Would it help to share this idea in the forum before we decide?
+> That would give people who couldn’t join the call a chance to
+> respond.
+
+## Respecting each other’s time
+
+Keeping both formats sounds like a good solution. A maintainer
+has to think about the next release, too. If a step changes,
+who will update the video?
+
+[GitHub’s guide for maintainers](https://opensource.guide/best-practices/)
+explains why teams sometimes turn down useful ideas. It helps
+to be clear about what you can offer and for how long.
+
+> I can record a short demonstration this weekend and label it
+> with the version it covers. I can’t promise a new video for
+> every release.
+
+If your plans change, say where you stopped so someone else can
+continue. Respect other people’s limits, too. A mentor who
+reviewed one draft may have no time for the next one.
+
+### Whose time does AI save?
+
+Suppose you’re writing a bug report in a language you’re still
+learning. You ask an artificial intelligence (AI) tool to help
+with the wording. You send the result without noticing a sentence
+the tool added.
+
+> I tried the latest version and the problem is still there.
+
+You’ve only tried the older version installed in your university
+lab. The maintainer fixed that problem last month. Now they’re
+trying to find out how it came back. While they check, another
+contributor is waiting for a review.
+
+Repeated mistakes like this can erode trust. They can leave
+a maintainer wondering whether the next person who writes
+“I tested this” actually did.
+
+The [scikit-learn contribution guide](https://scikit-learn.org/stable/developers/contributing.html#automated-contributions-policy)
+welcomes help with grammar and asks contributors to write their
+own reports. An honest “I couldn’t try the latest version” gives
+the person helping you a useful place to start.
+
+## What you can’t see in a message
+
+A user posts three times in an hour. A maintainer hasn’t replied
+in a week. It’s easy to decide that one is impatient and the
+other doesn’t care.
+
+Maybe the user can’t open a file they need for a presentation
+tomorrow. Maybe the maintainer is looking after a family member.
+You may never know. One way to practice **empathy** is to ask
+yourself, *How would I respond if I knew this person was having
+a difficult day?*
+
+You can take someone’s frustration seriously without taking on
+their deadline. Being under pressure never excuses insulting
+the person trying to help.
+
+### Talking about mental health
+
+Some communities set aside a space for **peer support**, where
+people can talk about mental health and share what helped them.
+Members of the Drupal community, for example, started a
+[mental health group](https://groups.drupal.org/mental-health)
+for this purpose.
+
+If you’d like to share a personal experience, **use only a channel
+the community recommends for that discussion**. Check what’s
+welcome there and who can read your posts. You decide how much
+to share.
+
+If there’s no such channel, look for support outside the project.
+You can still ask your team for time away or help with a task
+without explaining why.
+
+Imagine someone in a peer support group describes feeling anxious
+about returning to a project after months away. They share the
+words that made them feel welcome again.
+
+> Good to see you again! Would a quick summary of what’s changed
+> help you get started?
+
+If you recognize yourself in their story, you may want to share
+what helped you. Ask first whether they’d like suggestions or
+would prefer you to listen. Get permission before repeating
+someone else’s story.
+
+Peer support doesn’t replace professional care. For advice specific
+to your situation, speak with a qualified mental health professional.
+
+If local care is hard to access, free or paid online services may
+be available where you live. Before signing up, check who provides
+the support, their qualifications, any fees, and how the service
+uses your personal information. This [checklist for choosing an online mental health service](https://www.safetyandquality.gov.au/resources/choosing-digital-mental-health-service)
+can help you compare options.
+
+## What you can expect from others
+
+You deserve the same respect on your first day as someone who’s
+been there for years. A project’s **code of conduct** describes
+how people agree to treat one another. Look for a link in the
+README or a file called `CODE_OF_CONDUCT.md`.
+
+It’s fair to question an idea in a meeting. Making fun of the
+speaker’s accent is a personal attack.
+
+Many open source communities use the [Contributor Covenant](https://www.contributor-covenant.org/)
+as a template for their code of conduct. The Django community,
+for example, adapted version 3.0 of the Covenant to write
+[its own code of conduct](https://www.djangoproject.com/conduct/).
+
+For an example of how one community handles reports of misconduct,
+see [Django’s reporting guide](https://www.djangoproject.com/conduct/reporting/).
+It explains what to include in a report and how the Django team
+responds.
+
+If you experience or witness harassment, **follow your own
+community’s reporting instructions** and use the private channel
+it recommends. You can ask for help without confronting the
+person first.
+
+What does respectful disagreement sound like when you’re writing
+to someone you’ve never met? We’ll explore that in
+[Communication and Collaboration](04-communication-and-collaboration.qmd).
