@@ -1,148 +1,90 @@
 # Becoming a User
 
-**Use the software for a task you care about.** You may spot
-something the tutorial leaves out.
+Imagine you’re using an open source library to plot observations
+for an astronomy project. You follow the tutorial and get a graph
+of your first night’s data. Now you have a question the tutorial
+doesn’t cover.
 
-Imagine your astronomy class uses an open source plotting library
-to graph a star’s brightness. How bright was the star at 9:25?
+> How can I compare observations from several nights on one graph?
 
-The graph suggests it was 95% as bright as it was at nine.
-Your observing log says *Clouds*.
+After some searching, you find the answer in a forum discussion
+about “adding a data series.” You try it with your observations
+and get the graph you wanted.
 
-The library drew a straight line between the readings at 9:10 and
-9:40. The 95% is an estimate. In the project’s forum, someone who
-works with weather data suggests plotting a dot for each reading.
+You write a short blog post showing how you did it. You use your
+question as the title and link to the reply that helped you.
+Now your classmates can find the answer without ever having
+heard the term “data series.”
 
-![](../assets/star-brightness.svg){fig-alt="The line crosses 95% at 9:25. The same six readings shown as dots leave a gap between 9:10 and 9:40, when no measurements were taken."}
+## Trying a project for yourself
 
-The dots make the half-hour gap visible. The tutorial showed you
-**how** to draw both graphs. Your night at the telescope taught
-you **when** the choice matters. That’s something you can teach
-the next user.
+To get to know a project, pick a small task you care about.
+You might already use an open source tool that can help. If
+you’re looking for one, ask people who do similar work what
+they use and why.
 
-## Which project should you try?
+Start with a working example from the documentation. Try a
+different option or replace the sample data with your own.
+Changing one thing at a time makes it easier to see which
+choices affect the result.
 
-Start with a tool you already use or a task you expect to repeat.
-Decide what a successful result would look like before you compare
-projects.
+When you get stuck, write down your question in your own words.
+If you kept one from [Discovering Open Source](01-discovering-open-source.qmd),
+you can start there. What did you expect to happen? What happened
+instead?
 
-Suppose you need captions for a class video. Can a classmate follow
-the video on a phone with the sound off?
+## Finding an answer
 
-Look for an open source editor that runs on a device you have.
-Check its website for the license and a tutorial. Before captioning
-the whole video, send your classmate a ten-second sample.
+A tutorial usually shows one way to do something. If you have a
+specific goal, look for a **how-to guide**. To compare the options
+for a feature, try the **reference documentation**. [Diátaxis](https://diataxis.fr/)
+explains how these kinds of documentation answer different questions.
 
-**Try the whole task on a small scale.** A preview in the editor
-can look perfect even when the captions disappear on the phone.
+When you find the term the project uses, write it next to your
+original question. **Keep both versions.** The project’s term
+helps you search its forum or mailing list. Your original wording
+helps you explain the answer to someone new.
 
-## How do you find the right instructions?
+If you’re still stuck, **ask in the public channel the project
+recommends**. The README or contribution guide usually tells you
+where. Explain what you wanted to do, what you tried, and what
+happened. Other users can help, and the answer stays available
+to the next person.
 
-The tutorial got you as far as adding captions. Now you need a
-guide to **exporting** the video, the step that creates the file
-your classmate receives.
+An unexpected direct message (DM) can put pressure on a mentor or
+maintainer to respond personally. Contact them privately only
+when they’ve invited you to do so about that topic. For sensitive
+concerns such as harassment or a possible security issue, use the
+project’s private reporting process.
 
-[Diátaxis](https://diataxis.fr/) describes four kinds of documentation.
-You can recognize them by the questions they answer.
+## Sharing what worked
 
-| Your question | Where to look |
-|---|---|
-| How do I make my first video? | Tutorial |
-| How do I export it with captions? | How-to guide |
-| What does each export option do? | Reference |
-| Why would I save captions in a separate file? | Explanation |
+Suppose you find a discussion about your exact problem. Five
+people suggest different solutions. The last reply says
+“Thanks, that worked!”
 
-The guide describes two options. Making the words part of the
-picture keeps them visible. A separate file lets viewers switch
-captions on and off in a compatible player. If your class can
-upload only one file, you have a reason to try the first option.
+Which one worked?
 
-## Where should you ask?
+When someone helps you, thank them and say which suggestion solved
+the problem. If you had to adapt it, explain what you changed.
+Add that detail to your own notes, too. You may need it again.
 
-For everyday questions, **use the public channel the project
-recommends**. Look in the README or contribution guide for a forum,
-mailing list, or chat. Search past discussions, then explain what
-you tried and where you got stuck.
+Those notes can also help [new people discover the project](https://guidebook.theopensourceway.org/attracting-users).
+You could use them to lead a hands-on workshop at your university,
+where classmates can try the software and ask questions as they go.
+A tutorial in your own language can reach people who couldn’t attend.
 
-> Our course website accepts one file per assignment. The guide
-> shows how to make captions part of the picture, but I can’t find
-> that option in the mobile editor. Is it available on Android?
-
-Someone who uses the same editor can answer, and the next person
-with that question can find the exchange. If nobody replies, give
-people time and follow up in the same discussion.
-
-An unexpected **direct message (DM)** can make a mentor or maintainer
-feel pressured to answer personally. Message them privately only
-when they’ve explicitly invited you to do so about that topic.
-If a mentor writes “Feel free to ask questions” in the forum,
-ask there.
-
-Keep personal details out of public posts. For sensitive concerns
-such as harassment or a possible security issue, use the project’s
-private reporting process.
-
-## What’s worth sharing?
-
-**Share the detail you had to figure out for yourself.** If you kept
-a question from [Discovering Open Source](01-discovering-open-source.qmd),
-add what you tried and what worked. Those notes can help you retrace
-your steps months later. Sharing them can help someone in another
-field, as the reply about weather data did for the astronomy class.
-
-**A short note can prevent a mistake.** In a biology field course,
-you count four herons on Monday, none on Tuesday, and miss Wednesday’s
-visit. Before the next group uses a statistics library to calculate
-the average, you leave this note.
-
-> Enter zero for Tuesday and mark Wednesday as missing. We made
-> two visits, so the average is two herons per visit.
-
-**A demonstration can introduce someone to a tool.** At a hands-on
-workshop at your university, a student asks why changing the citation
-style has no effect on their paper. They typed the citations by hand.
-You show them how to insert one with a reference manager. Now they
-can see it change when they switch styles.
-
-A tutorial in your own language can reach students who couldn’t attend.
-[*The Open Source Way*](https://guidebook.theopensourceway.org/attracting-users)
-explores how communities grow as people discover the software and
-introduce it to others. GitHub’s [Open Source Guides](https://opensource.guide/how-to-contribute/)
-recognize workshops and tutorials as contributions in their own right.
+GitHub’s [Open Source Guides](https://opensource.guide/how-to-contribute/)
+recognize teaching and writing as contributions in their own right.
 Neither requires writing code or opening a pull request.
 
-## When is it worth proposing a change?
+If the same question keeps coming up, your example might also
+belong in the project’s documentation. Check earlier discussions
+for similar proposals. If the project welcomes suggestions, share
+a link to your explanation, say who it helped, and offer to adapt
+it for the guide.
 
-Consider a proposal when you can name who would benefit, what would
-help them, and how the idea fits the project. You can ask for help
-or report a problem at any stage.
-
-Take the two graphs from the astronomy class. You write a short blog
-post, *What a Line Graph Can Hide on a Cloudy Night*, and credit the
-forum reply that helped you. A classmate tries to reproduce the graphs
-and asks what you entered for 9:25. Was the cell blank?
-
-There was no row for 9:25. You add all six readings to the post. Now
-your classmate can recreate both graphs. **The post has already
-helped someone.**
-
-Would the example also help people following the library’s tutorial?
-Check the guide and existing discussions first. If the project invites
-feedback in a public thread and nobody has raised the question, you
-could share a link to your post with a short offer.
-
-> Our graph joined two readings taken half an hour apart. Showing
-> just the dots made the gap visible. Would a comparison like this
-> help readers of the tutorial? I can draft it using your sample
-> data with a few readings removed.
-
-The team can decide whether the example fits without having to
-review the whole post. Some projects track proposals in an **issue**,
-a record of work to consider. Open one if the project asks for it.
-A reply in an existing discussion may be enough.
-
-What if the maintainers decide to keep the tutorial short? Your
-classmates can still use the post. In
-[The Human Side of Open Source](03-the-human-side.qmd), we’ll look
-at how maintainers make these decisions and how you can build a
-relationship with the team.
+As you spend time in a project, you’ll start to recognize the
+people behind the answers. In
+[The Human Side of Open Source](03-the-human-side.qmd), we’ll
+look at how those first exchanges can grow into working relationships.

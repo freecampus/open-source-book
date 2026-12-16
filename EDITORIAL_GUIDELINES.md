@@ -37,9 +37,10 @@ decision with consequences, or a mismatch between two observations can draw
 readers in. Make clear what depends on the answer.
 
 Vary the fields and settings across the book, from science and engineering to
-health, finance, and everyday life. Show how a user’s experience shapes what
-they notice. Give readers enough context to follow the example without
-specialist knowledge.
+health, finance, and everyday life. Give enough context to understand the
+person’s goal and why the outcome matters. If readers need a lesson in that
+field to follow the example, simplify it. Before introducing another example,
+ask what new point it makes and how it follows from the previous one.
 
 ## Keep contribution examples project-neutral
 
