@@ -90,11 +90,53 @@ Now you know what to keep and what to change. Keep the screenshot
 and split the last instruction into two steps. Ask the reviewer
 to try them.
 
-When you review someone else’s work, offer the same detail.
-Point to the part you tried, explain what happened, and say
-which changes you think are essential. If you’d prefer a shorter
-title, for instance, make it clear whether that’s a suggestion
-or a requirement for publication.
+### How your words may be received
+
+Imagine a classmate asks why the recording still has a hum.
+You reply, “Just click Apply.” You meant to save them time.
+After an hour of searching, they might hear, “You should have
+known that.”
+
+You can keep your answer short and explain the missing step.
+
+> Click “Apply” before saving. The preview lets you hear the
+> change, but the recording stays the same until you apply it.
+
+[Personality and communication style](https://dare.uva.nl/id/d5effd12-4f69-4478-b422-106515ee14d6)
+are related. Culture can also shape what feels polite or abrupt.
+In a [study of 929 people across 17 countries](https://www.sciencedirect.com/science/article/pii/S0147176711001325),
+preferences for directness varied more between individuals than
+between cultures. You can’t tell how someone likes to receive
+feedback from where they grew up.
+
+If you have strong opinions, notice how often you’re the first
+to reply. Give others time to suggest an approach. If someone
+tells you a reply felt dismissive, listen and read it again.
+What did you assume they already knew?
+
+### When your words carry more weight
+
+“Could we shorten the title?” might sound like a suggestion
+from a classmate. From the maintainer who decides whether to
+publish your guide, it can sound like a condition for acceptance.
+
+When you review a **pull request**, a proposal to change the
+project’s files, tell the author what worked and why. As
+[Google’s guide to review comments](https://google.github.io/eng-practices/review/reviewer/comments.html)
+suggests, distinguish required changes from optional suggestions.
+
+> Thanks for adding the screenshot. I found “Apply” right away.
+> Before we publish, please add a separate step for saving the
+> file so readers keep their changes. A shorter title might
+> help, too, but I’ll leave that up to you.
+
+If the project has already decided against a proposal, say so
+early. That can save the author hours of unnecessary revisions.
+
+> Thanks for offering to record the instructions. We’ve decided
+> to keep this guide in text so readers can search it and use
+> translation tools. We’ll close the proposal to replace it
+> with a video.
 
 ## When you disagree
 
@@ -141,34 +183,108 @@ Once you understand why the reviewer asked, you can test the
 idea together. Can a student finish the tutorial using only a phone?
 
 If you still disagree, summarize what you agree on and what
-remains open. Check how the project makes decisions. Sometimes
-the most useful thing you can do is pause and give others time
-to consider the options.
+remains open. Check how the project makes decisions.
+
+### When conversations become difficult
+
+Suppose you revise the tutorial and the reviewer writes,
+“Did you even bother to try this on a phone?”
+
+Give yourself time before answering. If you want to continue,
+you can set a boundary and ask for the detail you need.
+
+> Please don’t question my effort. I tested the tutorial on
+> Android. Which step failed on your phone?
+
+You can also leave the conversation. If you experience or
+witness harassment, use your community’s
+[private reporting process](03-the-human-side.qmd#what-you-can-expect-from-others).
+You can ask for help without replying first.
+
+What if you wrote the hurtful comment? As
+[Mozilla’s community guidelines](https://www.mozilla.org/en-US/about/governance/policies/participation/)
+suggest, listen, acknowledge the harm and change how you respond.
+
+> I’m sorry I questioned your effort. I should have explained
+> what happened. On my phone, the keyboard covers the Save button.
+
+### Setting clear boundaries
+
+If you’re leading a discussion and someone insults a contributor,
+a vague request to “be nicer” can leave everyone guessing what
+you’ll allow. Name the behavior, state the rule and explain
+what needs to change.
+
+> Calling another contributor stupid is a personal attack.
+> Our code of conduct prohibits that. Stop the insults. If you
+> found a problem, describe the step that failed.
+
+Follow the project’s moderation process. Keep sensitive details
+private and leave the person who was targeted free to step away.
+
+## Making meetings useful for everyone
+
+Suppose you missed a project call. The only update says,
+“We discussed the time column.” Should you change the heading
+in the downloaded file?
+
+**Before the meeting**, share an **agenda** with the questions
+to discuss and links to the work. Invite people who can’t attend
+to add comments in advance.
+
+**During the meeting**, you can help by taking **minutes**, the
+written record of the meeting. Include the date, decisions and
+reasons, open questions, and **action items**. Each action item
+says who agreed to do what and by when. If the group records
+attendance, follow its practice for listing participants and
+absences. Leave out personal reasons for missing the call.
+
+Here’s what a useful summary might look like.
+
+> **12 May · Time column**
+>
+> **Decision.** Keep “Time (ms)” in downloaded files because
+> the note explaining the units disappears when you export the data.
+>
+> **Proposal.** Shorten the heading on screen to “Time.”
+> Would the note still be visible on a phone?
+>
+> **Action item.** Alex will share a preview in the original
+> discussion by 15 May so people can try it on different screens.
+
+**Who can make a decision final?** That depends on the project.
+[Apache project committees](https://apache.org/foundation/governance/pmcs),
+for example, bring ideas from meetings back to public mailing
+lists for discussion and final decisions. In that setting, the
+group would label both ideas as proposals until confirmed there.
+
+**After the meeting**, share the summary in the original
+discussion and link to the [meeting notes](../appendices/recommended-reading.qmd#where-can-you-find-out-what-happened-at-a-meeting).
+Check that people who missed the call can open them and know
+where to suggest a correction or take part in the decision.
 
 ## How people learn to count on you
 
 If you agree to try something, tell the group when you expect
 to report back. When timing matters, include the date and time
 zone. “Tomorrow afternoon” depends on when and where someone
-reads it. “12 May at 16:00 UTC” gives everyone a time they can
+reads it. “18 May at 16:00 UTC” gives everyone a time they can
 convert to their own time zone.
 
 You can give a useful update even when you’re stuck.
 
-> The new example works on my laptop and my Android phone.
-> I don’t have access to an iPhone. Could someone try the last
-> step on one? I’ll update the draft on 12 May with what we know.
+> I can see the note above the table on my laptop and Android
+> phone. I don’t have access to an iPhone. Could someone check
+> whether the note is visible there? I’ll post the results on
+> 18 May.
 
-On 12 May, come back to the discussion, even if nobody has tried
-the example on an iPhone. If your own plans change, say so as
-soon as you can. It’s easier to work together when people know
-what they can count on.
+On 18 May, come back to the discussion, even if nobody has
+tried the preview on an iPhone. Share what you know, credit
+the people who helped and say what remains uncertain. If your
+own plans change, let the group know as soon as you can.
 
-If you reached a decision on a call, summarize it in the public
-discussion. Include the reason, credit the people who helped,
-and leave out private details.
-
-Where should you put that update so it stays with the work?
+Six months later, someone asks why the downloaded file still
+says “Time (ms).” Where can they find the decision?
 In [Understanding the Tools and Workflows](05-tools-and-workflows.qmd),
 we’ll look at how projects keep discussions, proposed changes,
 and reviews together.

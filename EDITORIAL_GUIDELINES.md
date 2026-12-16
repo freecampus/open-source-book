@@ -99,6 +99,22 @@ Separate what someone observed from what they assumed. Show how listening can
 change a proposal. Keep the dialogue natural and let people decide how much of
 their feelings and needs to share.
 
+## Give feedback with care
+
+Show how personality, culture and experience can shape the way people write and
+interpret a message. Avoid guessing someone’s intentions or preferences from
+their background. Give the speaker a chance to listen, acknowledge the impact of
+their words and try again.
+
+Remember that a suggestion from someone with authority can sound like a
+requirement. Make the difference clear. Recognize specific work that helps,
+explain why a change matters and give the author a way forward. When the answer
+is final, say so and explain why.
+
+Use questions when there’s room for discussion. When someone crosses a boundary,
+name the behavior, state the limit clearly and show how to get help. Avoid
+making the person affected responsible for resolving it.
+
 ## Respect communication boundaries
 
 In examples of everyday questions, use the public channel the project

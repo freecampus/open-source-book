@@ -8,6 +8,8 @@
 
 ## Issues, Discussions, and Pull Requests
 
+### Keeping a Record of Discussions and Decisions
+
 ## Code Review
 
 ## Automated Testing and Continuous Integration
