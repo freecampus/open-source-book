@@ -235,44 +235,32 @@ private and leave the person who was targeted free to step away.
 
 ## Making meetings useful for everyone
 
-Suppose you missed a project call. The only update says,
-“We discussed the time column.” Should you change the heading
-in the downloaded file?
+How can someone who can’t join a call still help shape the
+decision?
 
 **Before the meeting**, share an **agenda** with the questions
 to discuss and links to the work. Invite people who can’t attend
-to add comments in advance.
+to comment in advance. If your group needs a starting point,
+you can adapt the Jupyter Community Committee’s
+[agenda and meeting notes template](https://github.com/jupyter/community-committee/blob/main/.github/meeting-notes-templates/core.md).
 
-**During the meeting**, you can help by taking **minutes**, the
-written record of the meeting. Include the date, decisions and
-reasons, open questions, and **action items**. Each action item
-says who agreed to do what and by when. If the group records
-attendance, follow its practice for listing participants and
-absences. Leave out personal reasons for missing the call.
+**During the meeting**, you can turn the agenda into **minutes**,
+the written record of the meeting. Add the date, what the group
+decided and why, and which questions remain open. For each
+**action item**, note who agreed to do what and by when.
+If the group records attendance and absences, leave out personal
+reasons for missing the call.
 
-Here’s what a useful summary might look like.
-
-> **12 May · Time column**
->
-> **Decision.** Use `time_ms` in the downloaded file. It keeps
-> the unit with the data and follows the pattern of `distance_cm`.
->
-> **Proposal.** Shorten the heading on screen to “Time.”
-> Would the note still be visible on a phone?
->
-> **Action item.** Alex will share a preview in the original
-> discussion by 15 May so people can try it on different screens.
-
-**Who can make a decision final?** That depends on the project.
+Check how your project makes decisions. A proposal everyone on
+the call supports may still need wider discussion.
 [Apache project committees](https://apache.org/foundation/governance/pmcs),
-for example, bring ideas from meetings back to public mailing
-lists for discussion and final decisions. In that setting, the
-group would label both ideas as proposals until confirmed there.
+for example, bring proposals back to public mailing lists for
+discussion and final decisions.
 
 **After the meeting**, share the summary in the original
 discussion and link to the [meeting notes](../appendices/recommended-reading.qmd#where-can-you-find-out-what-happened-at-a-meeting).
-Check that people who missed the call can open them and know
-where to suggest a correction or take part in the decision.
+Check that people who missed the call can open the notes and
+know where to respond.
 
 ## How people learn to count on you
 
@@ -282,7 +270,9 @@ zone. “Tomorrow afternoon” depends on when and where someone
 reads it. “18 May at 16:00 UTC” gives everyone a time they can
 convert to their own time zone.
 
-You can give a useful update even when you’re stuck.
+Suppose the group chose `time_ms` for downloads and you offered
+to test the shorter heading on screen. You can give a useful
+update even if you haven’t finished testing.
 
 > I can see the note above the table on my laptop and Android
 > phone. I don’t have access to an iPhone. Could someone check
