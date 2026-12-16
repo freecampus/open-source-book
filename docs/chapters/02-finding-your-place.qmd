@@ -17,15 +17,13 @@ term “data series.”
 
 ## Trying a project for yourself
 
-To get to know a project, pick a small task you care about.
-You might already use an open source tool that can help. If
-you’re looking for one, ask people who do similar work what
-they use and why.
+Pick a small task you care about. Try an open source tool you
+already use, or ask people who do similar work what they use
+and why.
 
-Start with a working example from the documentation. Try a
-different option or replace the sample data with your own.
-Changing one thing at a time makes it easier to see which
-choices affect the result.
+Take a working example from the documentation. Change one thing
+at a time, such as an option or the sample data, so you can see
+how it affects the result.
 
 Write down your question in your own words, along with what you
 expected and what happened. You can start with the question you
@@ -42,9 +40,8 @@ original question. **Keep both versions.** The project’s term
 helps you search its forum or mailing list. Your original wording
 helps you explain the answer to someone new.
 
-If you’re still stuck, **ask in the public channel the project
-recommends**. The README or contribution guide usually tells you
-where. Explain what you wanted to do, what you tried, and what
+Still stuck? **Ask in the public channel listed in the README or
+contribution guide.** Explain your goal, what you tried, and what
 happened. Other users can help, and the answer stays available
 to the next person.
 
@@ -75,12 +72,9 @@ GitHub’s [Open Source Guides](https://opensource.guide/how-to-contribute/)
 recognize teaching and writing as contributions in their own right.
 Neither requires writing code or opening a pull request.
 
-If a question keeps coming up, your example might help readers
-of the project’s guide. Check for similar proposals first. Where
-the project invites feedback, link to your explanation, say who
-it helped, and offer to adapt it.
+If a question keeps coming up, check whether anyone has suggested
+adding an example to the guide. In the project’s feedback channel,
+you can link to yours, say who it helped, and offer to adapt it.
 
-As you spend time in a project, you’ll start to recognize the
-people behind the answers. In
-[The Human Side of Open Source](03-the-human-side.qmd), we’ll
-look at how those first exchanges can grow into working relationships.
+How do those first exchanges grow into working relationships?
+We’ll explore that in [The Human Side of Open Source](03-the-human-side.qmd).
