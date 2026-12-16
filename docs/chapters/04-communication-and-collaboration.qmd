@@ -1,21 +1,32 @@
 # Communication and Collaboration
 
-Suppose you use an open source tool to record measurements in a
-physics lab. A contributor suggests shortening a column heading
-from “Time (ms)” to “Time.” A note above the table already says
-the times are in milliseconds.
+Suppose your physics lab uses an open source tool to record
+measurements. Its new download option copies the column headings
+you see on screen.
 
-You disagree. What would you write?
+A contributor suggests shortening “Time (ms)” to “Time” so the
+table fits on a phone. A note above the table already says the
+times are in milliseconds.
 
-> Could we keep “Time (ms)” in the downloaded file? When I open
-> it in a spreadsheet, the note is gone. The heading is the only
-> way my lab partner can tell whether the times are in seconds
-> or milliseconds.
+You open the downloaded file in a spreadsheet and reply.
 
-Anyone in the discussion can download the file and see what you
-mean. By explaining where you need the units, you’ve opened up
-another option. The screen and the file could use different
-headings.
+> Could we keep the unit in the file? The note is gone. How
+> would my lab partner know whether 500 means half a second
+> or 500 seconds?
+
+Another contributor shares [Data Carpentry’s advice on naming columns](https://datacarpentry.github.io/spreadsheet-ecology-lesson/02-common-mistakes.html#field-name).
+It recommends including units in the names and suggests using
+underscores in place of spaces.
+
+> How about `time_ms` in the file? We already use `distance_cm`
+> for distance in centimeters. Could we try “Time” on screen
+> and check that the note stays visible on a phone?
+
+**When opinions differ, look for a shared reference.** Here,
+the [comma-separated values (CSV) format](https://www.rfc-editor.org/rfc/rfc4180.html#section-2)
+leaves column names up to you. The guide explains why the unit
+matters, and the project’s existing headings give you a pattern
+to follow.
 
 ## Who should see your message?
 
@@ -243,8 +254,8 @@ Here’s what a useful summary might look like.
 
 > **12 May · Time column**
 >
-> **Decision.** Keep “Time (ms)” in downloaded files because
-> the note explaining the units disappears when you export the data.
+> **Decision.** Use `time_ms` in the downloaded file. It keeps
+> the unit with the data and follows the pattern of `distance_cm`.
 >
 > **Proposal.** Shorten the heading on screen to “Time.”
 > Would the note still be visible on a phone?
@@ -283,8 +294,8 @@ tried the preview on an iPhone. Share what you know, credit
 the people who helped and say what remains uncertain. If your
 own plans change, let the group know as soon as you can.
 
-Six months later, someone asks why the downloaded file still
-says “Time (ms).” Where can they find the decision?
+Six months later, someone asks why the group chose `time_ms`
+for the downloaded file. Where can they find the decision?
 In [Understanding the Tools and Workflows](05-tools-and-workflows.qmd),
 we’ll look at how projects keep discussions, proposed changes,
 and reviews together.
