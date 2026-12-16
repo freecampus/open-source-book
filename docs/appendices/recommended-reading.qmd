@@ -1,5 +1,38 @@
 # Recommended Reading
 
+## How can you disagree and still work together?
+
+Marshall B. Rosenberg’s [*Nonviolent Communication: A Language of Life*](https://nonviolentcommunication.com/product/nvc/)
+explores how to express what matters to you and listen for what matters
+to someone else. Pay particular attention to what happens when someone
+turns down a request. How does the conversation change if you take time
+to understand their reasons?
+
+The [Center for Nonviolent Communication](https://www.cnvc.org/about/purpose-of-nvc)
+offers a shorter introduction to listening with empathy and making
+requests that leave room for a different answer.
+
+For a practical example, compare the review comments in Chromium’s
+[Respectful Code Reviews](https://chromium.googlesource.com/chromium/src/+/main/docs/cr_respect.md).
+Which ones would help you decide what to try next? The
+[Python discussion forum guidelines](https://discuss.python.org/guidelines)
+also explain when to step away and ask a moderator for help.
+
+## Where can you find out what happened at a meeting?
+
+[Jupyter’s Host Guide](https://docs.jupyter.org/en/latest/community/host-guide.html)
+shows how a shared agenda in HackMD can become the meeting minutes.
+For an example of published notes, look at how an OpenStreetMap
+Foundation working group uses [its wiki](https://osmfoundation.org/wiki/Local_Chapters_and_Communities_Working_Group/Meeting_minutes/2026-06-04)
+to record attendance and follow up on earlier work.
+
+Sometimes the group writes and publishes in different places. The
+Kubernetes documentation team describes how it
+[archives older Google Docs in its repository](https://github.com/kubernetes/community/blob/main/sig-docs/meeting-notes-archive/README.md).
+In 2025, Barry Warsaw [described how Python’s Steering Council](https://discuss.python.org/t/steering-council-updates/104956)
+used Notion to prepare summaries for review. When you join a project,
+look for the place where people share the outcome and invite responses.
+
 ## Who decides what a project accepts?
 
 Start with [Leadership and Governance](https://opensource.guide/leadership-and-governance/)

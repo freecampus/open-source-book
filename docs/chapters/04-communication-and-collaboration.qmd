@@ -1,15 +1,291 @@
 # Communication and Collaboration
 
-## Public and Private Communication
+Suppose your physics lab uses an open source tool to record
+measurements. Its new download option copies the column headings
+you see on screen.
 
-## Working Across Time Zones
+A contributor suggests shortening “Time (ms)” to “Time” so the
+table fits on a phone. A note above the table already says the
+times are in milliseconds.
 
-## Asking Good Questions
+You open the downloaded file in a spreadsheet and reply.
 
-## Giving and Receiving Feedback
+> Could we keep the unit in the file? The note is gone. How
+> would my lab partner know whether 500 means half a second
+> or 500 seconds?
 
-## Managing Disagreements
+Another contributor shares [Data Carpentry’s advice on naming columns](https://datacarpentry.github.io/spreadsheet-ecology-lesson/02-common-mistakes.html#field-name).
+It recommends including units in the names and suggests using
+underscores in place of spaces.
 
-## Sharing Progress and Asking for Help
+> How about `time_ms` in the file? We already use `distance_cm`
+> for distance in centimeters. Could we try “Time” on screen
+> and check that the note stays visible on a phone?
 
-## Building Trust
+**When opinions differ, look for a shared reference.** Here,
+the [comma-separated values (CSV) format](https://www.rfc-editor.org/rfc/rfc4180.html#section-2)
+leaves column names up to you. The guide explains why the unit
+matters, and the project’s existing headings give you a pattern
+to follow.
+
+## Who should see your message?
+
+**Start where the conversation is already happening.** If the
+proposal is in a public discussion, reply there. Someone who
+joins weeks later can see why the units matter.
+
+For a new question, search the public channel the project
+recommends. If you find an answer that almost works, link to
+it and explain where your situation differs. GitHub’s
+[Open Source Guides](https://opensource.guide/how-to-contribute/)
+offer more examples of how to give people enough context to help.
+
+If a mentor answered a similar question, you might be tempted
+to write to them directly. Asking in public gives other people
+a chance to help. Send a direct message only if the person
+explicitly invites you to discuss that topic privately.
+
+Keep personal information out of public posts. For harassment or
+a possible security issue, follow the project’s private reporting
+instructions.
+
+## Asking for help across time zones
+
+Imagine you leave a message just before going to bed.
+
+> Hi! Is anyone around to help with an audio problem?
+
+By morning, someone has replied, “Sure, what’s the problem?”
+Now they’re asleep.
+
+When people work together at different times, they’re working
+**asynchronously**. A greeting and a question in the same
+message can save a full day of waiting.
+
+> Hi! I’m editing an interview for our campus radio station.
+> I followed the guide to remove background noise. The hum
+> disappears in the preview, but I still hear it in the saved
+> recording. Is there a step between previewing the change
+> and saving it?
+
+You’ve described the goal, what you tried, and the point where
+the result surprised you. In a forum, “Hum disappears in preview
+but remains in saved recording” would make a useful title.
+
+Give people time to respond. If you learn something new while
+you wait, add it to the same discussion. Posting the question
+in several places can leave people working on it long after
+someone else has answered.
+
+The Apache Software Foundation explains how its [mailing lists](https://community.apache.org/contributors/mailing-lists.html)
+let people take part across time zones. You can apply the same
+idea to any message. **Could someone answer this while I’m offline?**
+
+## Giving and receiving feedback
+
+Suppose you discover that you have to select “Apply” before
+saving the recording. You draft an update to the guide.
+A reviewer writes, “Could you simplify the last step?”
+
+Before rewriting the instructions, you ask where they got stuck.
+
+> Was it hard to find the right button, or was it unclear what
+> the button does?
+
+The reviewer replies.
+
+> The screenshot helped me find it. I thought “Apply” would
+> save the file. Do I still need to select “Save” afterward?
+
+Now you know what to keep and what to change. Keep the screenshot
+and split the last instruction into two steps. Ask the reviewer
+to try them.
+
+### How your words may be received
+
+Imagine a classmate asks why the recording still has a hum.
+You reply, “Just click Apply.” You meant to save them time.
+After an hour of searching, they might hear, “You should have
+known that.”
+
+You can keep your answer short and explain the missing step.
+
+> Click “Apply” before saving. The preview lets you hear the
+> change, but the recording stays the same until you apply it.
+
+[Personality and communication style](https://dare.uva.nl/id/d5effd12-4f69-4478-b422-106515ee14d6)
+are related. Culture can also shape what feels polite or abrupt.
+In a [study of 929 people across 17 countries](https://www.sciencedirect.com/science/article/pii/S0147176711001325),
+preferences for directness varied more between individuals than
+between cultures. You can’t tell how someone likes to receive
+feedback from where they grew up.
+
+If you have strong opinions, notice how often you’re the first
+to reply. Give others time to suggest an approach. If someone
+tells you a reply felt dismissive, listen and read it again.
+What did you assume they already knew?
+
+### When your words carry more weight
+
+“Could we shorten the title?” might sound like a suggestion
+from a classmate. From the maintainer who decides whether to
+publish your guide, it can sound like a condition for acceptance.
+
+When you review a **pull request**, a proposal to change the
+project’s files, tell the author what worked and why. As
+[Google’s guide to review comments](https://google.github.io/eng-practices/review/reviewer/comments.html)
+suggests, distinguish required changes from optional suggestions.
+
+> Thanks for adding the screenshot. I found “Apply” right away.
+> Before we publish, please add a separate step for saving the
+> file so readers keep their changes. A shorter title might
+> help, too, but I’ll leave that up to you.
+
+If the project has already decided against a proposal, say so
+early. That can save the author hours of unnecessary revisions.
+
+> Thanks for offering to record the instructions. We’ve decided
+> to keep this guide in text so readers can search it and use
+> translation tools. We’ll close the proposal to replace it
+> with a video.
+
+## When you disagree
+
+Imagine you and a reviewer agreed on one example for a short
+tutorial. You finish it, and the reviewer asks for a second
+example. Your first reaction might be, *You keep changing the
+requirements.*
+
+What do you know for certain? The reviewer asked for another
+example. You don’t yet know why.
+
+### Nonviolent Communication
+
+Marshall B. Rosenberg developed [Nonviolent Communication (NVC)](https://www.cnvc.org/learn/what-is-nvc)
+to help people express their needs and listen to each other
+with empathy. You can turn its [four components](https://www.nonviolentcommunication.com/pdf_files/4part_nvc_process.pdf)
+into questions as you prepare a reply.
+
+- **Observation.** What happened?
+- **Feeling.** How do I feel about it?
+- **Need.** What matters to me here?
+- **Request.** What could I ask the other person to do?
+
+Decide how much you want to share and write in your own voice.
+
+> We planned for one example. With a second one, I’m worried
+> I won’t finish before exams. I need to know what’s essential
+> for this version. Could we add the second example later?
+
+A request leaves room for someone to say no. Listen to the
+reason they give.
+
+> I’d like to include it now. The first example requires a
+> laptop, and many of our students only have a phone.
+
+You can check that you’ve understood the concern and offer
+another possibility.
+
+> So the important part is that students can follow the tutorial
+> on a phone. Would one example that works on both devices be
+> enough?
+
+Once you understand why the reviewer asked, you can test the
+idea together. Can a student finish the tutorial using only a phone?
+
+If you still disagree, summarize what you agree on and what
+remains open. Check how the project makes decisions.
+
+### When conversations become difficult
+
+Suppose you revise the tutorial and the reviewer writes,
+“Did you even bother to try this on a phone?”
+
+Give yourself time before answering. If you want to continue,
+you can set a boundary and ask for the detail you need.
+
+> Please don’t question my effort. I tested the tutorial on
+> Android. Which step failed on your phone?
+
+You can also leave the conversation. If you experience or
+witness harassment, use your community’s
+[private reporting process](03-the-human-side.qmd#what-you-can-expect-from-others).
+You can ask for help without replying first.
+
+What if you wrote the hurtful comment? As
+[Mozilla’s community guidelines](https://www.mozilla.org/en-US/about/governance/policies/participation/)
+suggest, listen, acknowledge the harm and change how you respond.
+
+> I’m sorry I questioned your effort. I should have explained
+> what happened. On my phone, the keyboard covers the Save button.
+
+### Setting clear boundaries
+
+If you’re leading a discussion and someone insults a contributor,
+a vague request to “be nicer” can leave everyone guessing what
+you’ll allow. Name the behavior, state the rule and explain
+what needs to change.
+
+> Calling another contributor stupid is a personal attack.
+> Our code of conduct prohibits that. Stop the insults. If you
+> found a problem, describe the step that failed.
+
+Follow the project’s moderation process. Keep sensitive details
+private and leave the person who was targeted free to step away.
+
+## Making meetings useful for everyone
+
+How can someone who can’t join a call still help shape the
+decision?
+
+**Before the meeting**, share an **agenda** with the questions
+to discuss and links to the work. Invite people who can’t attend
+to comment in advance. If your group needs a starting point,
+you can adapt the Jupyter Community Committee’s
+[agenda and meeting notes template](https://github.com/jupyter/community-committee/blob/main/.github/meeting-notes-templates/core.md).
+
+**During the meeting**, you can turn the agenda into **minutes**,
+the written record of the meeting. Add the date, what the group
+decided and why, and which questions remain open. For each
+**action item**, note who agreed to do what and by when.
+If the group records attendance and absences, leave out personal
+reasons for missing the call.
+
+Check how your project makes decisions. A proposal everyone on
+the call supports may still need wider discussion.
+[Apache project committees](https://apache.org/foundation/governance/pmcs),
+for example, bring proposals back to public mailing lists for
+discussion and final decisions.
+
+**After the meeting**, share the summary in the original
+discussion and link to the [meeting notes](../appendices/recommended-reading.qmd#where-can-you-find-out-what-happened-at-a-meeting).
+Check that people who missed the call can open the notes and
+know where to respond.
+
+## How people learn to count on you
+
+If you agree to try something, tell the group when you expect
+to report back. When timing matters, include the date and time
+zone. “Tomorrow afternoon” depends on when and where someone
+reads it. “18 May at 16:00 UTC” gives everyone a time they can
+convert to their own time zone.
+
+Suppose the group chose `time_ms` for downloads and you offered
+to test the shorter heading on screen. You can give a useful
+update even if you haven’t finished testing.
+
+> I can see the note above the table on my laptop and Android
+> phone. I don’t have access to an iPhone. Could someone check
+> whether the note is visible there? I’ll post the results on
+> 18 May.
+
+On 18 May, come back to the discussion, even if nobody has
+tried the preview on an iPhone. Share what you know, credit
+the people who helped and say what remains uncertain. If your
+own plans change, let the group know as soon as you can.
+
+Six months later, someone asks why the group chose `time_ms`
+for the downloaded file. Where can they find the decision?
+In [Understanding the Tools and Workflows](05-tools-and-workflows.qmd),
+we’ll look at how projects keep discussions, proposed changes,
+and reviews together.
