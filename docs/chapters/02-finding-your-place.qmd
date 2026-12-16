@@ -85,13 +85,15 @@ to propose a change by opening an **issue**, a record the team
 uses to track work. Follow the project’s guidance and check for an
 existing conversation before starting another one.
 
+You can ask for help or report a problem at any point.
 If you kept a question from [Discovering Open Source](01-discovering-open-source.qmd),
 think about what helped you find the answer. What detail would
 you want to pass along to someone facing the same problem?
 
-Sometimes a few words between classmates are enough. You can ask
-for help or report a problem at any point. Writing about what you
-learn is always your choice.
+A few notes about what you tried and what worked can help you
+retrace your steps months later. If you share them, they may help
+someone in a completely different field. After all, a reply about
+weather data helped you with your astronomy assignment.
 
 ## Finding Something Worth Using
 
