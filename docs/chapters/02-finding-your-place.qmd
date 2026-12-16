@@ -1,9 +1,8 @@
 # Becoming a User
 
-Imagine you’re using an open source library to plot observations
-for an astronomy project. You follow the tutorial and get a graph
-of your first night’s data. Now you have a question the tutorial
-doesn’t cover.
+Imagine you’re using an open source library for an astronomy
+project. The tutorial shows how to plot one night’s data, but
+you have a question it doesn’t cover.
 
 > How can I compare observations from several nights on one graph?
 
@@ -11,10 +10,10 @@ After some searching, you find the answer in a forum discussion
 about “adding a data series.” You try it with your observations
 and get the graph you wanted.
 
-You write a short blog post showing how you did it. You use your
-question as the title and link to the reply that helped you.
-Now your classmates can find the answer without ever having
-heard the term “data series.”
+You write a short blog post using your question as the title.
+You show how you made the graph and link to the reply that helped
+you. Now your classmates can find the answer without knowing the
+term “data series.”
 
 ## Trying a project for yourself
 
@@ -28,17 +27,15 @@ different option or replace the sample data with your own.
 Changing one thing at a time makes it easier to see which
 choices affect the result.
 
-When you get stuck, write down your question in your own words.
-If you kept one from [Discovering Open Source](01-discovering-open-source.qmd),
-you can start there. What did you expect to happen? What happened
-instead?
+Write down your question in your own words, along with what you
+expected and what happened. You can start with the question you
+kept from [Discovering Open Source](01-discovering-open-source.qmd).
 
 ## Finding an answer
 
-A tutorial usually shows one way to do something. If you have a
-specific goal, look for a **how-to guide**. To compare the options
-for a feature, try the **reference documentation**. [Diátaxis](https://diataxis.fr/)
-explains how these kinds of documentation answer different questions.
+[Diátaxis](https://diataxis.fr/) offers a useful distinction.
+A **how-to guide** walks you through a task. **Reference
+documentation** tells you what each option does.
 
 When you find the term the project uses, write it next to your
 original question. **Keep both versions.** The project’s term
@@ -65,9 +62,9 @@ people suggest different solutions. The last reply says
 
 Which one worked?
 
-When someone helps you, thank them and say which suggestion solved
-the problem. If you had to adapt it, explain what you changed.
-Add that detail to your own notes, too. You may need it again.
+When you thank someone, say which suggestion worked. If you had
+to adapt it, explain how. Save those details in your notes for
+next time.
 
 Those notes can also help [new people discover the project](https://guidebook.theopensourceway.org/attracting-users).
 You could use them to lead a hands-on workshop at your university,
@@ -78,11 +75,10 @@ GitHub’s [Open Source Guides](https://opensource.guide/how-to-contribute/)
 recognize teaching and writing as contributions in their own right.
 Neither requires writing code or opening a pull request.
 
-If the same question keeps coming up, your example might also
-belong in the project’s documentation. Check earlier discussions
-for similar proposals. If the project welcomes suggestions, share
-a link to your explanation, say who it helped, and offer to adapt
-it for the guide.
+If a question keeps coming up, your example might help readers
+of the project’s guide. Check for similar proposals first. Where
+the project invites feedback, link to your explanation, say who
+it helped, and offer to adapt it.
 
 As you spend time in a project, you’ll start to recognize the
 people behind the answers. In
