@@ -1,13 +1,87 @@
 # The Human Side of Open Source
 
-## Building Meaningful Relationships
+Suppose you’re using an open source mapping tool in a geography
+class. A rainfall map in the tutorial is hard to read. You’d like
+to redraw it, but a contributor named Lina has already posted a
+new version in the project’s forum.
 
-## Collaboration and Competition
+Did you miss your chance to help?
 
-## Empathy, Diversity, and Inclusion
+You print the map for your study group and reply in the forum.
 
-## The Maintainer’s Perspective
+> Lina, I can tell light rain from heavy rain on my phone. When
+> I print the map in black and white, both look the same.
 
-## Respecting Time and Boundaries
+Lina writes back.
 
-## Codes of Conduct
+> I don’t have a printer. If I add stripes for heavy rain, could
+> you try it again?
+
+## Sharing the work and the credit
+
+Finding a first contribution can feel like a race. When someone
+else starts the task you wanted, take a look at their work.
+**What can you check that they can’t easily check themselves?**
+
+You print the revised map and let Lina know the stripes worked.
+She’s learned she can count on you to follow up. You’ve learned
+a way to make your own maps easier to read without color.
+
+In [*Producing Open Source Software*](https://producingoss.com/en/credit.html),
+Karl Fogel recommends being specific when you give credit. That
+advice works for your portfolio, too. Lina designed the map.
+You found a problem and tested her solution.
+
+## Who’s missing from the conversation?
+
+Imagine everyone on a project’s video call likes the idea of
+replacing a written guide with a recorded demonstration.
+
+**The people who most need the written guide may be the ones
+who couldn’t join the call.**
+
+A slow connection can make both meetings and recordings hard
+to follow. A reader who uses a translation tool may also rely
+on the text.
+
+Even if you’re the newest person on the call, you can ask the
+group to share the idea in the forum and leave time for people
+to respond before making a decision.
+
+## What can you commit to?
+
+Keeping both formats sounds like a good solution. A maintainer
+has to think about the next release, too. If a step changes,
+who will update the video?
+
+[GitHub’s guide for maintainers](https://opensource.guide/best-practices/)
+explains why teams sometimes turn down useful ideas. It helps
+to be clear about what you can offer and for how long.
+
+> I can record a short demonstration this weekend and label it
+> with the version it covers. I can’t promise a new video for
+> every release.
+
+If your plans change, say where you stopped so someone else can
+continue. Respect other people’s limits, too. A mentor who
+reviewed one draft may have no time for the next one.
+
+## What you can expect from others
+
+You deserve the same respect on your first day as someone who’s
+been there for years. A project’s **code of conduct** describes
+how people agree to treat one another. Look for a link in the
+README or a file called `CODE_OF_CONDUCT.md`.
+
+It’s fair to question whether the team can keep a video up to
+date. Making fun of the speaker’s accent is a personal attack.
+
+If you experience or witness harassment, look for the project’s
+private reporting channel. You can ask for help without confronting
+the person first. [Django’s reporting guide](https://www.djangoproject.com/conduct/reporting/),
+for example, explains who receives a report, what information
+helps them, and what happens next.
+
+What does respectful disagreement sound like when you’re writing
+to someone you’ve never met? We’ll explore that in
+[Communication and Collaboration](04-communication-and-collaboration.qmd).
