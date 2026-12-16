@@ -130,30 +130,41 @@ the person trying to help.
 
 ### Talking about mental health
 
-Some communities set aside a space where people can talk openly
-about mental health. Members of the Drupal community, for example,
-started a [mental health group](https://groups.drupal.org/mental-health)
-to share experiences and learn from one another.
+Some communities set aside a space for **peer support**, where
+people can talk about mental health and share what helped them.
+Members of the Drupal community, for example, started a
+[mental health group](https://groups.drupal.org/mental-health)
+for this purpose.
 
-Imagine a contributor shares how anxious they felt about coming
-back after months away. They expected questions about their
-absence. When they finally said hello, a teammate replied.
+If you’d like to share a personal experience, **use only a channel
+the community recommends for that discussion**. Check what’s
+welcome there and who can read your posts. You decide how much
+to share.
+
+If there’s no such channel, look for support outside the project.
+You can still ask your team for time away or help with a task
+without explaining why.
+
+Imagine someone in a peer support group describes feeling anxious
+about returning to a project after months away. They share the
+words that made them feel welcome again.
 
 > Good to see you again! Would a quick summary of what’s changed
 > help you get started?
 
-You might recognize yourself in that story. You might also
-realize you can welcome someone back without asking them to
-explain why they left.
-
-Listening and sharing what helped you are forms of **peer support**.
-When someone opens up, ask whether they’d like suggestions or
-would prefer you to listen.
-
-Peer support doesn’t replace professional care. Before sharing
-anything personal, check who can read the conversation. You
-decide how much to share. Ask permission before repeating
+If you recognize yourself in their story, you may want to share
+what helped you. Ask first whether they’d like suggestions or
+would prefer you to listen. Get permission before repeating
 someone else’s story.
+
+Peer support doesn’t replace professional care. For advice specific
+to your situation, speak with a qualified mental health professional.
+
+If local care is hard to access, free or paid online services may
+be available where you live. Before signing up, check who provides
+the support, their qualifications, any fees, and how the service
+uses your personal information. This [checklist for choosing an online mental health service](https://www.safetyandquality.gov.au/resources/choosing-digital-mental-health-service)
+can help you compare options.
 
 ## What you can expect from others
 
