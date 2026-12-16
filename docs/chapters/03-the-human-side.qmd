@@ -176,11 +176,16 @@ README or a file called `CODE_OF_CONDUCT.md`.
 It’s fair to question an idea in a meeting. Making fun of the
 speaker’s accent is a personal attack.
 
+Many open source communities use the [Contributor Covenant](https://www.contributor-covenant.org/)
+as a template for their code of conduct. The Django community,
+for example, adapted version 3.0 of the Covenant to write
+[its own code of conduct](https://www.djangoproject.com/conduct/).
+
 If you experience or witness harassment, look for the project’s
 private reporting channel. You can ask for help without confronting
-the person first. [Django’s reporting guide](https://www.djangoproject.com/conduct/reporting/),
-for example, explains who receives a report, what information
-helps them, and what happens next.
+the person first. [Django’s reporting guide](https://www.djangoproject.com/conduct/reporting/)
+explains where to report a possible violation, what information
+to include, and what happens next.
 
 What does respectful disagreement sound like when you’re writing
 to someone you’ve never met? We’ll explore that in
