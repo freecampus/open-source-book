@@ -37,9 +37,18 @@ at the very moment clouds blocked their view.
 
 Vary the fields across the book. Draw from engineering, digital signal
 processing (DSP), biology, physics, chemistry, finance, statistics, mathematics,
-astronomy, and other areas of study, work, or everyday life. Show how a user’s
-knowledge of the field shapes what they notice and what they can offer the
-community.
+astronomy, weather and climate, public health, medicine, and other areas of
+study, work, or everyday life.
+
+Show how a user’s knowledge of the field shapes what they notice and what they
+can offer the community. Consider questions like these.
+
+- **Weather.** The storm ended before midnight. Why does the chart show the rain
+  falling the next day?
+- **Public health.** Why do different neighborhoods stand out when we switch the
+  map from total clinic visits to visits per 1,000 residents?
+- **Medicine.** A medical student exports lab results from a fictional patient’s
+  chart. Where did the units of measurement go?
 
 ## Keep contribution examples project-neutral
 
