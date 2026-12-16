@@ -44,9 +44,12 @@ A slow connection can make both meetings and recordings hard
 to follow. A reader who uses a translation tool may also rely
 on the text.
 
-Even if you’re the newest person on the call, you can ask the
-group to share the idea in the forum and leave time for people
-to respond before making a decision.
+Sometimes a simple question can help the group consider another
+perspective.
+
+> Would it help to share this idea in the forum before we decide?
+> That would give people who couldn’t join the call a chance to
+> respond.
 
 ## What can you commit to?
 

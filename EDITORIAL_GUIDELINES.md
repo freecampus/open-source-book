@@ -87,6 +87,13 @@ alongside code. When discussing portfolios, describe the problem, the people
 involved, and what improved. Counts of issues and pull requests tell readers
 little about the value of that work.
 
+## Invite other perspectives
+
+When someone suggests a change or raises a concern, consider phrasing the idea
+as a genuine question. Explain why it might help and leave room for others to
+disagree or offer another approach. Model the same courtesy for newcomers and
+maintainers. Anyone can state a need or set a boundary directly.
+
 ## Respect communication boundaries
 
 In examples of everyday questions, use the public channel the project
