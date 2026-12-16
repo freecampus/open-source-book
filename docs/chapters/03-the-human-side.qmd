@@ -1,5 +1,23 @@
 # The Human Side of Open Source
 
+## People matter more than software
+
+You can get the right answer to a question and still leave a
+project’s forum thinking, *I’m never asking anything here again.*
+
+When you answer someone in public, think of the people reading
+along who haven’t spoken yet. A friendly “I got stuck there,
+too” can help someone decide, *I could ask my question here.*
+
+[Community Over Code](https://www.apache.org/theapacheway/) is
+one of the Apache Software Foundation’s guiding principles.
+[Rich Bowen recalls](https://news.apache.org/foundation/entry/asf_15_community_over_code)
+how Brian Behlendorf explained it. If a project lost
+all its code, a strong community could write it again. If the
+community fell apart, who would look after the software?
+
+## A reason to come back
+
 Suppose you’re using an open source mapping tool in a geography
 class. A rainfall map in the tutorial is hard to read. You’d like
 to redraw it, but a contributor named Lina has already posted a
@@ -17,8 +35,6 @@ Lina writes back.
 > I don’t have a printer. If I add stripes for heavy rain, could
 > you try it again?
 
-## Sharing the work and the credit
-
 Finding a first contribution can feel like a race. When someone
 else starts the task you wanted, take a look at their work.
 **What can you check that they can’t easily check themselves?**
@@ -26,6 +42,10 @@ else starts the task you wanted, take a look at their work.
 You print the revised map and let Lina know the stripes worked.
 She’s learned she can count on you to follow up. You’ve learned
 a way to make your own maps easier to read without color.
+
+When Lina shares the finished map, she thanks you for catching
+something she’d missed. The next time you visit the forum,
+there’s a familiar name you’re happy to see.
 
 In [*Producing Open Source Software*](https://producingoss.com/en/credit.html),
 Karl Fogel recommends being specific when you give credit. That
@@ -51,7 +71,7 @@ perspective.
 > That would give people who couldn’t join the call a chance to
 > respond.
 
-## What can you commit to?
+## Respecting each other’s time
 
 Keeping both formats sounds like a good solution. A maintainer
 has to think about the next release, too. If a step changes,
@@ -69,6 +89,72 @@ If your plans change, say where you stopped so someone else can
 continue. Respect other people’s limits, too. A mentor who
 reviewed one draft may have no time for the next one.
 
+### Whose time does AI save?
+
+Suppose you’re writing a bug report in a language you’re still
+learning. You ask an artificial intelligence (AI) tool to help
+with the wording. You send the result without noticing a sentence
+the tool added.
+
+> I tried the latest version and the problem is still there.
+
+You’ve only tried the older version installed in your university
+lab. The maintainer fixed that problem last month. Now they’re
+trying to find out how it came back. While they check, another
+contributor is waiting for a review.
+
+Repeated mistakes like this can erode trust. They can leave
+a maintainer wondering whether the next person who writes
+“I tested this” actually did.
+
+The [scikit-learn contribution guide](https://scikit-learn.org/stable/developers/contributing.html#automated-contributions-policy)
+welcomes help with grammar and asks contributors to write their
+own reports. An honest “I couldn’t try the latest version” gives
+the person helping you a useful place to start.
+
+## What you can’t see in a message
+
+A user posts three times in an hour. A maintainer hasn’t replied
+in a week. It’s easy to decide that one is impatient and the
+other doesn’t care.
+
+Maybe the user can’t open a file they need for a presentation
+tomorrow. Maybe the maintainer is looking after a family member.
+You may never know. One way to practice **empathy** is to ask
+yourself, *How would I respond if I knew this person was having
+a difficult day?*
+
+You can take someone’s frustration seriously without taking on
+their deadline. Being under pressure never excuses insulting
+the person trying to help.
+
+### Talking about mental health
+
+Some communities set aside a space where people can talk openly
+about mental health. Members of the Drupal community, for example,
+started a [mental health group](https://groups.drupal.org/mental-health)
+to share experiences and learn from one another.
+
+Imagine a contributor shares how anxious they felt about coming
+back after months away. They expected questions about their
+absence. When they finally said hello, a teammate replied.
+
+> Good to see you again! Would a quick summary of what’s changed
+> help you get started?
+
+You might recognize yourself in that story. You might also
+realize you can welcome someone back without asking them to
+explain why they left.
+
+Listening and sharing what helped you are forms of **peer support**.
+When someone opens up, ask whether they’d like suggestions or
+would prefer you to listen.
+
+Peer support doesn’t replace professional care. Before sharing
+anything personal, check who can read the conversation. You
+decide how much to share. Ask permission before repeating
+someone else’s story.
+
 ## What you can expect from others
 
 You deserve the same respect on your first day as someone who’s
@@ -76,8 +162,8 @@ been there for years. A project’s **code of conduct** describes
 how people agree to treat one another. Look for a link in the
 README or a file called `CODE_OF_CONDUCT.md`.
 
-It’s fair to question whether the team can keep a video up to
-date. Making fun of the speaker’s accent is a personal attack.
+It’s fair to question an idea in a meeting. Making fun of the
+speaker’s accent is a personal attack.
 
 If you experience or witness harassment, look for the project’s
 private reporting channel. You can ask for help without confronting
