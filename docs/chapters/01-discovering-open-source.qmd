@@ -375,6 +375,6 @@ You may discover that the answer is easy to find once you know what
 the project calls a feature. The words you tried first are a clue
 to how someone else might look for it.
 
-Keep that question for [Finding Your Place](02-finding-your-place.qmd).
-It gives you a way to begin with a project you already use and something
-you genuinely want to understand.
+Keep that question for [Becoming a User](02-finding-your-place.qmd).
+We’ll look at what you learn as you use a project in your daily life
+and how that experience can help someone else.

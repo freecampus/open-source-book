@@ -1,13 +1,80 @@
-# Finding Your Place
+# Becoming a User
 
-## Why Do You Want to Contribute?
+Imagine you’re using an open source library for an astronomy
+project. The tutorial shows how to plot one night’s data, but
+you have a question it doesn’t cover.
 
-## Choosing a Project
+> How can I compare observations from several nights on one graph?
 
-## Becoming a User
+After some searching, you find the answer in a forum discussion
+about “adding a data series.” You try it with your observations
+and get the graph you wanted.
 
-## Exploring the Community
+You write a short blog post using your question as the title.
+You show how you made the graph and link to the reply that helped
+you. Now your classmates can find the answer without knowing the
+term “data series.”
 
-## Understanding the Project’s Mission
+## Trying a project for yourself
 
-## Writing About Your First Experience
+Pick a small task you care about. Try an open source tool you
+already use, or ask people who do similar work what they use
+and why.
+
+Take a working example from the documentation. Change one thing
+at a time, such as an option or the sample data, so you can see
+how it affects the result.
+
+Write down your question in your own words, along with what you
+expected and what happened. You can start with the question you
+kept from [Discovering Open Source](01-discovering-open-source.qmd).
+
+## Finding an answer
+
+[Diátaxis](https://diataxis.fr/) offers a useful distinction.
+A **how-to guide** walks you through a task. **Reference
+documentation** tells you what each option does.
+
+When you find the term the project uses, write it next to your
+original question. **Keep both versions.** The project’s term
+helps you search its forum or mailing list. Your original wording
+helps you explain the answer to someone new.
+
+Still stuck? **Ask in the public channel listed in the README or
+contribution guide.** Explain your goal, what you tried, and what
+happened. Other users can help, and the answer stays available
+to the next person.
+
+An unexpected direct message (DM) can put pressure on a mentor or
+maintainer to respond personally. Contact them privately only
+when they’ve invited you to do so about that topic. For sensitive
+concerns such as harassment or a possible security issue, use the
+project’s private reporting process.
+
+## Sharing what worked
+
+Suppose you find a discussion about your exact problem. Five
+people suggest different solutions. The last reply says
+“Thanks, that worked!”
+
+Which one worked?
+
+When you thank someone, say which suggestion worked. If you had
+to adapt it, explain how. Save those details in your notes for
+next time.
+
+Those notes can also help [new people discover the project](https://guidebook.theopensourceway.org/attracting-users).
+You could use them to lead a hands-on workshop at your university,
+where classmates can try the software and ask questions as they go.
+A tutorial in your own language can reach people who couldn’t attend.
+
+GitHub’s [Open Source Guides](https://opensource.guide/how-to-contribute/)
+recognize teaching and writing as contributions in their own right.
+Neither requires writing code or opening a pull request.
+
+If a question keeps coming up, check whether anyone has suggested
+adding an example to the guide. In the project’s feedback channel,
+you can link to yours, say who it helped, and offer to adapt it.
+
+How do those first exchanges grow into working relationships?
+We’ll explore that in [The Human Side of Open Source](03-the-human-side.qmd).

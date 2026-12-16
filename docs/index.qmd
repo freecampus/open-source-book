@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
 
-*This book is in development. Chapter 1 and the first [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 2–12 and the other appendices are outlines.*
+*This book is in development. The first two chapters and a selection of [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 3–12 and the other appendices are outlines.*
 
 ::: {.content-visible when-format="html"}
 ::: {.fc-actions}
@@ -78,6 +78,8 @@ recognize them will help you wherever you choose to participate.
 ## How to Use This Book
 
 Start with [Discovering Open Source](chapters/01-discovering-open-source.qmd).
+In [Becoming a User](chapters/02-finding-your-place.qmd), you’ll explore
+how people get to know a project and introduce it to others.
 You can follow the examples on a phone or read the PDF offline.
 
 As you read, think of a tool you use for a real task. Keep a few notes
