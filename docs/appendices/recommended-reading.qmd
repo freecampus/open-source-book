@@ -1,5 +1,17 @@
 # Recommended Reading
 
+## How can you disagree and still work together?
+
+Marshall B. Rosenberg’s [*Nonviolent Communication: A Language of Life*](https://nonviolentcommunication.com/product/nvc/)
+explores how to express what matters to you and listen for what matters
+to someone else. Pay particular attention to what happens when someone
+turns down a request. How does the conversation change if you take time
+to understand their reasons?
+
+The [Center for Nonviolent Communication](https://www.cnvc.org/about/purpose-of-nvc)
+offers a shorter introduction to listening with empathy and making
+requests that leave room for a different answer.
+
 ## Who decides what a project accepts?
 
 Start with [Leadership and Governance](https://opensource.guide/leadership-and-governance/)

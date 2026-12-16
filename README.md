@@ -6,9 +6,10 @@ FreeCampus is developing this book for first-time open source contributors. The
 [preface](docs/index.qmd),
 [chapter 1](docs/chapters/01-discovering-open-source.qmd),
 [chapter 2](docs/chapters/02-finding-your-place.qmd),
-[chapter 3](docs/chapters/03-the-human-side.qmd), and the first
+[chapter 3](docs/chapters/03-the-human-side.qmd),
+[chapter 4](docs/chapters/04-communication-and-collaboration.qmd), and the first
 [recommended readings](docs/appendices/recommended-reading.qmd) are ready to
-read. Chapters 4–12 and the other appendices are outlines.
+read. Chapters 5–12 and the other appendices are outlines.
 
 Choose **Install app** on the book’s home page or in a page footer to open the
 book from your home screen. The app uses the internet. Choose **Download PDF**

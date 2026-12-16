@@ -94,6 +94,11 @@ as a genuine question. Explain why it might help and leave room for others to
 disagree or offer another approach. Model the same courtesy for newcomers and
 maintainers. Anyone can state a need or set a boundary directly.
 
+Draw on Nonviolent Communication when writing about feedback or disagreement.
+Separate what someone observed from what they assumed. Show how listening can
+change a proposal. Keep the dialogue natural and let people decide how much of
+their feelings and needs to share.
+
 ## Respect communication boundaries
 
 In examples of everyday questions, use the public channel the project
