@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1&nbsp; Discovering Open Source – The Open Source Journey</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/02-finding-your-place.html" rel="next">
+<link href="../index.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-326eec149f4cd0f9011bd14490a790d4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/freecampus-192.png">
+<meta name="theme-color" content="#173f35">
+<script defer="" src="../assets/install.js"></script>
+<style>
+  .fc-actions > p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  body:has(.fc-actions) footer [data-fc-install] {
+    display: none;
+  }
+  @media (max-width: 32rem) {
+    .fc-actions .btn {
+      flex: 1 0 auto;
+      padding-block: 0.55rem;
+    }
+    .fc-actions .btn-primary {
+      flex-basis: 100%;
+    }
+    nav.page-navigation {
+      flex-wrap: wrap;
+      row-gap: 0.75rem;
+    }
+  }
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/01-discovering-open-source.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Discovering Open Source</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Open Source Journey</a> 
+        <div class="sidebar-tools-main">
+    <a href="../open-source-journey.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-discovering-open-source.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Discovering Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-finding-your-place.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Becoming a User</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-the-human-side.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The Human Side of Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-communication-and-collaboration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Communication and Collaboration</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-tools-and-workflows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Understanding the Tools and Workflows</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-meaningful-contributions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Making Meaningful Contributions</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-documentation-and-knowledge-sharing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Documentation and Knowledge Sharing</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-licenses-and-responsibilities.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Licenses, Rights, and Responsibilities</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-healthy-communities.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Building Healthy Communities</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-governance-and-organizations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Governance and Organizations</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-economics-of-open-source.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">The Economics of Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-growing-through-open-source.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Growing Through Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glossary</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/contribution-checklist.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Contribution Checklist</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/experience-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Newcomer Experience Report Template</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/bug-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Bug Report Template</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/pull-request.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Pull Request Template</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/recommended-reading.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Recommended Reading</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/resources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Useful Organizations and Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/bibliography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">Bibliography</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#what-is-open-source" id="toc-what-is-open-source" class="nav-link active" data-scroll-target="#what-is-open-source"><span class="header-section-number">1.1</span> What Is Open Source?</a>
+  <ul class="collapse">
+  <li><a href="#what-makes-a-license-open-source" id="toc-what-makes-a-license-open-source" class="nav-link" data-scroll-target="#what-makes-a-license-open-source"><span class="header-section-number">1.1.1</span> What makes a license open source?</a></li>
+  <li><a href="#how-to-check-what-you-can-share" id="toc-how-to-check-what-you-can-share" class="nav-link" data-scroll-target="#how-to-check-what-you-can-share"><span class="header-section-number">1.1.2</span> How to check what you can share</a></li>
+  <li><a href="#how-does-a-change-reach-other-users" id="toc-how-does-a-change-reach-other-users" class="nav-link" data-scroll-target="#how-does-a-change-reach-other-users"><span class="header-section-number">1.1.3</span> How does a change reach other users?</a></li>
+  </ul></li>
+  <li><a href="#a-brief-history-of-open-source" id="toc-a-brief-history-of-open-source" class="nav-link" data-scroll-target="#a-brief-history-of-open-source"><span class="header-section-number">1.2</span> A Brief History of Open Source</a>
+  <ul class="collapse">
+  <li><a href="#building-a-system-people-could-share" id="toc-building-a-system-people-could-share" class="nav-link" data-scroll-target="#building-a-system-people-could-share"><span class="header-section-number">1.2.1</span> Building a system people could share</a></li>
+  <li><a href="#giving-a-shared-practice-a-name" id="toc-giving-a-shared-practice-a-name" class="nav-link" data-scroll-target="#giving-a-shared-practice-a-name"><span class="header-section-number">1.2.2</span> Giving a shared practice a name</a></li>
+  </ul></li>
+  <li><a href="#free-software-and-open-source" id="toc-free-software-and-open-source" class="nav-link" data-scroll-target="#free-software-and-open-source"><span class="header-section-number">1.3</span> Free Software and Open Source</a></li>
+  <li><a href="#the-open-source-ecosystem" id="toc-the-open-source-ecosystem" class="nav-link" data-scroll-target="#the-open-source-ecosystem"><span class="header-section-number">1.4</span> The Open Source Ecosystem</a>
+  <ul class="collapse">
+  <li><a href="#how-projects-depend-on-one-another" id="toc-how-projects-depend-on-one-another" class="nav-link" data-scroll-target="#how-projects-depend-on-one-another"><span class="header-section-number">1.4.1</span> How projects depend on one another</a></li>
+  <li><a href="#who-looks-after-a-project" id="toc-who-looks-after-a-project" class="nav-link" data-scroll-target="#who-looks-after-a-project"><span class="header-section-number">1.4.2</span> Who looks after a project?</a></li>
+  <li><a href="#how-organizations-participate" id="toc-how-organizations-participate" class="nav-link" data-scroll-target="#how-organizations-participate"><span class="header-section-number">1.4.3</span> How organizations participate</a></li>
+  </ul></li>
+  <li><a href="#principles-and-values" id="toc-principles-and-values" class="nav-link" data-scroll-target="#principles-and-values"><span class="header-section-number">1.5</span> Principles and Values</a>
+  <ul class="collapse">
+  <li><a href="#use-the-project-and-listen-first" id="toc-use-the-project-and-listen-first" class="nav-link" data-scroll-target="#use-the-project-and-listen-first"><span class="header-section-number">1.5.1</span> Use the project and listen first</a></li>
+  <li><a href="#make-your-observations-easy-to-check" id="toc-make-your-observations-easy-to-check" class="nav-link" data-scroll-target="#make-your-observations-easy-to-check"><span class="header-section-number">1.5.2</span> Make your observations easy to check</a></li>
+  <li><a href="#respect-the-time-a-change-takes" id="toc-respect-the-time-a-change-takes" class="nav-link" data-scroll-target="#respect-the-time-a-change-takes"><span class="header-section-number">1.5.3</span> Respect the time a change takes</a></li>
+  <li><a href="#help-the-next-person-participate" id="toc-help-the-next-person-participate" class="nav-link" data-scroll-target="#help-the-next-person-participate"><span class="header-section-number">1.5.4</span> Help the next person participate</a></li>
+  </ul></li>
+  <li><a href="#common-misconceptions" id="toc-common-misconceptions" class="nav-link" data-scroll-target="#common-misconceptions"><span class="header-section-number">1.6</span> Common Misconceptions</a>
+  <ul class="collapse">
+  <li><a href="#i-can-see-the-code-online-so-i-can-reuse-it." id="toc-i-can-see-the-code-online-so-i-can-reuse-it." class="nav-link" data-scroll-target="#i-can-see-the-code-online-so-i-can-reuse-it."><span class="header-section-number">1.6.1</span> “I can see the code online, so I can reuse it.”</a></li>
+  <li><a href="#if-someone-charges-money-the-software-cant-be-open-source." id="toc-if-someone-charges-money-the-software-cant-be-open-source." class="nav-link" data-scroll-target="#if-someone-charges-money-the-software-cant-be-open-source."><span class="header-section-number">1.6.2</span> “If someone charges money, the software can’t be open source.”</a></li>
+  <li><a href="#the-project-has-to-accept-my-change." id="toc-the-project-has-to-accept-my-change." class="nav-link" data-scroll-target="#the-project-has-to-accept-my-change."><span class="header-section-number">1.6.3</span> “The project has to accept my change.”</a></li>
+  <li><a href="#i-need-a-long-list-of-contributions-before-i-belong-here." id="toc-i-need-a-long-list-of-contributions-before-i-belong-here." class="nav-link" data-scroll-target="#i-need-a-long-list-of-contributions-before-i-belong-here."><span class="header-section-number">1.6.4</span> “I need a long list of contributions before I belong here.”</a></li>
+  <li><a href="#a-habit-to-take-with-you" id="toc-a-habit-to-take-with-you" class="nav-link" data-scroll-target="#a-habit-to-take-with-you">A habit to take with you</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Discovering Open Source</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Suppose an app you use every day is available in six languages. Yours isn’t one of them. You’d like to translate the menus so your friends can use it too.</p>
+<p>Can you make a version in your language and share it with them? How would you get your translation into the next release so everyone could choose it?</p>
+<p>For the first question, look at the software’s <strong>license</strong>. For the second, get to know the <strong>community</strong> that looks after the project. You can have permission to change a program and still need to persuade other people that your change belongs in the version they maintain.</p>
+<section id="what-is-open-source" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="what-is-open-source"><span class="header-section-number">1.1</span> What Is Open Source?</h2>
+<p><strong>Open source software</strong> gives you the freedom to use the program for any purpose, study how it works, change it, and share the original or a modified version under the terms of its license.</p>
+<p>Two things make those freedoms practical.</p>
+<p>The <strong>source code</strong> is the form of a program that developers work with when they make changes. If you’re translating an app, you might find a file containing the words on its buttons and menus. Editing that file lets you change what people see when the team prepares a new version of the app.</p>
+<p>The <strong>license</strong> sets out the permissions the copyright holders give you and the conditions you need to follow. For example, when you share a modified program, you may need to preserve notices or provide the corresponding source code to the people who receive it.</p>
+<section id="what-makes-a-license-open-source" class="level3" data-number="1.1.1">
+<h3 data-number="1.1.1" class="anchored" data-anchor-id="what-makes-a-license-open-source"><span class="header-section-number">1.1.1</span> What makes a license open source?</h3>
+<p>The Open Source Initiative (OSI) maintains the <a href="https://opensource.org/osd">Open Source Definition</a>. Its ten criteria cover questions such as who may use a program, what they may use it for, and whether they may distribute modified versions.</p>
+<p>Imagine a license that lets anyone read the code, change it, and share copies, but limits use to education and research. A student could use the program in class. A shop owner couldn’t use it to manage inventory. That restriction fails the sixth criterion of the definition, which protects the freedom to use the software in any field of work.</p>
+<p>You may see the term <em>source available</em> applied to software whose code you can inspect but whose terms restrict how you may use or share it. Read the actual terms before deciding what you can do.</p>
+</section>
+<section id="how-to-check-what-you-can-share" class="level3" data-number="1.1.2">
+<h3 data-number="1.1.2" class="anchored" data-anchor-id="how-to-check-what-you-can-share"><span class="header-section-number">1.1.2</span> How to check what you can share</h3>
+<p>A <strong>repository</strong> is where a project keeps its files and the history of changes to them. Many projects keep the license in a file called <code>LICENSE</code> or <code>COPYING</code>. A <code>README</code> often introduces the project and points to the relevant terms. Look for the license that covers the version and files you want to use.</p>
+<p>Take the <a href="https://opensource.org/license/bsd-3-clause">BSD 3-Clause License</a> as an example. Its three conditions cover different ways you might share or promote a program.</p>
+<ul>
+<li>When sharing source code, keep the copyright notice, license conditions, and disclaimer with it.</li>
+<li>When sharing a compiled program, include those items in the accompanying documentation or other materials.</li>
+<li>Get specific written permission before using the copyright holder’s or contributors’ names to promote a product derived from the software.</li>
+</ul>
+<p>The <a href="https://opensource.org/licenses">OSI’s list of approved licenses</a> is a useful place to look up a license by name. Other licenses have different conditions.</p>
+<p>The material you’re sharing matters, too. A project can use one license for its code and another for its handbook. For example, the text of this book uses <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0</a>. If you publish a translation, give appropriate credit, link to the license, and describe your changes. You can meet the ShareAlike condition by releasing the translation under the same license.</p>
+</section>
+<section id="how-does-a-change-reach-other-users" class="level3" data-number="1.1.3">
+<h3 data-number="1.1.3" class="anchored" data-anchor-id="how-does-a-change-reach-other-users"><span class="header-section-number">1.1.3</span> How does a change reach other users?</h3>
+<p>An open source license lets you share your version under its terms. The people responsible for the original project decide what goes into their next <strong>release</strong>, a version they make available to users.</p>
+<p>Think about the translation. Someone may already be coordinating work in your language. The team might have a list of preferred terms or a way to check that translated labels fit on small screens. Finding that out early could save you hours and give you someone to work with.</p>
+<p>A good place to look is the contribution guide, often called <code>CONTRIBUTING</code>. It may tell you where to ask questions, how to propose a change, and who can review it. If the guide leaves you unsure where to begin, you might ask a question like this.</p>
+<blockquote class="blockquote">
+<p>I use the app in English and would like to help translate it into Portuguese. I found the list of supported languages. Is anyone already working on Portuguese? I’d be glad to help review a draft.</p>
+</blockquote>
+</section>
+</section>
+<section id="a-brief-history-of-open-source" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="a-brief-history-of-open-source"><span class="header-section-number">1.2</span> A Brief History of Open Source</h2>
+<p>People shared software long before the term <em>open source</em> came into use. One of the hardest problems was how to make sure the next person could keep sharing it.</p>
+<section id="building-a-system-people-could-share" class="level3" data-number="1.2.1">
+<h3 data-number="1.2.1" class="anchored" data-anchor-id="building-a-system-people-could-share"><span class="header-section-number">1.2.1</span> Building a system people could share</h3>
+<p>In 1983, Richard Stallman <a href="https://www.fsf.org/news/fsf-celebrates-forty-years-of-gnu-with-a-hackday-for-families-hackers-and-hackers-to-be">announced the GNU Project</a>. The goal was to build a complete operating system that its users would be free to study, change, and share. The Free Software Foundation (FSF), founded in 1985, helped support this work.</p>
+<p>An operating system brings together many programs. One essential piece is the <strong>kernel</strong>, which manages resources such as memory and gives programs access to hardware. In 1991, Linus Torvalds began developing a kernel called Linux. People combined Linux with tools from GNU and other projects to assemble operating systems they could use and share.</p>
+<p>In a <a href="https://www.ibiblio.org/pub/linux/docs/LDP/linuxfocus/English/March1998/article27.html">1998 interview</a>, Torvalds recalled that the early Linux license restricted commercial distribution. In 1992, he switched to the GNU General Public License (GPL). That choice mattered to anyone who needed help getting a copy. For instance, a local business could sell discs containing the software. Customers could pass copies on to others under the GPL.</p>
+</section>
+<section id="giving-a-shared-practice-a-name" class="level3" data-number="1.2.2">
+<h3 data-number="1.2.2" class="anchored" data-anchor-id="giving-a-shared-practice-a-name"><span class="header-section-number">1.2.2</span> Giving a shared practice a name</h3>
+<p>The people building Debian faced a practical problem. They were assembling an operating system from software written by many different groups. How could they decide which programs belonged in it?</p>
+<p>In 1997, the Debian community adopted its <a href="https://www.debian.org/social_contract">Social Contract and Debian Free Software Guidelines</a>. The contract set out commitments to users and the wider community. The guidelines gave contributors a common way to evaluate the terms of each program they wanted to include.</p>
+<p>In February 1998, after Netscape announced plans to release the source code for its browser, a group met to discuss how to explain the benefits of developing software openly. Christine Peterson suggested the term <em>open source</em>. Later that month, Bruce Perens and Eric Raymond founded the Open Source Initiative.</p>
+<p>As the <a href="https://opensource.org/about/history-of-the-open-source-initiative">OSI’s account of its beginnings</a> explains, the first Open Source Definition grew out of Debian’s guidelines. A community had written down how it made a difficult decision. Other communities could now use that work to make similar decisions.</p>
+</section>
+</section>
+<section id="free-software-and-open-source" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="free-software-and-open-source"><span class="header-section-number">1.3</span> Free Software and Open Source</h2>
+<p>Two people can recommend the same program and describe it differently. One calls it <em>free software</em>. The other calls it <em>open source</em>. They may agree on everything you can do with it and still care deeply about which words they use.</p>
+<p>In the free software movement, <em>free</em> refers to the freedom of the person using the program. The FSF describes <a href="https://static.fsf.org/nosvn/posters/handout-four-freedoms.pdf">four essential freedoms</a>, numbered from zero.</p>
+<ul>
+<li><strong>Freedom 0.</strong> Run the program for any purpose.</li>
+<li><strong>Freedom 1.</strong> Study how the program works and adapt it to your needs.</li>
+<li><strong>Freedom 2.</strong> Give other people copies of the original program.</li>
+<li><strong>Freedom 3.</strong> Share your modified versions so others can benefit from your changes.</li>
+</ul>
+<p>Access to the source code makes freedoms 1 and 3 possible. Even if you never learn to program, you can ask someone you trust to study the code or make a change for you.</p>
+<p>For free software advocates, having that control is an ethical concern. People should be able to decide what the software they depend on does on their behalf. Advocates of the term <em>open source</em> have often emphasized the practical benefits of working together, such as sharing the cost of improvements and learning from people who use the program in different settings.</p>
+<p>These concerns often go together. A school might want the freedom to adapt a program to its students’ needs. Several schools working together might be able to afford a translation that none could fund alone.</p>
+<p>The <a href="https://opensource.org/faq">OSI’s discussion of the two terms</a> explains why people choose different language. You’ll also encounter <strong>FOSS</strong> (free and open source software) and <strong>FLOSS</strong> (free/libre and open source software). The word <em>libre</em> makes the sense of freedom explicit.</p>
+</section>
+<section id="the-open-source-ecosystem" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="the-open-source-ecosystem"><span class="header-section-number">1.4</span> The Open Source Ecosystem</h2>
+<p>A person using an app may depend on the work of hundreds of people they’ll never meet. The relationships among those people, the projects they work on, and the organizations that support them form the <strong>open source ecosystem</strong>.</p>
+<section id="how-projects-depend-on-one-another" class="level3" data-number="1.4.1">
+<h3 data-number="1.4.1" class="anchored" data-anchor-id="how-projects-depend-on-one-another"><span class="header-section-number">1.4.1</span> How projects depend on one another</h3>
+<p>Consider a calendar app that shows the time of a meeting in another country. Its developers might use a separate collection of code, called a <strong>library</strong>, to handle time zones. The app depends on that library to do part of its work. Software a project relies on is called a <strong>dependency</strong>.</p>
+<p>If a country changes the date when its clocks go forward, several apps might start showing the wrong meeting time. A correction to the shared library could help all of them once they adopt the update.</p>
+<p>You might hear the calendar developers refer to the library as <strong>upstream</strong>. From the library team’s perspective, the calendar app is a <strong>downstream</strong> user. The same project can be upstream of one project and downstream of another.</p>
+<p>Where would you report a meeting time that looks wrong? Start with the app you used. You can give its team the date, the two time zones, and the time you expected to see. The developers can investigate whether the problem is in the app, the library, or the data it uses. You can be precise about what happened while leaving the cause open.</p>
+</section>
+<section id="who-looks-after-a-project" class="level3" data-number="1.4.2">
+<h3 data-number="1.4.2" class="anchored" data-anchor-id="who-looks-after-a-project"><span class="header-section-number">1.4.2</span> Who looks after a project?</h3>
+<p>A <strong>user</strong> relies on the software to get something done. A <strong>contributor</strong> helps the project in some way. A <strong>maintainer</strong> takes ongoing responsibility for part or all of the project. These roles overlap. A maintainer of the calendar app might be a first-time contributor to the time zone library.</p>
+<p>Much of the work happens between releases. Someone reads incoming reports, checks which ones describe the same problem, helps people test a fix, and explains the change in language users can understand. Some people do this work as volunteers. Others do it as part of a paid job.</p>
+<p><strong>Governance</strong> describes how a project assigns responsibility and makes decisions. One project may trust a single maintainer to decide what to release. Another may ask a group to discuss proposals in public and vote when they disagree. GitHub’s <em>Open Source Guides</em> explores these choices in <a href="https://opensource.guide/leadership-and-governance/">Leadership and Governance</a>.</p>
+<p>To see how a community works in practice, read a recent proposal and the discussion that followed. Look for who asked questions, how the group handled objections, and where someone recorded the decision.</p>
+</section>
+<section id="how-organizations-participate" class="level3" data-number="1.4.3">
+<h3 data-number="1.4.3" class="anchored" data-anchor-id="how-organizations-participate"><span class="header-section-number">1.4.3</span> How organizations participate</h3>
+<p>Companies, universities, and public institutions use open source software. They can support the projects they depend on by funding maintenance, giving employees time to contribute, or sharing tools they developed for their own use.</p>
+<p>Some organizations have an <strong>Open Source Program Office (OSPO)</strong>, a team that helps people use and contribute to open source software. Suppose you’ve fixed a problem as part of your job and want to share the change. Your organization’s OSPO can help you understand its policies. The project’s maintainers can tell you how they review proposed fixes.</p>
+<p>The TODO Group’s <a href="https://ospobook.todogroup.org/"><em>OSPO Book</em></a> describes how these offices work. <a href="../appendices/recommended-reading.html">Recommended Reading</a> also explores cooperation across public institutions, including open source work at the United Nations.</p>
+</section>
+</section>
+<section id="principles-and-values" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="principles-and-values"><span class="header-section-number">1.5</span> Principles and Values</h2>
+<p>The license tells you what freedoms you have. The experience of joining a community depends on how people treat one another. A few habits make a difference on both sides of a conversation.</p>
+<section id="use-the-project-and-listen-first" class="level3" data-number="1.5.1">
+<h3 data-number="1.5.1" class="anchored" data-anchor-id="use-the-project-and-listen-first"><span class="header-section-number">1.5.1</span> Use the project and listen first</h3>
+<p>Trying to accomplish something gives you a way to judge whether a change would help. Reading earlier discussions gives you a chance to learn why things work the way they do.</p>
+<p>Imagine you want to add a shortcut for a common action. A search turns up an earlier attempt. People using a different keyboard layout found that the shortcut prevented them from typing a letter they needed. Suddenly you have a more useful design question. How could people choose a shortcut that works on their own keyboards?</p>
+</section>
+<section id="make-your-observations-easy-to-check" class="level3" data-number="1.5.2">
+<h3 data-number="1.5.2" class="anchored" data-anchor-id="make-your-observations-easy-to-check"><span class="header-section-number">1.5.2</span> Make your observations easy to check</h3>
+<p>Suppose someone has already reported a problem saving a document. You try the steps they described and notice a detail. Here’s a reply you could add to the existing discussion.</p>
+<blockquote class="blockquote">
+<p>I tried this twice with the same document. If I save it before closing the app, my changes are there when I reopen it. If I close the app and choose Save when it asks, the last paragraph is missing. I’m using version 2.1 on Windows 11.</p>
+</blockquote>
+<p>This reply gives the next person two cases to compare. It also keeps the evidence in one place. If another contributor suggests a fix, trying both cases again and sharing the result can be just as useful.</p>
+</section>
+<section id="respect-the-time-a-change-takes" class="level3" data-number="1.5.3">
+<h3 data-number="1.5.3" class="anchored" data-anchor-id="respect-the-time-a-change-takes"><span class="header-section-number">1.5.3</span> Respect the time a change takes</h3>
+<p>A change that takes you ten minutes to write may take someone else an afternoon to check. A reviewer might need to test it in several languages, check how it affects older versions, or find someone who understands that part of the code.</p>
+<p>Before starting a large change, describe the problem and ask how it fits the project’s plans. If you find an existing report with all the details you were going to share, it’s fine to follow the discussion and wait. A second report would give someone two conversations to keep up with.</p>
+<p>For more on deciding when and where to join a discussion, see <a href="https://opensource.guide/how-to-contribute/">How to Contribute to Open Source</a> in GitHub’s <em>Open Source Guides</em>.</p>
+</section>
+<section id="help-the-next-person-participate" class="level3" data-number="1.5.4">
+<h3 data-number="1.5.4" class="anchored" data-anchor-id="help-the-next-person-participate"><span class="header-section-number">1.5.4</span> Help the next person participate</h3>
+<p>If you’ve just learned how to do something, you may remember exactly which instruction was hard to follow. That puts you in a good position to help someone else.</p>
+<p>Consider the difference between “It’s in the settings” and “Open Settings, choose Language, and look for the list at the bottom. Which languages do you see there?” The second answer gives someone a next step and a way to tell you if their screen looks different.</p>
+<p>Give credit to the person whose explanation helped you. If you summarize a public discussion, link back to it so others can see how the group reached its conclusion. For more on welcoming newcomers, see <a href="https://guidebook.theopensourceway.org/growing-contributors/from-users-to-contributors">From Users to Contributors</a> in <em>The Open Source Way</em>.</p>
+</section>
+</section>
+<section id="common-misconceptions" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="common-misconceptions"><span class="header-section-number">1.6</span> Common Misconceptions</h2>
+<section id="i-can-see-the-code-online-so-i-can-reuse-it." class="level3" data-number="1.6.1">
+<h3 data-number="1.6.1" class="anchored" data-anchor-id="i-can-see-the-code-online-so-i-can-reuse-it."><span class="header-section-number">1.6.1</span> “I can see the code online, so I can reuse it.”</h3>
+<p>A project can make its code visible without granting you permission to redistribute a modified version. <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository">GitHub’s guide to licensing a repository</a> explains what happens when a project provides no license. If you can’t find clear terms, ask the project which license covers the files you want to reuse.</p>
+</section>
+<section id="if-someone-charges-money-the-software-cant-be-open-source." class="level3" data-number="1.6.2">
+<h3 data-number="1.6.2" class="anchored" data-anchor-id="if-someone-charges-money-the-software-cant-be-open-source."><span class="header-section-number">1.6.2</span> “If someone charges money, the software can’t be open source.”</h3>
+<p>A company can sell copies of open source software under its license. People also earn a living hosting software, adapting it for customers, or providing support. A program you download at no charge, meanwhile, may give you very little freedom to change it. Price alone tells you little about your rights.</p>
+</section>
+<section id="the-project-has-to-accept-my-change." class="level3" data-number="1.6.3">
+<h3 data-number="1.6.3" class="anchored" data-anchor-id="the-project-has-to-accept-my-change."><span class="header-section-number">1.6.3</span> “The project has to accept my change.”</h3>
+<p>A proposed feature may work well for you and still be costly for a team to support over time. Maintainers can decline the proposal. You can continue using your version and share it under the license. A version that develops independently of the original project is often called a <strong>fork</strong>.</p>
+</section>
+<section id="i-need-a-long-list-of-contributions-before-i-belong-here." class="level3" data-number="1.6.4">
+<h3 data-number="1.6.4" class="anchored" data-anchor-id="i-need-a-long-list-of-contributions-before-i-belong-here."><span class="header-section-number">1.6.4</span> “I need a long list of contributions before I belong here.”</h3>
+<p>Someone who answers a single question can save dozens of people from getting stuck at the same step. That work may never appear in a count of code changes.</p>
+<p>If you’re keeping a record of your experience, describe the problem, what you tried, who helped you, and what happened afterward. A link to a discussion where another user confirmed the solution gives a future collaborator a sense of how you work.</p>
+</section>
+<section id="a-habit-to-take-with-you" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="a-habit-to-take-with-you">A habit to take with you</h3>
+<p>The next time you pause while using a piece of software, write down the question you have <em>before</em> you learn the answer. Try searching the project’s help pages in those words.</p>
+<p>You may discover that the answer is easy to find once you know what the project calls a feature. The words you tried first are a clue to how someone else might look for it.</p>
+<p>Keep that question for <a href="../chapters/02-finding-your-place.html">Becoming a User</a>. We’ll look at what you learn as you use a project in your daily life and how that experience can help someone else.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../index.html" class="pagination-link" aria-label="Preface">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Preface</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/02-finding-your-place.html" class="pagination-link" aria-label="Becoming a User">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Becoming a User</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+</div>
+    <div class="nav-footer-right">
+<p><a href="../install.html" data-fc-install="">Install app</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

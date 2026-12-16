@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; Communication and Collaboration – The Open Source Journey</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../chapters/05-tools-and-workflows.html" rel="next">
+<link href="../chapters/03-the-human-side.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-326eec149f4cd0f9011bd14490a790d4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/freecampus-192.png">
+<meta name="theme-color" content="#173f35">
+<script defer="" src="../assets/install.js"></script>
+<style>
+  .fc-actions > p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  body:has(.fc-actions) footer [data-fc-install] {
+    display: none;
+  }
+  @media (max-width: 32rem) {
+    .fc-actions .btn {
+      flex: 1 0 auto;
+      padding-block: 0.55rem;
+    }
+    .fc-actions .btn-primary {
+      flex-basis: 100%;
+    }
+    nav.page-navigation {
+      flex-wrap: wrap;
+      row-gap: 0.75rem;
+    }
+  }
+</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/04-communication-and-collaboration.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Communication and Collaboration</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">The Open Source Journey</a> 
+        <div class="sidebar-tools-main">
+    <a href="../open-source-journey.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/01-discovering-open-source.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Discovering Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/02-finding-your-place.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Becoming a User</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/03-the-human-side.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The Human Side of Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/04-communication-and-collaboration.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Communication and Collaboration</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/05-tools-and-workflows.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Understanding the Tools and Workflows</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/06-meaningful-contributions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Making Meaningful Contributions</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/07-documentation-and-knowledge-sharing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Documentation and Knowledge Sharing</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/08-licenses-and-responsibilities.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Licenses, Rights, and Responsibilities</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/09-healthy-communities.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Building Healthy Communities</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/10-governance-and-organizations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Governance and Organizations</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/11-economics-of-open-source.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">The Economics of Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/12-growing-through-open-source.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Growing Through Open Source</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Appendices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glossary</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/contribution-checklist.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Contribution Checklist</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/experience-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Newcomer Experience Report Template</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/bug-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Bug Report Template</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/pull-request.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Pull Request Template</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/recommended-reading.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Recommended Reading</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/resources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Useful Organizations and Resources</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../appendices/bibliography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">Bibliography</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#who-should-see-your-message" id="toc-who-should-see-your-message" class="nav-link active" data-scroll-target="#who-should-see-your-message"><span class="header-section-number">4.1</span> Who should see your message?</a></li>
+  <li><a href="#asking-for-help-across-time-zones" id="toc-asking-for-help-across-time-zones" class="nav-link" data-scroll-target="#asking-for-help-across-time-zones"><span class="header-section-number">4.2</span> Asking for help across time zones</a></li>
+  <li><a href="#giving-and-receiving-feedback" id="toc-giving-and-receiving-feedback" class="nav-link" data-scroll-target="#giving-and-receiving-feedback"><span class="header-section-number">4.3</span> Giving and receiving feedback</a>
+  <ul class="collapse">
+  <li><a href="#how-your-words-may-be-received" id="toc-how-your-words-may-be-received" class="nav-link" data-scroll-target="#how-your-words-may-be-received"><span class="header-section-number">4.3.1</span> How your words may be received</a></li>
+  <li><a href="#when-your-words-carry-more-weight" id="toc-when-your-words-carry-more-weight" class="nav-link" data-scroll-target="#when-your-words-carry-more-weight"><span class="header-section-number">4.3.2</span> When your words carry more weight</a></li>
+  </ul></li>
+  <li><a href="#when-you-disagree" id="toc-when-you-disagree" class="nav-link" data-scroll-target="#when-you-disagree"><span class="header-section-number">4.4</span> When you disagree</a>
+  <ul class="collapse">
+  <li><a href="#nonviolent-communication" id="toc-nonviolent-communication" class="nav-link" data-scroll-target="#nonviolent-communication"><span class="header-section-number">4.4.1</span> Nonviolent Communication</a></li>
+  <li><a href="#when-conversations-become-difficult" id="toc-when-conversations-become-difficult" class="nav-link" data-scroll-target="#when-conversations-become-difficult"><span class="header-section-number">4.4.2</span> When conversations become difficult</a></li>
+  <li><a href="#setting-clear-boundaries" id="toc-setting-clear-boundaries" class="nav-link" data-scroll-target="#setting-clear-boundaries"><span class="header-section-number">4.4.3</span> Setting clear boundaries</a></li>
+  </ul></li>
+  <li><a href="#making-meetings-useful-for-everyone" id="toc-making-meetings-useful-for-everyone" class="nav-link" data-scroll-target="#making-meetings-useful-for-everyone"><span class="header-section-number">4.5</span> Making meetings useful for everyone</a></li>
+  <li><a href="#how-people-learn-to-count-on-you" id="toc-how-people-learn-to-count-on-you" class="nav-link" data-scroll-target="#how-people-learn-to-count-on-you"><span class="header-section-number">4.6</span> How people learn to count on you</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Communication and Collaboration</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Suppose your physics lab uses an open source tool to record measurements. Its new download option copies the column headings you see on screen.</p>
+<p>A contributor suggests shortening “Time (ms)” to “Time” so the table fits on a phone. A note above the table already says the times are in milliseconds.</p>
+<p>You open the downloaded file in a spreadsheet and reply.</p>
+<blockquote class="blockquote">
+<p>Could we keep the unit in the file? The note is gone. How would my lab partner know whether 500 means half a second or 500 seconds?</p>
+</blockquote>
+<p>Another contributor shares <a href="https://datacarpentry.github.io/spreadsheet-ecology-lesson/02-common-mistakes.html#field-name">Data Carpentry’s advice on naming columns</a>. It recommends including units in the names and suggests using underscores in place of spaces.</p>
+<blockquote class="blockquote">
+<p>How about <code>time_ms</code> in the file? We already use <code>distance_cm</code> for distance in centimeters. Could we try “Time” on screen and check that the note stays visible on a phone?</p>
+</blockquote>
+<p><strong>When opinions differ, look for a shared reference.</strong> Here, the <a href="https://www.rfc-editor.org/rfc/rfc4180.html#section-2">comma-separated values (CSV) format</a> leaves column names up to you. The guide explains why the unit matters, and the project’s existing headings give you a pattern to follow.</p>
+<section id="who-should-see-your-message" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="who-should-see-your-message"><span class="header-section-number">4.1</span> Who should see your message?</h2>
+<p><strong>Start where the conversation is already happening.</strong> If the proposal is in a public discussion, reply there. Someone who joins weeks later can see why the units matter.</p>
+<p>For a new question, search the public channel the project recommends. If you find an answer that almost works, link to it and explain where your situation differs. GitHub’s <a href="https://opensource.guide/how-to-contribute/">Open Source Guides</a> offer more examples of how to give people enough context to help.</p>
+<p>If a mentor answered a similar question, you might be tempted to write to them directly. Asking in public gives other people a chance to help. Send a direct message only if the person explicitly invites you to discuss that topic privately.</p>
+<p>Keep personal information out of public posts. For harassment or a possible security issue, follow the project’s private reporting instructions.</p>
+</section>
+<section id="asking-for-help-across-time-zones" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="asking-for-help-across-time-zones"><span class="header-section-number">4.2</span> Asking for help across time zones</h2>
+<p>Imagine you leave a message just before going to bed.</p>
+<blockquote class="blockquote">
+<p>Hi! Is anyone around to help with an audio problem?</p>
+</blockquote>
+<p>By morning, someone has replied, “Sure, what’s the problem?” Now they’re asleep.</p>
+<p>When people work together at different times, they’re working <strong>asynchronously</strong>. A greeting and a question in the same message can save a full day of waiting.</p>
+<blockquote class="blockquote">
+<p>Hi! I’m editing an interview for our campus radio station. I followed the guide to remove background noise. The hum disappears in the preview, but I still hear it in the saved recording. Is there a step between previewing the change and saving it?</p>
+</blockquote>
+<p>You’ve described the goal, what you tried, and the point where the result surprised you. In a forum, “Hum disappears in preview but remains in saved recording” would make a useful title.</p>
+<p>Give people time to respond. If you learn something new while you wait, add it to the same discussion. Posting the question in several places can leave people working on it long after someone else has answered.</p>
+<p>The Apache Software Foundation explains how its <a href="https://community.apache.org/contributors/mailing-lists.html">mailing lists</a> let people take part across time zones. You can apply the same idea to any message. <strong>Could someone answer this while I’m offline?</strong></p>
+</section>
+<section id="giving-and-receiving-feedback" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="giving-and-receiving-feedback"><span class="header-section-number">4.3</span> Giving and receiving feedback</h2>
+<p>Suppose you discover that you have to select “Apply” before saving the recording. You draft an update to the guide. A reviewer writes, “Could you simplify the last step?”</p>
+<p>Before rewriting the instructions, you ask where they got stuck.</p>
+<blockquote class="blockquote">
+<p>Was it hard to find the right button, or was it unclear what the button does?</p>
+</blockquote>
+<p>The reviewer replies.</p>
+<blockquote class="blockquote">
+<p>The screenshot helped me find it. I thought “Apply” would save the file. Do I still need to select “Save” afterward?</p>
+</blockquote>
+<p>Now you know what to keep and what to change. Keep the screenshot and split the last instruction into two steps. Ask the reviewer to try them.</p>
+<section id="how-your-words-may-be-received" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="how-your-words-may-be-received"><span class="header-section-number">4.3.1</span> How your words may be received</h3>
+<p>Imagine a classmate asks why the recording still has a hum. You reply, “Just click Apply.” You meant to save them time. After an hour of searching, they might hear, “You should have known that.”</p>
+<p>You can keep your answer short and explain the missing step.</p>
+<blockquote class="blockquote">
+<p>Click “Apply” before saving. The preview lets you hear the change, but the recording stays the same until you apply it.</p>
+</blockquote>
+<p><a href="https://dare.uva.nl/id/d5effd12-4f69-4478-b422-106515ee14d6">Personality and communication style</a> are related. Culture can also shape what feels polite or abrupt. In a <a href="https://www.sciencedirect.com/science/article/pii/S0147176711001325">study of 929 people across 17 countries</a>, preferences for directness varied more between individuals than between cultures. You can’t tell how someone likes to receive feedback from where they grew up.</p>
+<p>If you have strong opinions, notice how often you’re the first to reply. Give others time to suggest an approach. If someone tells you a reply felt dismissive, listen and read it again. What did you assume they already knew?</p>
+</section>
+<section id="when-your-words-carry-more-weight" class="level3" data-number="4.3.2">
+<h3 data-number="4.3.2" class="anchored" data-anchor-id="when-your-words-carry-more-weight"><span class="header-section-number">4.3.2</span> When your words carry more weight</h3>
+<p>“Could we shorten the title?” might sound like a suggestion from a classmate. From the maintainer who decides whether to publish your guide, it can sound like a condition for acceptance.</p>
+<p>When you review a <strong>pull request</strong>, a proposal to change the project’s files, tell the author what worked and why. As <a href="https://google.github.io/eng-practices/review/reviewer/comments.html">Google’s guide to review comments</a> suggests, distinguish required changes from optional suggestions.</p>
+<blockquote class="blockquote">
+<p>Thanks for adding the screenshot. I found “Apply” right away. Before we publish, please add a separate step for saving the file so readers keep their changes. A shorter title might help, too, but I’ll leave that up to you.</p>
+</blockquote>
+<p>If the project has already decided against a proposal, say so early. That can save the author hours of unnecessary revisions.</p>
+<blockquote class="blockquote">
+<p>Thanks for offering to record the instructions. We’ve decided to keep this guide in text so readers can search it and use translation tools. We’ll close the proposal to replace it with a video.</p>
+</blockquote>
+</section>
+</section>
+<section id="when-you-disagree" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="when-you-disagree"><span class="header-section-number">4.4</span> When you disagree</h2>
+<p>Imagine you and a reviewer agreed on one example for a short tutorial. You finish it, and the reviewer asks for a second example. Your first reaction might be, <em>You keep changing the requirements.</em></p>
+<p>What do you know for certain? The reviewer asked for another example. You don’t yet know why.</p>
+<section id="nonviolent-communication" class="level3" data-number="4.4.1">
+<h3 data-number="4.4.1" class="anchored" data-anchor-id="nonviolent-communication"><span class="header-section-number">4.4.1</span> Nonviolent Communication</h3>
+<p>Marshall B. Rosenberg developed <a href="https://www.cnvc.org/learn/what-is-nvc">Nonviolent Communication (NVC)</a> to help people express their needs and listen to each other with empathy. You can turn its <a href="https://www.nonviolentcommunication.com/pdf_files/4part_nvc_process.pdf">four components</a> into questions as you prepare a reply.</p>
+<ul>
+<li><strong>Observation.</strong> What happened?</li>
+<li><strong>Feeling.</strong> How do I feel about it?</li>
+<li><strong>Need.</strong> What matters to me here?</li>
+<li><strong>Request.</strong> What could I ask the other person to do?</li>
+</ul>
+<p>Decide how much you want to share and write in your own voice.</p>
+<blockquote class="blockquote">
+<p>We planned for one example. With a second one, I’m worried I won’t finish before exams. I need to know what’s essential for this version. Could we add the second example later?</p>
+</blockquote>
+<p>A request leaves room for someone to say no. Listen to the reason they give.</p>
+<blockquote class="blockquote">
+<p>I’d like to include it now. The first example requires a laptop, and many of our students only have a phone.</p>
+</blockquote>
+<p>You can check that you’ve understood the concern and offer another possibility.</p>
+<blockquote class="blockquote">
+<p>So the important part is that students can follow the tutorial on a phone. Would one example that works on both devices be enough?</p>
+</blockquote>
+<p>Once you understand why the reviewer asked, you can test the idea together. Can a student finish the tutorial using only a phone?</p>
+<p>If you still disagree, summarize what you agree on and what remains open. Check how the project makes decisions.</p>
+</section>
+<section id="when-conversations-become-difficult" class="level3" data-number="4.4.2">
+<h3 data-number="4.4.2" class="anchored" data-anchor-id="when-conversations-become-difficult"><span class="header-section-number">4.4.2</span> When conversations become difficult</h3>
+<p>Suppose you revise the tutorial and the reviewer writes, “Did you even bother to try this on a phone?”</p>
+<p>Give yourself time before answering. If you want to continue, you can set a boundary and ask for the detail you need.</p>
+<blockquote class="blockquote">
+<p>Please don’t question my effort. I tested the tutorial on Android. Which step failed on your phone?</p>
+</blockquote>
+<p>You can also leave the conversation. If you experience or witness harassment, use your community’s <a href="../chapters/03-the-human-side.html#what-you-can-expect-from-others">private reporting process</a>. You can ask for help without replying first.</p>
+<p>What if you wrote the hurtful comment? As <a href="https://www.mozilla.org/en-US/about/governance/policies/participation/">Mozilla’s community guidelines</a> suggest, listen, acknowledge the harm and change how you respond.</p>
+<blockquote class="blockquote">
+<p>I’m sorry I questioned your effort. I should have explained what happened. On my phone, the keyboard covers the Save button.</p>
+</blockquote>
+</section>
+<section id="setting-clear-boundaries" class="level3" data-number="4.4.3">
+<h3 data-number="4.4.3" class="anchored" data-anchor-id="setting-clear-boundaries"><span class="header-section-number">4.4.3</span> Setting clear boundaries</h3>
+<p>If you’re leading a discussion and someone insults a contributor, a vague request to “be nicer” can leave everyone guessing what you’ll allow. Name the behavior, state the rule and explain what needs to change.</p>
+<blockquote class="blockquote">
+<p>Calling another contributor stupid is a personal attack. Our code of conduct prohibits that. Stop the insults. If you found a problem, describe the step that failed.</p>
+</blockquote>
+<p>Follow the project’s moderation process. Keep sensitive details private and leave the person who was targeted free to step away.</p>
+</section>
+</section>
+<section id="making-meetings-useful-for-everyone" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="making-meetings-useful-for-everyone"><span class="header-section-number">4.5</span> Making meetings useful for everyone</h2>
+<p>How can someone who can’t join a call still help shape the decision?</p>
+<p><strong>Before the meeting</strong>, share an <strong>agenda</strong> with the questions to discuss and links to the work. Invite people who can’t attend to comment in advance. If your group needs a starting point, you can adapt the Jupyter Community Committee’s <a href="https://github.com/jupyter/community-committee/blob/main/.github/meeting-notes-templates/core.md">agenda and meeting notes template</a>.</p>
+<p><strong>During the meeting</strong>, you can turn the agenda into <strong>minutes</strong>, the written record of the meeting. Add the date, what the group decided and why, and which questions remain open. For each <strong>action item</strong>, note who agreed to do what and by when. If the group records attendance and absences, leave out personal reasons for missing the call.</p>
+<p>Check how your project makes decisions. A proposal everyone on the call supports may still need wider discussion. <a href="https://apache.org/foundation/governance/pmcs">Apache project committees</a>, for example, bring proposals back to public mailing lists for discussion and final decisions.</p>
+<p><strong>After the meeting</strong>, share the summary in the original discussion and link to the <a href="../appendices/recommended-reading.html#where-can-you-find-out-what-happened-at-a-meeting">meeting notes</a>. Check that people who missed the call can open the notes and know where to respond.</p>
+</section>
+<section id="how-people-learn-to-count-on-you" class="level2" data-number="4.6">
+<h2 data-number="4.6" class="anchored" data-anchor-id="how-people-learn-to-count-on-you"><span class="header-section-number">4.6</span> How people learn to count on you</h2>
+<p>If you agree to try something, tell the group when you expect to report back. When timing matters, include the date and time zone. “Tomorrow afternoon” depends on when and where someone reads it. “18 May at 16:00 UTC” gives everyone a time they can convert to their own time zone.</p>
+<p>Suppose the group chose <code>time_ms</code> for downloads and you offered to test the shorter heading on screen. You can give a useful update even if you haven’t finished testing.</p>
+<blockquote class="blockquote">
+<p>I can see the note above the table on my laptop and Android phone. I don’t have access to an iPhone. Could someone check whether the note is visible there? I’ll post the results on 18 May.</p>
+</blockquote>
+<p>On 18 May, come back to the discussion, even if nobody has tried the preview on an iPhone. Share what you know, credit the people who helped and say what remains uncertain. If your own plans change, let the group know as soon as you can.</p>
+<p>Six months later, someone asks why the group chose <code>time_ms</code> for the downloaded file. Where can they find the decision? In <a href="../chapters/05-tools-and-workflows.html">Understanding the Tools and Workflows</a>, we’ll look at how projects keep discussions, proposed changes, and reviews together.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/03-the-human-side.html" class="pagination-link" aria-label="The Human Side of Open Source">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">The Human Side of Open Source</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/05-tools-and-workflows.html" class="pagination-link" aria-label="Understanding the Tools and Workflows">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Understanding the Tools and Workflows</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+</div>
+    <div class="nav-footer-right">
+<p><a href="../install.html" data-fc-install="">Install app</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

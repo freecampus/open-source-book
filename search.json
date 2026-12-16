@@ -1,0 +1,987 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "The Open Source Journey",
+    "section": "",
+    "text": "Preface\nThis book is in development. The first four chapters and a selection of recommended readings are available. Chapters 5–12 and the other appendices are outlines.\nImagine you’re applying for your first internship. One question gives you pause.\nYou could talk for an hour about what you’ve learned on your own. You’ve followed tutorials, built a few things, and spent an entire afternoon tracking down a mistake that took seconds to fix. But where do you get experience working with other people?\n“Try contributing to open source” is common advice. It leaves out the part many of us find hardest. How do you join a group of people who are already working together?\nOne way in is to start as a user. Choose something you’d like to do and try doing it with software that interests you. You’ll have a reason to read the instructions, a way to judge whether they work, and a question worth asking if they don’t.\nFor instance, you might find a discussion about a form you’ve had trouble using. Someone has asked whether the problem still happens on a phone. You try it again and reply.\nSomeone who tested the form on a laptop now has a way to see the problem for themselves. If they suggest a fix, you’re in a good position to check it. That’s one way collaboration begins.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#who-this-book-is-for",
+    "href": "index.html#who-this-book-is-for",
+    "title": "The Open Source Journey",
+    "section": "Who This Book Is For",
+    "text": "Who This Book Is For\nWe wrote this book for first-time open source contributors, including Google Summer of Code (GSoC) candidates. You might be learning on your own, bringing years of experience to a new community, or working with people across languages and time zones for the first time.\nYou can start without knowing how to program. People who translate instructions, answer questions, test changes, and explain what they find confusing all help shape the software others use.\nWanting to build a portfolio, meet a mentor, or find work is a good reason to begin. As you get to know a project, pay attention to what its community hopes to accomplish. Look for work that helps someone else while teaching you something you want to learn.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#what-you-will-learn",
+    "href": "index.html#what-you-will-learn",
+    "title": "The Open Source Journey",
+    "section": "What You Will Learn",
+    "text": "What You Will Learn\nWe’ll explore what makes software open source, how people decide which changes to accept, and what keeps a project going. We’ll also look at the everyday decisions you face as a contributor.\n\nWhere can you find out whether someone is already working on a problem?\nWhen is it worth starting a new discussion?\nWhat information helps another person check your work?\nHow do you respond when a reviewer suggests a different approach?\n\nAlong the way, you’ll learn how people use tools to discuss, test, and share changes. Each community has its own habits. Learning how to recognize them will help you wherever you choose to participate.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-use-this-book",
+    "href": "index.html#how-to-use-this-book",
+    "title": "The Open Source Journey",
+    "section": "How to Use This Book",
+    "text": "How to Use This Book\nStart with Discovering Open Source. In Becoming a User, you’ll explore how people get to know a project and introduce it to others. The Human Side of Open Source looks at how people learn to work together and respect each other’s time. Communication and Collaboration shows how to ask for help, give feedback, and work through a disagreement.\nYou can follow the examples on a phone or read the PDF offline.\nAs you read, think of a tool you use for a real task. Keep a few notes in your own words. What were you trying to do? What did you try first? Where did you have to stop and think?\nYour notes can stay private. You may find an answer in an earlier discussion, discover that someone needs help testing a fix, or decide to explore a different project. Give yourself time to find out which response would help.\nOnce you know how something works, it can be surprisingly hard to remember what puzzled you the first time. Those early notes are worth keeping.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "chapters/01-discovering-open-source.html",
+    "href": "chapters/01-discovering-open-source.html",
+    "title": "1  Discovering Open Source",
+    "section": "",
+    "text": "1.1 What Is Open Source?\nSuppose an app you use every day is available in six languages. Yours isn’t one of them. You’d like to translate the menus so your friends can use it too.\nCan you make a version in your language and share it with them? How would you get your translation into the next release so everyone could choose it?\nFor the first question, look at the software’s license. For the second, get to know the community that looks after the project. You can have permission to change a program and still need to persuade other people that your change belongs in the version they maintain.\nOpen source software gives you the freedom to use the program for any purpose, study how it works, change it, and share the original or a modified version under the terms of its license.\nTwo things make those freedoms practical.\nThe source code is the form of a program that developers work with when they make changes. If you’re translating an app, you might find a file containing the words on its buttons and menus. Editing that file lets you change what people see when the team prepares a new version of the app.\nThe license sets out the permissions the copyright holders give you and the conditions you need to follow. For example, when you share a modified program, you may need to preserve notices or provide the corresponding source code to the people who receive it.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Discovering Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-discovering-open-source.html#what-is-open-source",
+    "href": "chapters/01-discovering-open-source.html#what-is-open-source",
+    "title": "1  Discovering Open Source",
+    "section": "",
+    "text": "1.1.1 What makes a license open source?\nThe Open Source Initiative (OSI) maintains the Open Source Definition. Its ten criteria cover questions such as who may use a program, what they may use it for, and whether they may distribute modified versions.\nImagine a license that lets anyone read the code, change it, and share copies, but limits use to education and research. A student could use the program in class. A shop owner couldn’t use it to manage inventory. That restriction fails the sixth criterion of the definition, which protects the freedom to use the software in any field of work.\nYou may see the term source available applied to software whose code you can inspect but whose terms restrict how you may use or share it. Read the actual terms before deciding what you can do.\n\n\n1.1.2 How to check what you can share\nA repository is where a project keeps its files and the history of changes to them. Many projects keep the license in a file called LICENSE or COPYING. A README often introduces the project and points to the relevant terms. Look for the license that covers the version and files you want to use.\nTake the BSD 3-Clause License as an example. Its three conditions cover different ways you might share or promote a program.\n\nWhen sharing source code, keep the copyright notice, license conditions, and disclaimer with it.\nWhen sharing a compiled program, include those items in the accompanying documentation or other materials.\nGet specific written permission before using the copyright holder’s or contributors’ names to promote a product derived from the software.\n\nThe OSI’s list of approved licenses is a useful place to look up a license by name. Other licenses have different conditions.\nThe material you’re sharing matters, too. A project can use one license for its code and another for its handbook. For example, the text of this book uses Creative Commons Attribution-ShareAlike 4.0. If you publish a translation, give appropriate credit, link to the license, and describe your changes. You can meet the ShareAlike condition by releasing the translation under the same license.\n\n\n1.1.3 How does a change reach other users?\nAn open source license lets you share your version under its terms. The people responsible for the original project decide what goes into their next release, a version they make available to users.\nThink about the translation. Someone may already be coordinating work in your language. The team might have a list of preferred terms or a way to check that translated labels fit on small screens. Finding that out early could save you hours and give you someone to work with.\nA good place to look is the contribution guide, often called CONTRIBUTING. It may tell you where to ask questions, how to propose a change, and who can review it. If the guide leaves you unsure where to begin, you might ask a question like this.\n\nI use the app in English and would like to help translate it into Portuguese. I found the list of supported languages. Is anyone already working on Portuguese? I’d be glad to help review a draft.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Discovering Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-discovering-open-source.html#a-brief-history-of-open-source",
+    "href": "chapters/01-discovering-open-source.html#a-brief-history-of-open-source",
+    "title": "1  Discovering Open Source",
+    "section": "1.2 A Brief History of Open Source",
+    "text": "1.2 A Brief History of Open Source\nPeople shared software long before the term open source came into use. One of the hardest problems was how to make sure the next person could keep sharing it.\n\n1.2.1 Building a system people could share\nIn 1983, Richard Stallman announced the GNU Project. The goal was to build a complete operating system that its users would be free to study, change, and share. The Free Software Foundation (FSF), founded in 1985, helped support this work.\nAn operating system brings together many programs. One essential piece is the kernel, which manages resources such as memory and gives programs access to hardware. In 1991, Linus Torvalds began developing a kernel called Linux. People combined Linux with tools from GNU and other projects to assemble operating systems they could use and share.\nIn a 1998 interview, Torvalds recalled that the early Linux license restricted commercial distribution. In 1992, he switched to the GNU General Public License (GPL). That choice mattered to anyone who needed help getting a copy. For instance, a local business could sell discs containing the software. Customers could pass copies on to others under the GPL.\n\n\n1.2.2 Giving a shared practice a name\nThe people building Debian faced a practical problem. They were assembling an operating system from software written by many different groups. How could they decide which programs belonged in it?\nIn 1997, the Debian community adopted its Social Contract and Debian Free Software Guidelines. The contract set out commitments to users and the wider community. The guidelines gave contributors a common way to evaluate the terms of each program they wanted to include.\nIn February 1998, after Netscape announced plans to release the source code for its browser, a group met to discuss how to explain the benefits of developing software openly. Christine Peterson suggested the term open source. Later that month, Bruce Perens and Eric Raymond founded the Open Source Initiative.\nAs the OSI’s account of its beginnings explains, the first Open Source Definition grew out of Debian’s guidelines. A community had written down how it made a difficult decision. Other communities could now use that work to make similar decisions.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Discovering Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-discovering-open-source.html#free-software-and-open-source",
+    "href": "chapters/01-discovering-open-source.html#free-software-and-open-source",
+    "title": "1  Discovering Open Source",
+    "section": "1.3 Free Software and Open Source",
+    "text": "1.3 Free Software and Open Source\nTwo people can recommend the same program and describe it differently. One calls it free software. The other calls it open source. They may agree on everything you can do with it and still care deeply about which words they use.\nIn the free software movement, free refers to the freedom of the person using the program. The FSF describes four essential freedoms, numbered from zero.\n\nFreedom 0. Run the program for any purpose.\nFreedom 1. Study how the program works and adapt it to your needs.\nFreedom 2. Give other people copies of the original program.\nFreedom 3. Share your modified versions so others can benefit from your changes.\n\nAccess to the source code makes freedoms 1 and 3 possible. Even if you never learn to program, you can ask someone you trust to study the code or make a change for you.\nFor free software advocates, having that control is an ethical concern. People should be able to decide what the software they depend on does on their behalf. Advocates of the term open source have often emphasized the practical benefits of working together, such as sharing the cost of improvements and learning from people who use the program in different settings.\nThese concerns often go together. A school might want the freedom to adapt a program to its students’ needs. Several schools working together might be able to afford a translation that none could fund alone.\nThe OSI’s discussion of the two terms explains why people choose different language. You’ll also encounter FOSS (free and open source software) and FLOSS (free/libre and open source software). The word libre makes the sense of freedom explicit.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Discovering Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-discovering-open-source.html#the-open-source-ecosystem",
+    "href": "chapters/01-discovering-open-source.html#the-open-source-ecosystem",
+    "title": "1  Discovering Open Source",
+    "section": "1.4 The Open Source Ecosystem",
+    "text": "1.4 The Open Source Ecosystem\nA person using an app may depend on the work of hundreds of people they’ll never meet. The relationships among those people, the projects they work on, and the organizations that support them form the open source ecosystem.\n\n1.4.1 How projects depend on one another\nConsider a calendar app that shows the time of a meeting in another country. Its developers might use a separate collection of code, called a library, to handle time zones. The app depends on that library to do part of its work. Software a project relies on is called a dependency.\nIf a country changes the date when its clocks go forward, several apps might start showing the wrong meeting time. A correction to the shared library could help all of them once they adopt the update.\nYou might hear the calendar developers refer to the library as upstream. From the library team’s perspective, the calendar app is a downstream user. The same project can be upstream of one project and downstream of another.\nWhere would you report a meeting time that looks wrong? Start with the app you used. You can give its team the date, the two time zones, and the time you expected to see. The developers can investigate whether the problem is in the app, the library, or the data it uses. You can be precise about what happened while leaving the cause open.\n\n\n1.4.2 Who looks after a project?\nA user relies on the software to get something done. A contributor helps the project in some way. A maintainer takes ongoing responsibility for part or all of the project. These roles overlap. A maintainer of the calendar app might be a first-time contributor to the time zone library.\nMuch of the work happens between releases. Someone reads incoming reports, checks which ones describe the same problem, helps people test a fix, and explains the change in language users can understand. Some people do this work as volunteers. Others do it as part of a paid job.\nGovernance describes how a project assigns responsibility and makes decisions. One project may trust a single maintainer to decide what to release. Another may ask a group to discuss proposals in public and vote when they disagree. GitHub’s Open Source Guides explores these choices in Leadership and Governance.\nTo see how a community works in practice, read a recent proposal and the discussion that followed. Look for who asked questions, how the group handled objections, and where someone recorded the decision.\n\n\n1.4.3 How organizations participate\nCompanies, universities, and public institutions use open source software. They can support the projects they depend on by funding maintenance, giving employees time to contribute, or sharing tools they developed for their own use.\nSome organizations have an Open Source Program Office (OSPO), a team that helps people use and contribute to open source software. Suppose you’ve fixed a problem as part of your job and want to share the change. Your organization’s OSPO can help you understand its policies. The project’s maintainers can tell you how they review proposed fixes.\nThe TODO Group’s OSPO Book describes how these offices work. Recommended Reading also explores cooperation across public institutions, including open source work at the United Nations.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Discovering Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-discovering-open-source.html#principles-and-values",
+    "href": "chapters/01-discovering-open-source.html#principles-and-values",
+    "title": "1  Discovering Open Source",
+    "section": "1.5 Principles and Values",
+    "text": "1.5 Principles and Values\nThe license tells you what freedoms you have. The experience of joining a community depends on how people treat one another. A few habits make a difference on both sides of a conversation.\n\n1.5.1 Use the project and listen first\nTrying to accomplish something gives you a way to judge whether a change would help. Reading earlier discussions gives you a chance to learn why things work the way they do.\nImagine you want to add a shortcut for a common action. A search turns up an earlier attempt. People using a different keyboard layout found that the shortcut prevented them from typing a letter they needed. Suddenly you have a more useful design question. How could people choose a shortcut that works on their own keyboards?\n\n\n1.5.2 Make your observations easy to check\nSuppose someone has already reported a problem saving a document. You try the steps they described and notice a detail. Here’s a reply you could add to the existing discussion.\n\nI tried this twice with the same document. If I save it before closing the app, my changes are there when I reopen it. If I close the app and choose Save when it asks, the last paragraph is missing. I’m using version 2.1 on Windows 11.\n\nThis reply gives the next person two cases to compare. It also keeps the evidence in one place. If another contributor suggests a fix, trying both cases again and sharing the result can be just as useful.\n\n\n1.5.3 Respect the time a change takes\nA change that takes you ten minutes to write may take someone else an afternoon to check. A reviewer might need to test it in several languages, check how it affects older versions, or find someone who understands that part of the code.\nBefore starting a large change, describe the problem and ask how it fits the project’s plans. If you find an existing report with all the details you were going to share, it’s fine to follow the discussion and wait. A second report would give someone two conversations to keep up with.\nFor more on deciding when and where to join a discussion, see How to Contribute to Open Source in GitHub’s Open Source Guides.\n\n\n1.5.4 Help the next person participate\nIf you’ve just learned how to do something, you may remember exactly which instruction was hard to follow. That puts you in a good position to help someone else.\nConsider the difference between “It’s in the settings” and “Open Settings, choose Language, and look for the list at the bottom. Which languages do you see there?” The second answer gives someone a next step and a way to tell you if their screen looks different.\nGive credit to the person whose explanation helped you. If you summarize a public discussion, link back to it so others can see how the group reached its conclusion. For more on welcoming newcomers, see From Users to Contributors in The Open Source Way.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Discovering Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-discovering-open-source.html#common-misconceptions",
+    "href": "chapters/01-discovering-open-source.html#common-misconceptions",
+    "title": "1  Discovering Open Source",
+    "section": "1.6 Common Misconceptions",
+    "text": "1.6 Common Misconceptions\n\n1.6.1 “I can see the code online, so I can reuse it.”\nA project can make its code visible without granting you permission to redistribute a modified version. GitHub’s guide to licensing a repository explains what happens when a project provides no license. If you can’t find clear terms, ask the project which license covers the files you want to reuse.\n\n\n1.6.2 “If someone charges money, the software can’t be open source.”\nA company can sell copies of open source software under its license. People also earn a living hosting software, adapting it for customers, or providing support. A program you download at no charge, meanwhile, may give you very little freedom to change it. Price alone tells you little about your rights.\n\n\n1.6.3 “The project has to accept my change.”\nA proposed feature may work well for you and still be costly for a team to support over time. Maintainers can decline the proposal. You can continue using your version and share it under the license. A version that develops independently of the original project is often called a fork.\n\n\n1.6.4 “I need a long list of contributions before I belong here.”\nSomeone who answers a single question can save dozens of people from getting stuck at the same step. That work may never appear in a count of code changes.\nIf you’re keeping a record of your experience, describe the problem, what you tried, who helped you, and what happened afterward. A link to a discussion where another user confirmed the solution gives a future collaborator a sense of how you work.\n\n\nA habit to take with you\nThe next time you pause while using a piece of software, write down the question you have before you learn the answer. Try searching the project’s help pages in those words.\nYou may discover that the answer is easy to find once you know what the project calls a feature. The words you tried first are a clue to how someone else might look for it.\nKeep that question for Becoming a User. We’ll look at what you learn as you use a project in your daily life and how that experience can help someone else.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Discovering Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-finding-your-place.html",
+    "href": "chapters/02-finding-your-place.html",
+    "title": "2  Becoming a User",
+    "section": "",
+    "text": "2.1 Trying a project for yourself\nImagine you’re using an open source library for an astronomy project. The tutorial shows how to plot one night’s data, but you have a question it doesn’t cover.\nAfter some searching, you find the answer in a forum discussion about “adding a data series.” You try it with your observations and get the graph you wanted.\nYou write a short blog post using your question as the title. You show how you made the graph and link to the reply that helped you. Now your classmates can find the answer without knowing the term “data series.”\nPick a small task you care about. Try an open source tool you already use, or ask people who do similar work what they use and why.\nTake a working example from the documentation. Change one thing at a time, such as an option or the sample data, so you can see how it affects the result.\nWrite down your question in your own words, along with what you expected and what happened. You can start with the question you kept from Discovering Open Source.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Becoming a User</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-finding-your-place.html#finding-an-answer",
+    "href": "chapters/02-finding-your-place.html#finding-an-answer",
+    "title": "2  Becoming a User",
+    "section": "2.2 Finding an answer",
+    "text": "2.2 Finding an answer\nDiátaxis offers a useful distinction. A how-to guide walks you through a task. Reference documentation tells you what each option does.\nWhen you find the term the project uses, write it next to your original question. Keep both versions. The project’s term helps you search its forum or mailing list. Your original wording helps you explain the answer to someone new.\nStill stuck? Ask in the public channel listed in the README or contribution guide. Explain your goal, what you tried, and what happened. Other users can help, and the answer stays available to the next person.\nAn unexpected direct message (DM) can put pressure on a mentor or maintainer to respond personally. Contact them privately only when they’ve invited you to do so about that topic. For sensitive concerns such as harassment or a possible security issue, use the project’s private reporting process.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Becoming a User</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-finding-your-place.html#sharing-what-worked",
+    "href": "chapters/02-finding-your-place.html#sharing-what-worked",
+    "title": "2  Becoming a User",
+    "section": "2.3 Sharing what worked",
+    "text": "2.3 Sharing what worked\nSuppose you find a discussion about your exact problem. Five people suggest different solutions. The last reply says “Thanks, that worked!”\nWhich one worked?\nWhen you thank someone, say which suggestion worked. If you had to adapt it, explain how. Save those details in your notes for next time.\nThose notes can also help new people discover the project. You could use them to lead a hands-on workshop at your university, where classmates can try the software and ask questions as they go. A tutorial in your own language can reach people who couldn’t attend.\nGitHub’s Open Source Guides recognize teaching and writing as contributions in their own right. Neither requires writing code or opening a pull request.\nIf a question keeps coming up, check whether anyone has suggested adding an example to the guide. In the project’s feedback channel, you can link to yours, say who it helped, and offer to adapt it.\nHow do those first exchanges grow into working relationships? We’ll explore that in The Human Side of Open Source.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Becoming a User</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-the-human-side.html",
+    "href": "chapters/03-the-human-side.html",
+    "title": "3  The Human Side of Open Source",
+    "section": "",
+    "text": "3.1 People matter more than software\nYou can get the right answer to a question and still leave a project’s forum thinking, I’m never asking anything here again.\nWhen you answer someone in public, think of the people reading along who haven’t spoken yet. A friendly “I got stuck there, too” can help someone decide, I could ask my question here.\nCommunity Over Code is one of the Apache Software Foundation’s guiding principles. Rich Bowen recalls how Brian Behlendorf explained it. If a project lost all its code, a strong community could write it again. If the community fell apart, who would look after the software?",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The Human Side of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-the-human-side.html#a-reason-to-come-back",
+    "href": "chapters/03-the-human-side.html#a-reason-to-come-back",
+    "title": "3  The Human Side of Open Source",
+    "section": "3.2 A reason to come back",
+    "text": "3.2 A reason to come back\nSuppose you’re using an open source mapping tool in a geography class. A rainfall map in the tutorial is hard to read. You’d like to redraw it, but a contributor named Lina has already posted a new version in the project’s forum.\nDid you miss your chance to help?\nYou print the map for your study group and reply in the forum.\n\nLina, I can tell light rain from heavy rain on my phone. When I print the map in black and white, both look the same.\n\nLina writes back.\n\nI don’t have a printer. If I add stripes for heavy rain, could you try it again?\n\nFinding a first contribution can feel like a race. When someone else starts the task you wanted, take a look at their work. What can you check that they can’t easily check themselves?\nYou print the revised map and let Lina know the stripes worked. She’s learned she can count on you to follow up. You’ve learned a way to make your own maps easier to read without color.\nWhen Lina shares the finished map, she thanks you for catching something she’d missed. The next time you visit the forum, there’s a familiar name you’re happy to see.\nIn Producing Open Source Software, Karl Fogel recommends being specific when you give credit. That advice works for your portfolio, too. Lina designed the map. You found a problem and tested her solution.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The Human Side of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-the-human-side.html#whos-missing-from-the-conversation",
+    "href": "chapters/03-the-human-side.html#whos-missing-from-the-conversation",
+    "title": "3  The Human Side of Open Source",
+    "section": "3.3 Who’s missing from the conversation?",
+    "text": "3.3 Who’s missing from the conversation?\nImagine everyone on a project’s video call likes the idea of replacing a written guide with a recorded demonstration.\nThe people who most need the written guide may be the ones who couldn’t join the call.\nA slow connection can make both meetings and recordings hard to follow. A reader who uses a translation tool may also rely on the text.\nSometimes a simple question can help the group consider another perspective.\n\nWould it help to share this idea in the forum before we decide? That would give people who couldn’t join the call a chance to respond.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The Human Side of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-the-human-side.html#respecting-each-others-time",
+    "href": "chapters/03-the-human-side.html#respecting-each-others-time",
+    "title": "3  The Human Side of Open Source",
+    "section": "3.4 Respecting each other’s time",
+    "text": "3.4 Respecting each other’s time\nKeeping both formats sounds like a good solution. A maintainer has to think about the next release, too. If a step changes, who will update the video?\nGitHub’s guide for maintainers explains why teams sometimes turn down useful ideas. It helps to be clear about what you can offer and for how long.\n\nI can record a short demonstration this weekend and label it with the version it covers. I can’t promise a new video for every release.\n\nIf your plans change, say where you stopped so someone else can continue. Respect other people’s limits, too. A mentor who reviewed one draft may have no time for the next one.\n\n3.4.1 Whose time does AI save?\nSuppose you’re writing a bug report in a language you’re still learning. You ask an artificial intelligence (AI) tool to help with the wording. You send the result without noticing a sentence the tool added.\n\nI tried the latest version and the problem is still there.\n\nYou’ve only tried the older version installed in your university lab. The maintainer fixed that problem last month. Now they’re trying to find out how it came back. While they check, another contributor is waiting for a review.\nRepeated mistakes like this can erode trust. They can leave a maintainer wondering whether the next person who writes “I tested this” actually did.\nThe scikit-learn contribution guide welcomes help with grammar and asks contributors to write their own reports. An honest “I couldn’t try the latest version” gives the person helping you a useful place to start.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The Human Side of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-the-human-side.html#what-you-cant-see-in-a-message",
+    "href": "chapters/03-the-human-side.html#what-you-cant-see-in-a-message",
+    "title": "3  The Human Side of Open Source",
+    "section": "3.5 What you can’t see in a message",
+    "text": "3.5 What you can’t see in a message\nA user posts three times in an hour. A maintainer hasn’t replied in a week. It’s easy to decide that one is impatient and the other doesn’t care.\nMaybe the user can’t open a file they need for a presentation tomorrow. Maybe the maintainer is looking after a family member. You may never know. One way to practice empathy is to ask yourself, How would I respond if I knew this person was having a difficult day?\nYou can take someone’s frustration seriously without taking on their deadline. Being under pressure never excuses insulting the person trying to help.\n\n3.5.1 Talking about mental health\nSome communities set aside a space for peer support, where people can talk about mental health and share what helped them. Members of the Drupal community, for example, started a mental health group for this purpose.\nIf you’d like to share a personal experience, use only a channel the community recommends for that discussion. Check what’s welcome there and who can read your posts. You decide how much to share.\nIf there’s no such channel, look for support outside the project. You can still ask your team for time away or help with a task without explaining why.\nImagine someone in a peer support group describes feeling anxious about returning to a project after months away. They share the words that made them feel welcome again.\n\nGood to see you again! Would a quick summary of what’s changed help you get started?\n\nIf you recognize yourself in their story, you may want to share what helped you. Ask first whether they’d like suggestions or would prefer you to listen. Get permission before repeating someone else’s story.\nPeer support doesn’t replace professional care. For advice specific to your situation, speak with a qualified mental health professional.\nIf local care is hard to access, free or paid online services may be available where you live. Before signing up, check who provides the support, their qualifications, any fees, and how the service uses your personal information. This checklist for choosing an online mental health service can help you compare options.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The Human Side of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-the-human-side.html#what-you-can-expect-from-others",
+    "href": "chapters/03-the-human-side.html#what-you-can-expect-from-others",
+    "title": "3  The Human Side of Open Source",
+    "section": "3.6 What you can expect from others",
+    "text": "3.6 What you can expect from others\nYou deserve the same respect on your first day as someone who’s been there for years. A project’s code of conduct describes how people agree to treat one another. Look for a link in the README or a file called CODE_OF_CONDUCT.md.\nIt’s fair to question an idea in a meeting. Making fun of the speaker’s accent is a personal attack.\nMany open source communities use the Contributor Covenant as a template for their code of conduct. The Django community, for example, adapted version 3.0 of the Covenant to write its own code of conduct.\nFor an example of how one community handles reports of misconduct, see Django’s reporting guide. It explains what to include in a report and how the Django team responds.\nIf you experience or witness harassment, follow your own community’s reporting instructions and use the private channel it recommends. You can ask for help without confronting the person first.\nWhat does respectful disagreement sound like when you’re writing to someone you’ve never met? We’ll explore that in Communication and Collaboration.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>The Human Side of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-communication-and-collaboration.html",
+    "href": "chapters/04-communication-and-collaboration.html",
+    "title": "4  Communication and Collaboration",
+    "section": "",
+    "text": "4.1 Who should see your message?\nSuppose your physics lab uses an open source tool to record measurements. Its new download option copies the column headings you see on screen.\nA contributor suggests shortening “Time (ms)” to “Time” so the table fits on a phone. A note above the table already says the times are in milliseconds.\nYou open the downloaded file in a spreadsheet and reply.\nAnother contributor shares Data Carpentry’s advice on naming columns. It recommends including units in the names and suggests using underscores in place of spaces.\nWhen opinions differ, look for a shared reference. Here, the comma-separated values (CSV) format leaves column names up to you. The guide explains why the unit matters, and the project’s existing headings give you a pattern to follow.\nStart where the conversation is already happening. If the proposal is in a public discussion, reply there. Someone who joins weeks later can see why the units matter.\nFor a new question, search the public channel the project recommends. If you find an answer that almost works, link to it and explain where your situation differs. GitHub’s Open Source Guides offer more examples of how to give people enough context to help.\nIf a mentor answered a similar question, you might be tempted to write to them directly. Asking in public gives other people a chance to help. Send a direct message only if the person explicitly invites you to discuss that topic privately.\nKeep personal information out of public posts. For harassment or a possible security issue, follow the project’s private reporting instructions.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Communication and Collaboration</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-communication-and-collaboration.html#asking-for-help-across-time-zones",
+    "href": "chapters/04-communication-and-collaboration.html#asking-for-help-across-time-zones",
+    "title": "4  Communication and Collaboration",
+    "section": "4.2 Asking for help across time zones",
+    "text": "4.2 Asking for help across time zones\nImagine you leave a message just before going to bed.\n\nHi! Is anyone around to help with an audio problem?\n\nBy morning, someone has replied, “Sure, what’s the problem?” Now they’re asleep.\nWhen people work together at different times, they’re working asynchronously. A greeting and a question in the same message can save a full day of waiting.\n\nHi! I’m editing an interview for our campus radio station. I followed the guide to remove background noise. The hum disappears in the preview, but I still hear it in the saved recording. Is there a step between previewing the change and saving it?\n\nYou’ve described the goal, what you tried, and the point where the result surprised you. In a forum, “Hum disappears in preview but remains in saved recording” would make a useful title.\nGive people time to respond. If you learn something new while you wait, add it to the same discussion. Posting the question in several places can leave people working on it long after someone else has answered.\nThe Apache Software Foundation explains how its mailing lists let people take part across time zones. You can apply the same idea to any message. Could someone answer this while I’m offline?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Communication and Collaboration</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-communication-and-collaboration.html#giving-and-receiving-feedback",
+    "href": "chapters/04-communication-and-collaboration.html#giving-and-receiving-feedback",
+    "title": "4  Communication and Collaboration",
+    "section": "4.3 Giving and receiving feedback",
+    "text": "4.3 Giving and receiving feedback\nSuppose you discover that you have to select “Apply” before saving the recording. You draft an update to the guide. A reviewer writes, “Could you simplify the last step?”\nBefore rewriting the instructions, you ask where they got stuck.\n\nWas it hard to find the right button, or was it unclear what the button does?\n\nThe reviewer replies.\n\nThe screenshot helped me find it. I thought “Apply” would save the file. Do I still need to select “Save” afterward?\n\nNow you know what to keep and what to change. Keep the screenshot and split the last instruction into two steps. Ask the reviewer to try them.\n\n4.3.1 How your words may be received\nImagine a classmate asks why the recording still has a hum. You reply, “Just click Apply.” You meant to save them time. After an hour of searching, they might hear, “You should have known that.”\nYou can keep your answer short and explain the missing step.\n\nClick “Apply” before saving. The preview lets you hear the change, but the recording stays the same until you apply it.\n\nPersonality and communication style are related. Culture can also shape what feels polite or abrupt. In a study of 929 people across 17 countries, preferences for directness varied more between individuals than between cultures. You can’t tell how someone likes to receive feedback from where they grew up.\nIf you have strong opinions, notice how often you’re the first to reply. Give others time to suggest an approach. If someone tells you a reply felt dismissive, listen and read it again. What did you assume they already knew?\n\n\n4.3.2 When your words carry more weight\n“Could we shorten the title?” might sound like a suggestion from a classmate. From the maintainer who decides whether to publish your guide, it can sound like a condition for acceptance.\nWhen you review a pull request, a proposal to change the project’s files, tell the author what worked and why. As Google’s guide to review comments suggests, distinguish required changes from optional suggestions.\n\nThanks for adding the screenshot. I found “Apply” right away. Before we publish, please add a separate step for saving the file so readers keep their changes. A shorter title might help, too, but I’ll leave that up to you.\n\nIf the project has already decided against a proposal, say so early. That can save the author hours of unnecessary revisions.\n\nThanks for offering to record the instructions. We’ve decided to keep this guide in text so readers can search it and use translation tools. We’ll close the proposal to replace it with a video.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Communication and Collaboration</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-communication-and-collaboration.html#when-you-disagree",
+    "href": "chapters/04-communication-and-collaboration.html#when-you-disagree",
+    "title": "4  Communication and Collaboration",
+    "section": "4.4 When you disagree",
+    "text": "4.4 When you disagree\nImagine you and a reviewer agreed on one example for a short tutorial. You finish it, and the reviewer asks for a second example. Your first reaction might be, You keep changing the requirements.\nWhat do you know for certain? The reviewer asked for another example. You don’t yet know why.\n\n4.4.1 Nonviolent Communication\nMarshall B. Rosenberg developed Nonviolent Communication (NVC) to help people express their needs and listen to each other with empathy. You can turn its four components into questions as you prepare a reply.\n\nObservation. What happened?\nFeeling. How do I feel about it?\nNeed. What matters to me here?\nRequest. What could I ask the other person to do?\n\nDecide how much you want to share and write in your own voice.\n\nWe planned for one example. With a second one, I’m worried I won’t finish before exams. I need to know what’s essential for this version. Could we add the second example later?\n\nA request leaves room for someone to say no. Listen to the reason they give.\n\nI’d like to include it now. The first example requires a laptop, and many of our students only have a phone.\n\nYou can check that you’ve understood the concern and offer another possibility.\n\nSo the important part is that students can follow the tutorial on a phone. Would one example that works on both devices be enough?\n\nOnce you understand why the reviewer asked, you can test the idea together. Can a student finish the tutorial using only a phone?\nIf you still disagree, summarize what you agree on and what remains open. Check how the project makes decisions.\n\n\n4.4.2 When conversations become difficult\nSuppose you revise the tutorial and the reviewer writes, “Did you even bother to try this on a phone?”\nGive yourself time before answering. If you want to continue, you can set a boundary and ask for the detail you need.\n\nPlease don’t question my effort. I tested the tutorial on Android. Which step failed on your phone?\n\nYou can also leave the conversation. If you experience or witness harassment, use your community’s private reporting process. You can ask for help without replying first.\nWhat if you wrote the hurtful comment? As Mozilla’s community guidelines suggest, listen, acknowledge the harm and change how you respond.\n\nI’m sorry I questioned your effort. I should have explained what happened. On my phone, the keyboard covers the Save button.\n\n\n\n4.4.3 Setting clear boundaries\nIf you’re leading a discussion and someone insults a contributor, a vague request to “be nicer” can leave everyone guessing what you’ll allow. Name the behavior, state the rule and explain what needs to change.\n\nCalling another contributor stupid is a personal attack. Our code of conduct prohibits that. Stop the insults. If you found a problem, describe the step that failed.\n\nFollow the project’s moderation process. Keep sensitive details private and leave the person who was targeted free to step away.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Communication and Collaboration</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-communication-and-collaboration.html#making-meetings-useful-for-everyone",
+    "href": "chapters/04-communication-and-collaboration.html#making-meetings-useful-for-everyone",
+    "title": "4  Communication and Collaboration",
+    "section": "4.5 Making meetings useful for everyone",
+    "text": "4.5 Making meetings useful for everyone\nHow can someone who can’t join a call still help shape the decision?\nBefore the meeting, share an agenda with the questions to discuss and links to the work. Invite people who can’t attend to comment in advance. If your group needs a starting point, you can adapt the Jupyter Community Committee’s agenda and meeting notes template.\nDuring the meeting, you can turn the agenda into minutes, the written record of the meeting. Add the date, what the group decided and why, and which questions remain open. For each action item, note who agreed to do what and by when. If the group records attendance and absences, leave out personal reasons for missing the call.\nCheck how your project makes decisions. A proposal everyone on the call supports may still need wider discussion. Apache project committees, for example, bring proposals back to public mailing lists for discussion and final decisions.\nAfter the meeting, share the summary in the original discussion and link to the meeting notes. Check that people who missed the call can open the notes and know where to respond.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Communication and Collaboration</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-communication-and-collaboration.html#how-people-learn-to-count-on-you",
+    "href": "chapters/04-communication-and-collaboration.html#how-people-learn-to-count-on-you",
+    "title": "4  Communication and Collaboration",
+    "section": "4.6 How people learn to count on you",
+    "text": "4.6 How people learn to count on you\nIf you agree to try something, tell the group when you expect to report back. When timing matters, include the date and time zone. “Tomorrow afternoon” depends on when and where someone reads it. “18 May at 16:00 UTC” gives everyone a time they can convert to their own time zone.\nSuppose the group chose time_ms for downloads and you offered to test the shorter heading on screen. You can give a useful update even if you haven’t finished testing.\n\nI can see the note above the table on my laptop and Android phone. I don’t have access to an iPhone. Could someone check whether the note is visible there? I’ll post the results on 18 May.\n\nOn 18 May, come back to the discussion, even if nobody has tried the preview on an iPhone. Share what you know, credit the people who helped and say what remains uncertain. If your own plans change, let the group know as soon as you can.\nSix months later, someone asks why the group chose time_ms for the downloaded file. Where can they find the decision? In Understanding the Tools and Workflows, we’ll look at how projects keep discussions, proposed changes, and reviews together.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Communication and Collaboration</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-tools-and-workflows.html",
+    "href": "chapters/05-tools-and-workflows.html",
+    "title": "5  Understanding the Tools and Workflows",
+    "section": "",
+    "text": "5.1 Anatomy of a Repository",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Understanding the Tools and Workflows</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-tools-and-workflows.html#git-and-version-control",
+    "href": "chapters/05-tools-and-workflows.html#git-and-version-control",
+    "title": "5  Understanding the Tools and Workflows",
+    "section": "5.2 Git and Version Control",
+    "text": "5.2 Git and Version Control",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Understanding the Tools and Workflows</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-tools-and-workflows.html#github-gitlab-and-other-platforms",
+    "href": "chapters/05-tools-and-workflows.html#github-gitlab-and-other-platforms",
+    "title": "5  Understanding the Tools and Workflows",
+    "section": "5.3 GitHub, GitLab, and Other Platforms",
+    "text": "5.3 GitHub, GitLab, and Other Platforms",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Understanding the Tools and Workflows</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-tools-and-workflows.html#issues-discussions-and-pull-requests",
+    "href": "chapters/05-tools-and-workflows.html#issues-discussions-and-pull-requests",
+    "title": "5  Understanding the Tools and Workflows",
+    "section": "5.4 Issues, Discussions, and Pull Requests",
+    "text": "5.4 Issues, Discussions, and Pull Requests\n\n5.4.1 Keeping a Record of Discussions and Decisions",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Understanding the Tools and Workflows</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-tools-and-workflows.html#code-review",
+    "href": "chapters/05-tools-and-workflows.html#code-review",
+    "title": "5  Understanding the Tools and Workflows",
+    "section": "5.5 Code Review",
+    "text": "5.5 Code Review",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Understanding the Tools and Workflows</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-tools-and-workflows.html#automated-testing-and-continuous-integration",
+    "href": "chapters/05-tools-and-workflows.html#automated-testing-and-continuous-integration",
+    "title": "5  Understanding the Tools and Workflows",
+    "section": "5.6 Automated Testing and Continuous Integration",
+    "text": "5.6 Automated Testing and Continuous Integration",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Understanding the Tools and Workflows</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-tools-and-workflows.html#releases-and-versioning",
+    "href": "chapters/05-tools-and-workflows.html#releases-and-versioning",
+    "title": "5  Understanding the Tools and Workflows",
+    "section": "5.7 Releases and Versioning",
+    "text": "5.7 Releases and Versioning",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Understanding the Tools and Workflows</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html",
+    "href": "chapters/06-meaningful-contributions.html",
+    "title": "6  Making Meaningful Contributions",
+    "section": "",
+    "text": "6.1 Ways to Contribute",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#identifying-a-real-need",
+    "href": "chapters/06-meaningful-contributions.html#identifying-a-real-need",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.2 Identifying a Real Need",
+    "text": "6.2 Identifying a Real Need",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#reporting-bugs",
+    "href": "chapters/06-meaningful-contributions.html#reporting-bugs",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.3 Reporting Bugs",
+    "text": "6.3 Reporting Bugs",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#proposing-improvements",
+    "href": "chapters/06-meaningful-contributions.html#proposing-improvements",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.4 Proposing Improvements",
+    "text": "6.4 Proposing Improvements",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#contributing-code",
+    "href": "chapters/06-meaningful-contributions.html#contributing-code",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.5 Contributing Code",
+    "text": "6.5 Contributing Code",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#testing-and-reviewing-changes",
+    "href": "chapters/06-meaningful-contributions.html#testing-and-reviewing-changes",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.6 Testing and Reviewing Changes",
+    "text": "6.6 Testing and Reviewing Changes",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#the-cost-of-maintenance",
+    "href": "chapters/06-meaningful-contributions.html#the-cost-of-maintenance",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.7 The Cost of Maintenance",
+    "text": "6.7 The Cost of Maintenance",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#using-ai-responsibly",
+    "href": "chapters/06-meaningful-contributions.html#using-ai-responsibly",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.8 Using AI Responsibly",
+    "text": "6.8 Using AI Responsibly",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-meaningful-contributions.html#when-to-contribute-and-when-to-wait",
+    "href": "chapters/06-meaningful-contributions.html#when-to-contribute-and-when-to-wait",
+    "title": "6  Making Meaningful Contributions",
+    "section": "6.9 When to Contribute and When to Wait",
+    "text": "6.9 When to Contribute and When to Wait",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Making Meaningful Contributions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "",
+    "text": "7.1 Why Documentation Matters",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html#types-of-documentation",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html#types-of-documentation",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "7.2 Types of Documentation",
+    "text": "7.2 Types of Documentation",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html#writing-for-different-audiences",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html#writing-for-different-audiences",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "7.3 Writing for Different Audiences",
+    "text": "7.3 Writing for Different Audiences",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html#tutorials-and-practical-examples",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html#tutorials-and-practical-examples",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "7.4 Tutorials and Practical Examples",
+    "text": "7.4 Tutorials and Practical Examples",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html#translation-and-localization",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html#translation-and-localization",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "7.5 Translation and Localization",
+    "text": "7.5 Translation and Localization",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html#teaching-what-you-learn",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html#teaching-what-you-learn",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "7.6 Teaching What You Learn",
+    "text": "7.6 Teaching What You Learn",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html#workshops-meetups-and-contribution-sprints",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html#workshops-meetups-and-contribution-sprints",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "7.7 Workshops, Meetups, and Contribution Sprints",
+    "text": "7.7 Workshops, Meetups, and Contribution Sprints",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-documentation-and-knowledge-sharing.html#helping-other-newcomers",
+    "href": "chapters/07-documentation-and-knowledge-sharing.html#helping-other-newcomers",
+    "title": "7  Documentation and Knowledge Sharing",
+    "section": "7.8 Helping Other Newcomers",
+    "text": "7.8 Helping Other Newcomers",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Documentation and Knowledge Sharing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html",
+    "href": "chapters/08-licenses-and-responsibilities.html",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "",
+    "text": "8.1 Copyright and Intellectual Property",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html#the-open-source-initiative-and-license-approval",
+    "href": "chapters/08-licenses-and-responsibilities.html#the-open-source-initiative-and-license-approval",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "8.2 The Open Source Initiative and License Approval",
+    "text": "8.2 The Open Source Initiative and License Approval",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html#permissive-and-copyleft-licenses",
+    "href": "chapters/08-licenses-and-responsibilities.html#permissive-and-copyleft-licenses",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "8.3 Permissive and Copyleft Licenses",
+    "text": "8.3 Permissive and Copyleft Licenses",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html#licensing-documentation-and-educational-materials",
+    "href": "chapters/08-licenses-and-responsibilities.html#licensing-documentation-and-educational-materials",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "8.4 Licensing Documentation and Educational Materials",
+    "text": "8.4 Licensing Documentation and Educational Materials",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html#source-available-licenses-and-the-business-source-license",
+    "href": "chapters/08-licenses-and-responsibilities.html#source-available-licenses-and-the-business-source-license",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "8.5 Source-Available Licenses and the Business Source License",
+    "text": "8.5 Source-Available Licenses and the Business Source License",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html#dual-licensing",
+    "href": "chapters/08-licenses-and-responsibilities.html#dual-licensing",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "8.6 Dual Licensing",
+    "text": "8.6 Dual Licensing",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html#contributor-agreements-and-attribution",
+    "href": "chapters/08-licenses-and-responsibilities.html#contributor-agreements-and-attribution",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "8.7 Contributor Agreements and Attribution",
+    "text": "8.7 Contributor Agreements and Attribution",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-licenses-and-responsibilities.html#ethical-and-legal-responsibilities",
+    "href": "chapters/08-licenses-and-responsibilities.html#ethical-and-legal-responsibilities",
+    "title": "8  Licenses, Rights, and Responsibilities",
+    "section": "8.8 Ethical and Legal Responsibilities",
+    "text": "8.8 Ethical and Legal Responsibilities",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Licenses, Rights, and Responsibilities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html",
+    "href": "chapters/09-healthy-communities.html",
+    "title": "9  Building Healthy Communities",
+    "section": "",
+    "text": "9.1 How Communities Form and Grow",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html#community-maturity-models",
+    "href": "chapters/09-healthy-communities.html#community-maturity-models",
+    "title": "9  Building Healthy Communities",
+    "section": "9.2 Community Maturity Models",
+    "text": "9.2 Community Maturity Models",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html#welcoming-newcomers",
+    "href": "chapters/09-healthy-communities.html#welcoming-newcomers",
+    "title": "9  Building Healthy Communities",
+    "section": "9.3 Welcoming Newcomers",
+    "text": "9.3 Welcoming Newcomers",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html#mentoring-and-recognition",
+    "href": "chapters/09-healthy-communities.html#mentoring-and-recognition",
+    "title": "9  Building Healthy Communities",
+    "section": "9.4 Mentoring and Recognition",
+    "text": "9.4 Mentoring and Recognition",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html#signs-of-community-health",
+    "href": "chapters/09-healthy-communities.html#signs-of-community-health",
+    "title": "9  Building Healthy Communities",
+    "section": "9.5 Signs of Community Health",
+    "text": "9.5 Signs of Community Health",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html#preventing-burnout",
+    "href": "chapters/09-healthy-communities.html#preventing-burnout",
+    "title": "9  Building Healthy Communities",
+    "section": "9.6 Preventing Burnout",
+    "text": "9.6 Preventing Burnout",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html#sharing-knowledge-and-planning-for-succession",
+    "href": "chapters/09-healthy-communities.html#sharing-knowledge-and-planning-for-succession",
+    "title": "9  Building Healthy Communities",
+    "section": "9.7 Sharing Knowledge and Planning for Succession",
+    "text": "9.7 Sharing Knowledge and Planning for Succession",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-healthy-communities.html#project-renewal-and-retirement",
+    "href": "chapters/09-healthy-communities.html#project-renewal-and-retirement",
+    "title": "9  Building Healthy Communities",
+    "section": "9.8 Project Renewal and Retirement",
+    "text": "9.8 Project Renewal and Retirement",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Building Healthy Communities</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html",
+    "href": "chapters/10-governance-and-organizations.html",
+    "title": "10  Governance and Organizations",
+    "section": "",
+    "text": "10.1 Leadership and Responsibilities",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#how-projects-make-decisions",
+    "href": "chapters/10-governance-and-organizations.html#how-projects-make-decisions",
+    "title": "10  Governance and Organizations",
+    "section": "10.2 How Projects Make Decisions",
+    "text": "10.2 How Projects Make Decisions",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#consensus-and-voting",
+    "href": "chapters/10-governance-and-organizations.html#consensus-and-voting",
+    "title": "10  Governance and Organizations",
+    "section": "10.3 Consensus and Voting",
+    "text": "10.3 Consensus and Voting",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#governance-models",
+    "href": "chapters/10-governance-and-organizations.html#governance-models",
+    "title": "10  Governance and Organizations",
+    "section": "10.4 Governance Models",
+    "text": "10.4 Governance Models",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#open-source-foundations",
+    "href": "chapters/10-governance-and-organizations.html#open-source-foundations",
+    "title": "10  Governance and Organizations",
+    "section": "10.5 Open Source Foundations",
+    "text": "10.5 Open Source Foundations",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#project-independence",
+    "href": "chapters/10-governance-and-organizations.html#project-independence",
+    "title": "10  Governance and Organizations",
+    "section": "10.6 Project Independence",
+    "text": "10.6 Project Independence",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#companies-universities-and-public-institutions",
+    "href": "chapters/10-governance-and-organizations.html#companies-universities-and-public-institutions",
+    "title": "10  Governance and Organizations",
+    "section": "10.7 Companies, Universities, and Public Institutions",
+    "text": "10.7 Companies, Universities, and Public Institutions",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#open-source-program-offices-ospos",
+    "href": "chapters/10-governance-and-organizations.html#open-source-program-offices-ospos",
+    "title": "10  Governance and Organizations",
+    "section": "10.8 Open Source Program Offices (OSPOs)",
+    "text": "10.8 Open Source Program Offices (OSPOs)",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#how-organizations-use-support-and-lead-projects",
+    "href": "chapters/10-governance-and-organizations.html#how-organizations-use-support-and-lead-projects",
+    "title": "10  Governance and Organizations",
+    "section": "10.9 How Organizations Use, Support, and Lead Projects",
+    "text": "10.9 How Organizations Use, Support, and Lead Projects",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#open-source-united-and-un-open-source-week",
+    "href": "chapters/10-governance-and-organizations.html#open-source-united-and-un-open-source-week",
+    "title": "10  Governance and Organizations",
+    "section": "10.10 Open Source United and UN Open Source Week",
+    "text": "10.10 Open Source United and UN Open Source Week",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-governance-and-organizations.html#transparency-and-accountability",
+    "href": "chapters/10-governance-and-organizations.html#transparency-and-accountability",
+    "title": "10  Governance and Organizations",
+    "section": "10.11 Transparency and Accountability",
+    "text": "10.11 Transparency and Accountability",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Governance and Organizations</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html",
+    "href": "chapters/11-economics-of-open-source.html",
+    "title": "11  The Economics of Open Source",
+    "section": "",
+    "text": "11.1 Why Organizations Invest in Open Source",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html#the-cost-of-maintaining-software",
+    "href": "chapters/11-economics-of-open-source.html#the-cost-of-maintaining-software",
+    "title": "11  The Economics of Open Source",
+    "section": "11.2 The Cost of Maintaining Software",
+    "text": "11.2 The Cost of Maintaining Software",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html#business-models",
+    "href": "chapters/11-economics-of-open-source.html#business-models",
+    "title": "11  The Economics of Open Source",
+    "section": "11.3 Business Models",
+    "text": "11.3 Business Models",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html#sponsorships-donations-and-grants",
+    "href": "chapters/11-economics-of-open-source.html#sponsorships-donations-and-grants",
+    "title": "11  The Economics of Open Source",
+    "section": "11.4 Sponsorships, Donations, and Grants",
+    "text": "11.4 Sponsorships, Donations, and Grants",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html#commercial-open-source",
+    "href": "chapters/11-economics-of-open-source.html#commercial-open-source",
+    "title": "11  The Economics of Open Source",
+    "section": "11.5 Commercial Open Source",
+    "text": "11.5 Commercial Open Source",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html#financial-sustainability",
+    "href": "chapters/11-economics-of-open-source.html#financial-sustainability",
+    "title": "11  The Economics of Open Source",
+    "section": "11.6 Financial Sustainability",
+    "text": "11.6 Financial Sustainability",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html#conflicts-of-interest",
+    "href": "chapters/11-economics-of-open-source.html#conflicts-of-interest",
+    "title": "11  The Economics of Open Source",
+    "section": "11.7 Conflicts of Interest",
+    "text": "11.7 Conflicts of Interest",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-economics-of-open-source.html#getting-paid-to-contribute",
+    "href": "chapters/11-economics-of-open-source.html#getting-paid-to-contribute",
+    "title": "11  The Economics of Open Source",
+    "section": "11.8 Getting Paid to Contribute",
+    "text": "11.8 Getting Paid to Contribute",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>The Economics of Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html",
+    "href": "chapters/12-growing-through-open-source.html",
+    "title": "12  Growing Through Open Source",
+    "section": "",
+    "text": "12.1 Developing Sustainable Habits",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html#learning-through-collaboration",
+    "href": "chapters/12-growing-through-open-source.html#learning-through-collaboration",
+    "title": "12  Growing Through Open Source",
+    "section": "12.2 Learning Through Collaboration",
+    "text": "12.2 Learning Through Collaboration",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html#dealing-with-rejection-and-disappointment",
+    "href": "chapters/12-growing-through-open-source.html#dealing-with-rejection-and-disappointment",
+    "title": "12  Growing Through Open Source",
+    "section": "12.3 Dealing with Rejection and Disappointment",
+    "text": "12.3 Dealing with Rejection and Disappointment",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html#building-a-meaningful-portfolio",
+    "href": "chapters/12-growing-through-open-source.html#building-a-meaningful-portfolio",
+    "title": "12  Growing Through Open Source",
+    "section": "12.4 Building a Meaningful Portfolio",
+    "text": "12.4 Building a Meaningful Portfolio",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html#developing-leadership-skills",
+    "href": "chapters/12-growing-through-open-source.html#developing-leadership-skills",
+    "title": "12  Growing Through Open Source",
+    "section": "12.5 Developing Leadership Skills",
+    "text": "12.5 Developing Leadership Skills",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html#becoming-a-mentor",
+    "href": "chapters/12-growing-through-open-source.html#becoming-a-mentor",
+    "title": "12  Growing Through Open Source",
+    "section": "12.6 Becoming a Mentor",
+    "text": "12.6 Becoming a Mentor",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html#knowing-when-to-step-away",
+    "href": "chapters/12-growing-through-open-source.html#knowing-when-to-step-away",
+    "title": "12  Growing Through Open Source",
+    "section": "12.7 Knowing When to Step Away",
+    "text": "12.7 Knowing When to Step Away",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-growing-through-open-source.html#giving-back-to-the-community",
+    "href": "chapters/12-growing-through-open-source.html#giving-back-to-the-community",
+    "title": "12  Growing Through Open Source",
+    "section": "12.8 Giving Back to the Community",
+    "text": "12.8 Giving Back to the Community",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Growing Through Open Source</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/recommended-reading.html",
+    "href": "appendices/recommended-reading.html",
+    "title": "Appendix F — Recommended Reading",
+    "section": "",
+    "text": "F.1 How can you disagree and still work together?\nMarshall B. Rosenberg’s Nonviolent Communication: A Language of Life explores how to express what matters to you and listen for what matters to someone else. Pay particular attention to what happens when someone turns down a request. How does the conversation change if you take time to understand their reasons?\nThe Center for Nonviolent Communication offers a shorter introduction to listening with empathy and making requests that leave room for a different answer.\nFor a practical example, compare the review comments in Chromium’s Respectful Code Reviews. Which ones would help you decide what to try next? The Python discussion forum guidelines also explain when to step away and ask a moderator for help.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>F</span>  <span class='chapter-title'>Recommended Reading</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/recommended-reading.html#where-can-you-find-out-what-happened-at-a-meeting",
+    "href": "appendices/recommended-reading.html#where-can-you-find-out-what-happened-at-a-meeting",
+    "title": "Appendix F — Recommended Reading",
+    "section": "F.2 Where can you find out what happened at a meeting?",
+    "text": "F.2 Where can you find out what happened at a meeting?\nJupyter’s Host Guide shows how a shared agenda in HackMD can become the meeting minutes. For an example of published notes, look at how an OpenStreetMap Foundation working group uses its wiki to record attendance and follow up on earlier work.\nSometimes the group writes and publishes in different places. The Kubernetes documentation team describes how it archives older Google Docs in its repository. In 2025, Barry Warsaw described how Python’s Steering Council used Notion to prepare summaries for review. When you join a project, look for the place where people share the outcome and invite responses.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>F</span>  <span class='chapter-title'>Recommended Reading</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/recommended-reading.html#who-decides-what-a-project-accepts",
+    "href": "appendices/recommended-reading.html#who-decides-what-a-project-accepts",
+    "title": "Appendix F — Recommended Reading",
+    "section": "F.3 Who decides what a project accepts?",
+    "text": "F.3 Who decides what a project accepts?\nStart with Leadership and Governance in GitHub’s Open Source Guides. Look for the different ways people can take responsibility for a project, from sorting incoming reports to organizing community events.\nThen read how PostgreSQL’s core team describes its own responsibilities. The team coordinates releases and can step in when people can’t reach agreement. It generally leaves discussions about technical direction to public forums. Knowing that distinction can help you decide where to bring an idea.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>F</span>  <span class='chapter-title'>Recommended Reading</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/recommended-reading.html#how-do-organizations-contribute",
+    "href": "appendices/recommended-reading.html#how-do-organizations-contribute",
+    "title": "Appendix F — Recommended Reading",
+    "section": "F.4 How do organizations contribute?",
+    "text": "F.4 How do organizations contribute?\nThe TODO Group’s OSPO Book explains how an Open Source Program Office (OSPO) helps people participate in open source through their work. Chapter 4 describes four stages of engagement. Here’s what each could look like in a library system.\n\nConsumer. The libraries use a shared catalog tool.\nParticipant. They help fund a gathering of the tool’s users.\nContributor. A librarian writes a missing example for the user guide.\nLeadership. The libraries publish a tool they built for importing catalog records and commit staff time to maintaining it.\n\nThe same library system could do all four at once across different projects. These stages describe an organization’s involvement. They tell you little about how welcome a newcomer feels or how much a single contribution matters.\nFor the background to this model, see Ibrahim Haddad’s A Guide to Enterprise Open Source, published by the Linux Foundation.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>F</span>  <span class='chapter-title'>Recommended Reading</span>"
+    ]
+  },
+  {
+    "objectID": "appendices/recommended-reading.html#open-source-at-the-united-nations",
+    "href": "appendices/recommended-reading.html#open-source-at-the-united-nations",
+    "title": "Appendix F — Recommended Reading",
+    "section": "F.5 Open source at the United Nations",
+    "text": "F.5 Open source at the United Nations\nOpen Source United brings people from United Nations agencies together to share software and experience. The UN Open Source Principles encourage teams to contribute back to the projects they use and to provide documentation.\nThe UN Open Source Week 2025 program includes a track called OSPOs for Good. It offers a wider view of how public institutions in different countries can work together through their open source offices.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>F</span>  <span class='chapter-title'>Recommended Reading</span>"
+    ]
+  }
+]
