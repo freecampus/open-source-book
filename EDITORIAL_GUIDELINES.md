@@ -18,15 +18,17 @@ computer, say so and explain what the reader can learn by following along.
 
 ## Let the topic shape the chapter
 
-Decide what readers should understand or be able to do after reading the
-section. Start with that concept or a question they might have. Explain why it
-matters and choose a form that suits it. A historical account can explain how an
-idea developed. A short exchange can show how to disagree respectfully.
+Read the headings in order. They should tell readers what they’ll learn and why
+each topic follows the previous one. Give each section one clear purpose. Lead
+with the point or a question readers recognize, and answer it early.
+
+Keep details that change what readers understand or can do. Cut repeated
+explanations. When an example makes the point, let it stand. Move on when the
+reader has enough information to take the next step.
 
 Use stories sparingly. Keep each scene brief and self-contained so readers can
-enter any chapter without remembering a character or an earlier event. End the
-scene once it has illustrated the point. Leave out quizzes and course
-challenges.
+enter any chapter without remembering a character or an earlier event. Leave out
+quizzes and course challenges.
 
 ## Choose examples that spark curiosity
 

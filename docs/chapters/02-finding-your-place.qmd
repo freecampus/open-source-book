@@ -1,357 +1,148 @@
 # Becoming a User
 
-“How bright was the star at 9:25?”
+**Use the software for a task you care about.** You may spot
+something the tutorial leaves out.
 
-You trace the line on your graph. “About 95% as bright as it was
-at nine.”
+Imagine your astronomy class uses an open source plotting library
+to graph a star’s brightness. How bright was the star at 9:25?
 
-Your lab partner checks the observing log. The entry for 9:25 is
-one word. *Clouds.*
+The graph suggests it was 95% as bright as it was at nine.
+Your observing log says *Clouds*.
 
-Imagine you’re preparing a report for an astronomy class. Last
-night your group set out to measure a star’s brightness every five
-minutes. Clouds rolled in just after the reading at 9:10. By the
-time you could take another, it was 9:40.
-
-To make the graph, you used a notebook your instructor shared, a
-document that combines explanations with code you can run. You
-replaced the sample data with your group’s six readings. An open
-source **plotting library**, a collection of code for drawing
-graphs, did the rest.
-
-So where did that 95% come from? You search the project’s forum for
-“gaps in a line graph.” Someone working with weather data had a
-similar question. In one of the replies, a user suggests drawing a
-dot for each reading and leaving out the lines. You find the
-instructions in the library’s guide and run the notebook again.
+The library drew a straight line between the readings at 9:10 and
+9:40. The 95% is an estimate. In the project’s forum, someone who
+works with weather data suggests plotting a dot for each reading.
 
 ![](../assets/star-brightness.svg){fig-alt="The line crosses 95% at 9:25. The same six readings shown as dots leave a gap between 9:10 and 9:40, when no measurements were taken."}
 
-Now you can see the half hour your group spent waiting for the sky
-to clear. The star appeared dimmer at 9:40 than at 9:10. How quickly
-did its brightness change? Those six readings can’t tell you.
+The dots make the half-hour gap visible. The tutorial showed you
+**how** to draw both graphs. Your night at the telescope taught
+you **when** the choice matters. That’s something you can teach
+the next user.
 
-## Why Users Matter
+## Which project should you try?
 
-In your table, the row after 9:10 is the one for 9:40. The library
-joined those two readings with a straight line. Halfway between
-them, the line crosses 95%. That’s an estimate you’d get if you
-assumed the brightness changed at a steady rate.
+Start with a tool you already use or a task you expect to repeat.
+Decide what a successful result would look like before you compare
+projects.
 
-You go back to the library’s tutorial. Its example has a reading
-every five minutes, all evening long. It shows you how to draw
-both graphs. Your night at the telescope gave you something the
-tutorial was missing. You can show another student *when* the
-choice matters.
+Suppose you need captions for a class video. Can a classmate follow
+the video on a phone with the sound off?
 
-### An explanation another student can use
+Look for an open source editor that runs on a device you have.
+Check its website for the license and a tutorial. Before captioning
+the whole video, send your classmate a ten-second sample.
 
-Imagine you decide to write a short blog post called *What a Line
-Graph Can Hide on a Cloudy Night*. You open with the question about
-9:25, show how you made both graphs, and link to the tutorial and
-the forum reply that helped you.
+**Try the whole task on a small scale.** A preview in the editor
+can look perfect even when the captions disappear on the phone.
 
-A classmate reads your draft and asks, “What did you put in the
-table for 9:25? Did you leave that cell blank?”
+## How do you find the right instructions?
 
-There wasn’t a row for 9:25. You add the six rows to your draft so
-readers can see exactly what went into the graphs. This time your
-classmate can recreate both graphs without borrowing your notebook.
-You publish the post and share it with your class.
+The tutorial got you as far as adding captions. Now you need a
+guide to **exporting** the video, the step that creates the file
+your classmate receives.
 
-### Would it help the project, too?
+[Diátaxis](https://diataxis.fr/) describes four kinds of documentation.
+You can recognize them by the questions they answer.
 
-Suppose the project’s contribution guide invites suggestions in
-a public discussion about the tutorial. You read the discussion
-and see that nobody has mentioned gaps in the data. You could
-share a link to your post with a short offer.
+| Your question | Where to look |
+|---|---|
+| How do I make my first video? | Tutorial |
+| How do I export it with captions? | How-to guide |
+| What does each export option do? | Reference |
+| Why would I save captions in a separate file? | Explanation |
 
-> In our astronomy class, a line graph made it look as if we’d
-> measured a star’s brightness while it was behind clouds. Plotting
-> the readings as dots made the gap visible. I wrote up the example
-> with both graphs and the six readings we used.
->
-> Would a short comparison like this fit after the tutorial’s first
-> graph? I’d be happy to draft it using a copy of the tutorial’s
-> data with a few readings removed.
+The guide describes two options. Making the words part of the
+picture keeps them visible. A separate file lets viewers switch
+captions on and off in a compatible player. If your class can
+upload only one file, you have a reason to try the first option.
 
-The team can understand the idea without reading the whole post.
-They might welcome the example, suggest a different place for it,
-or want to keep the tutorial short. Even if nobody replies, your
-classmate already has an example they can use.
-
-In this case, the discussion is enough. Some projects ask people
-to propose a change by opening an **issue**, a record the team
-uses to track work. Follow the project’s guidance and check for an
-existing conversation before starting another one.
-
-You can ask for help or report a problem at any point.
-If you kept a question from [Discovering Open Source](01-discovering-open-source.qmd),
-think about what helped you find the answer. What detail would
-you want to pass along to someone facing the same problem?
-
-A few notes about what you tried and what worked can help you
-retrace your steps months later. If you share them, they may help
-someone in a completely different field. After all, a reply about
-weather data helped you with your astronomy assignment.
-
-## Finding Something Worth Using
-
-If you’re hoping to get involved in open source, a good place to look
-is the work you already have in front of you. What would you like to
-be able to do by the end of the week?
-
-Perhaps you’ve recorded an interview and want to cut out a long pause.
-Or you’ve collected measurements for a class and want to see how they
-change over time. Even if you have no particular project in mind, you
-have a reason to try an audio editor or a graphing tool.
-
-Ask someone who does similar work to show you how they do it. A friend
-might recommend three different programs for making graphs. Watching
-them add a new week of measurements to an existing graph can tell you
-which one you’d like to try first.
-
-You may already be using open source software. A program’s *About*
-page often links to its website, where you can look for the license
-and the project’s own examples. Look at who those examples are for.
-Can you imagine using one of them as a starting point for your work?
-
-Consider the conditions you’ll use it in, too. If you have access to
-a computer in a university lab once a week, you might be happy to make
-the graph there. If you’ll be adding measurements from your phone
-every afternoon, the part worth exploring first is how to enter and
-save a new observation on a small screen.
-
-If the program turns out to be a poor fit, you can take what you’ve
-learned to the next one. Now you know which part of the day you need
-help with.
-
-## Learning Through Exploration
-
-A tutorial gives you a way to begin. Someone has chosen an example
-that works, put the steps in order, and shown you what to expect.
-Follow along once. Then try something you care about, while you still
-have the example nearby.
-
-Suppose you follow a tutorial on adding captions to a video. You’d
-like to send a short clip to a friend who will watch it on a bus with
-the sound off. You type the words, adjust when they appear, and play
-the clip in the editor. Everything looks right.
-
-Your friend opens the video on their phone. There are no captions.
-
-### Let your question guide your reading
-
-You could go through the tutorial again. Before you do, take a look
-at where it ends. Perhaps the last step shows how to preview the
-captions in the editor. You’ve already done that. Your question now
-is “How do I send the captions with the video?”
-
-Open the project’s documentation and look for a guide to sharing or
-exporting a finished video. If the screen in the guide looks unfamiliar,
-check which version it describes and whether it covers the edition
-you’re using. The phone and desktop editions may have different menus.
-
-A **how-to guide** might show you which option to choose. A
-**reference** page might describe every option in that menu.
-An **explanation** of how video players display captions could
-help you understand why the choice matters.
-
-[Diátaxis](https://diataxis.fr/), a guide for people who write
-documentation, distinguishes these different needs. You can use the
-same idea as a reader. When a page stops answering your question,
-you may be ready for a different kind of page.
-
-### Try another way
-
-Imagine the editor gives you two ways to share the captions. You can
-save them in a separate file that a compatible player can open alongside
-the video. The viewer can then turn them on or off. You can also make
-the words part of the picture, so they’re always visible.
-
-For a clip you’re sending in a message, you might choose to make the
-words part of the picture. For a class that needs captions in two
-languages, you might prefer separate files so each student can choose
-a language in the player.
-
-You can learn a lot from ten seconds of video. Keep the original and
-try both options on a short copy. Open each result on the device where
-someone will watch it. Can you read the words on the smaller screen?
-What would you send to a friend along with the clip?
-
-The next time someone asks you how to share a video with captions,
-your first question might be “Where will people watch it?”
-
-## Developing a User’s Perspective
-
-Suppose you’re using a statistics library for a biology field course.
-Your group counts herons at a pond for ten minutes each morning.
-On Monday you see four. On Tuesday you see none. On Wednesday
-nobody makes it to the pond.
-
-You want the average number of herons seen per visit. Tuesday’s
-zero belongs in the calculation. Counting Wednesday as another zero
-would mean telling the library you made three visits. You made two,
-so your average is two herons per visit.
-
-When you first open the documentation, you might search for “how
-to skip empty cells.” A classmate shows you the section called
-*Missing values*. That’s where you learn how to tell the library to
-leave Wednesday out of the average.
-
-A month later, you may go straight to that section. By then you’ve
-learned something else. When someone leaves a box blank on the
-group’s field sheet, you can’t tell whether they saw no birds or
-stayed home.
-
-The next time your group prepares a sheet, you might add a short
-instruction.
-
-> Write 0 if you visited the pond and saw no herons. If you missed
-> the visit, mark it as “no visit.”
-
-On your first day, you knew which words a newcomer might search
-for. After a month, you know how a small change in the way people
-collect observations can make the results easier to trust.
-
-### Notice what works well
-
-When something works well, it’s easy to take it for granted. Yet the
-people who look after a project sometimes have to decide what to keep
-when they simplify a feature or shorten a guide.
-
-Imagine a team revising a guide to a mapping app. They’re discussing
-whether to remove a picture of the screen that appears when a map
-has finished downloading. You recognize that picture and join the
-discussion.
-
-> I use this app on field trips. Before we leave campus, I show the
-> group that picture so everyone can check their own phone. It’s how
-> we know we’ll have the map when we lose our connection.
-
-The team knew what the picture showed. Now they know how a group
-uses it. That gives them a reason to keep it, or to make sure a new
-illustration serves the same purpose.
-
-### Give your first idea a little time
-
-Experience can also change what you think a project needs.
-
-Suppose you’re replacing your phone. You’ve kept two years of notes
-in an app, and you’d like to sign in on the new phone and find them
-all there. You start wondering how to ask the developers to add
-accounts.
-
-Then you read the project’s introduction. The team built the app for
-people who want to keep their notes on their own devices. Some of
-the people in the user forum chose it precisely because they could
-use it without creating an account.
-
-One of them describes moving their notes to a new phone using the
-app’s export and import options. You try it. The notes appear, but
-you’re still holding on to the old phone. What’s making you hesitate?
-
-> I can see my notes on the new phone. How can I check that the
-> pictures I attached to them came across too?
-
-That question gets much closer to what you need. Someone who has
-already made the move may know the answer. And if the guide leaves
-out what happens to pictures, you’ve just discovered why that detail
-matters to someone about to erase their old phone.
-
-### Where should you ask?
-
-The forum helped you understand why some people chose an app without
-accounts. It also showed you how to move your notes. If you ask about
-the pictures there, another user can answer and the next person
-replacing a phone can find both answers in one place.
+## Where should you ask?
 
 For everyday questions, **use the public channel the project
-recommends**. Look in the README or contribution guide for a link to
-a help forum, mailing list, or community chat. Asking there shows
-you’ve taken the time to learn how the community works. If nobody
-replies, give people time and follow up in the same discussion.
+recommends**. Look in the README or contribution guide for a forum,
+mailing list, or chat. Search past discussions, then explain what
+you tried and where you got stuck.
 
-When you’re new, it can feel easier to ask one person. An unexpected
-**direct message (DM)** can make a mentor or maintainer uncomfortable.
-They may feel personally responsible for answering right away,
-even if you’re happy to wait.
+> Our course website accepts one file per assignment. The guide
+> shows how to make captions part of the picture, but I can’t find
+> that option in the mobile editor. Is it available on Android?
 
-If a mentor writes “Feel free to ask questions” in the forum, ask
-there. Send a mentor or maintainer a private message only when
-they’ve explicitly invited you to do so about that topic.
+Someone who uses the same editor can answer, and the next person
+with that question can find the exchange. If nobody replies, give
+people time and follow up in the same discussion.
 
-You can ask about the pictures without sharing your personal
-notes or photos. For sensitive concerns such as harassment or a
-possible security issue, use the project’s private reporting process.
+An unexpected **direct message (DM)** can make a mentor or maintainer
+feel pressured to answer personally. Message them privately only
+when they’ve explicitly invited you to do so about that topic.
+If a mentor writes “Feel free to ask questions” in the forum,
+ask there.
 
-## How Users Help Communities Grow
+Keep personal details out of public posts. For sensitive concerns
+such as harassment or a possible security issue, use the project’s
+private reporting process.
 
-Think of a piece of software you use often. How did you first hear
-about it?
+## What’s worth sharing?
 
-Perhaps you found a blog post in your own language or followed a video
-tutorial. Maybe you saw a friend do something in a few seconds that
-usually took you an hour.
+**Share the detail you had to figure out for yourself.** If you kept
+a question from [Discovering Open Source](01-discovering-open-source.qmd),
+add what you tried and what worked. Those notes can help you retrace
+your steps months later. Sharing them can help someone in another
+field, as the reply about weather data did for the astronomy class.
 
-### A workshop at the university
+**A short note can prevent a mistake.** In a biology field course,
+you count four herons on Monday, none on Tuesday, and miss Wednesday’s
+visit. Before the next group uses a statistics library to calculate
+the average, you leave this note.
 
-Imagine you’ve been using a reference manager for a few months. It
-helps you keep track of the books and articles you read and prepare
-a list of sources for each paper.
+> Enter zero for Tuesday and mark Wednesday as missing. We made
+> two visits, so the average is two herons per visit.
 
-A classmate watches you change the format of an entire bibliography
-with a couple of clicks. They’ve been editing each entry by hand.
-Could you show them how you did that?
+**A demonstration can introduce someone to a tool.** At a hands-on
+workshop at your university, a student asks why changing the citation
+style has no effect on their paper. They typed the citations by hand.
+You show them how to insert one with a reference manager. Now they
+can see it change when they switch styles.
 
-A few other students have the same question, so you offer a short
-hands-on workshop in a university computer lab. You give everyone
-a sample paper and show them how to change the citation style.
-Where the first paragraph used to say “(Silva, 2024)” there’s now
-a small number. The list of sources at the end of the paper changes
-along with it.
+A tutorial in your own language can reach students who couldn’t attend.
+[*The Open Source Way*](https://guidebook.theopensourceway.org/attracting-users)
+explores how communities grow as people discover the software and
+introduce it to others. GitHub’s [Open Source Guides](https://opensource.guide/how-to-contribute/)
+recognize workshops and tutorials as contributions in their own right.
+Neither requires writing code or opening a pull request.
 
-Then someone opens a copy of their own paper, chooses the same style,
-and asks, “Why are all the names still there?”
+## When is it worth proposing a change?
 
-Looking at the two documents side by side, you realize you’ve left
-out a step. You used the reference manager to insert the citations
-in the sample paper. Your classmate typed theirs directly into the
-document. To the software, those citations are ordinary text.
+Consider a proposal when you can name who would benefit, what would
+help them, and how the idea fits the project. You can ask for help
+or report a problem at any stage.
 
-Together you replace one typed citation with one inserted through
-the reference manager. Now that citation changes when they switch
-styles. Your classmate knows how to get started on the rest of the
-paper, and you know where to begin the next time someone asks.
+Take the two graphs from the astronomy class. You write a short blog
+post, *What a Line Graph Can Hide on a Cloudy Night*, and credit the
+forum reply that helped you. A classmate tries to reproduce the graphs
+and asks what you entered for 9:25. Was the cell blank?
 
-### Beyond the classroom
+There was no row for 9:25. You add all six readings to the post. Now
+your classmate can recreate both graphs. **The post has already
+helped someone.**
 
-A student searching the web for “How do I format the references in
-my thesis?” may never have heard of a reference manager. A short
-blog post with that question as its title could be their first
-introduction to one.
+Would the example also help people following the library’s tutorial?
+Check the guide and existing discussions first. If the project invites
+feedback in a public thread and nobody has raised the question, you
+could share a link to your post with a short offer.
 
-A tutorial in the language your classmates speak can reach students
-who find the project’s official guide difficult to follow. An example
-using your university’s citation style can help them recognize that
-the software solves a problem they have today. A link to the original
-guide gives them somewhere to go when their next question comes up.
+> Our graph joined two readings taken half an hour apart. Showing
+> just the dots made the gap visible. Would a comparison like this
+> help readers of the tutorial? I can draft it using your sample
+> data with a few readings removed.
 
-In [*The Open Source Way*](https://guidebook.theopensourceway.org/attracting-users),
-the authors describe how a community grows as more people discover
-and use its software. Some of those people will introduce it to others.
-A classmate from the workshop might be the person who shows next
-year’s students how to prepare their first bibliography.
+The team can decide whether the example fits without having to
+review the whole post. Some projects track proposals in an **issue**,
+a record of work to consider. Open one if the project asks for it.
+A reply in an existing discussion may be enough.
 
-GitHub’s [*How to Contribute to Open Source*](https://opensource.guide/how-to-contribute/)
-includes organizing workshops and writing tutorials among the ways
-people contribute. You can do both without writing code or opening
-a **pull request**, a proposal to change files in the project’s
-repository. The workshop was a contribution in its own right.
-
-Sometimes the whole exchange takes place between two people. One
-asks, “How did you do that?” The other pulls up a chair.
-
-[The Human Side of Open Source](03-the-human-side.qmd) looks at the
-relationships that grow from exchanges like these and what makes
-people feel welcome enough to ask their next question.
+What if the maintainers decide to keep the tutorial short? Your
+classmates can still use the post. In
+[The Human Side of Open Source](03-the-human-side.qmd), we’ll look
+at how maintainers make these decisions and how you can build a
+relationship with the team.
