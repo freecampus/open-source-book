@@ -1,378 +1,270 @@
-# Finding Your Place
+# Becoming a User
 
 “How do I get all the passages I highlighted into one file?”
 
-You might spend twenty minutes looking for the answer in a reading
-app. Then someone shows you a menu called *Export annotations*. You
-try it, open the file, and there are all the passages you wanted to
-keep.
+Suppose you’re reading a book for a class. You search the help pages
+of your reading app for *highlights*. Eventually you find a section
+called *Export annotations*. A few moments later, every passage you
+marked is in a document you can open on your phone.
 
-By tomorrow, you might have forgotten which words you searched for
-today. The person who wrote the help page may have forgotten them
-years ago.
+A week later, you sit down to write your essay. You find just the
+quotation you need. Which page did it come from?
+
+It took a few minutes to learn how to export your highlights. It took
+a week to discover what you needed to keep with them.
+
+## Why Users Matter
 
 If you kept a question from [Discovering Open Source](01-discovering-open-source.qmd),
-take another look at it. You already know what one person came to do,
-what they tried, and where they needed help. That’s useful knowledge
-about a project, even if you’ve never read a line of its code.
-
-Would you like to spend more time with the people who make that
-software? How could you find out whether your experience would be
-useful to them?
-
-## Why Do You Want to Contribute?
-
-You might want to learn a programming language, practice writing in
-English, meet people who share an interest, or get experience you can
-show a future employer. You might simply want a tool you depend on to
-keep working.
-
-Your reason can help you choose where to spend your time. Try to be
-specific about what you hope to learn.
-
-“I want to get better at testing” is a reasonable starting point.
-“I want to learn how to tell whether a reported problem is fixed” gives
-you something to look for. A project that publishes a list of changes
-and invites users to try a preview version could give you that practice.
-You could learn a great deal from the way other testers describe their
-results.
-
-If you want to improve your writing, look for a project where people
-review instructions in public. Read a draft and the comments on it.
-Can you follow why a reviewer asked the writer to move a warning up
-two paragraphs? Would you like to learn to give that kind of feedback?
-
-If you’re hoping to find a mentor, look for people who explain their
-decisions and invite questions. You can learn from those conversations
-even when nobody has time to offer individual mentoring.
-
-### What can you offer now?
-
-You bring experience from outside software, too. Someone who takes
-attendance every evening may notice that a form makes it hard to
-record two students with the same name. A teacher who has watched a
-class follow a tutorial knows which step sent half the room looking
-for help.
-
-Think about the time and equipment you have. If you can spend half an
-hour on a phone a few evenings a week, you could try a mobile tutorial,
-compare a translation with the original, or follow a discussion and
-check whether a suggested solution worked for you. If a task requires
-a computer you rarely have access to, consider how you’ll respond if
-someone asks you to try it again.
-
-If you’re preparing for an application deadline, it’s worth asking
-what would still interest you the day after it passes. That’s often
-the work you’ll want to return to when someone replies.
-
-## Choosing a Project
-
-Start with the last few things you did with software. Perhaps you
-prepared a presentation, plotted some data, or edited captions for a
-video. Which tools would you miss if you had to do the same work
-tomorrow without them?
-
-If you already use an open source tool, its *About* or *Help* page
-may point you to the project. Follow the links from its official site
-to the source code and the contribution guide. Check the license,
-especially if you found several projects with similar names.
-
-If nothing comes to mind, start with a task you’d like to learn. Look
-for a tutorial written by someone who does that work. Ask a classmate
-or colleague what they use and what they find difficult about it.
-A recommendation is especially useful when the person can show you
-the result they were trying to get.
-
-### Look for a way to participate
-
-Imagine you’re interested in translating software. You find two
-projects you’d enjoy using.
-
-One has a large audience and hundreds of open **issues**, the records
-a project uses to track problems and proposed work. Its contribution
-guide says translations are coordinated by a separate team. You can’t
-yet find out how to contact that team.
-
-The other project has a few dozen users in its forum. A translator
-has just posted a draft and asked for someone to read three screens
-in your language. The post includes a link to the draft and explains
-where to leave comments.
-
-Which project would you try first? If you have an hour tonight, the
-second gives you a clear way to help. If you rely on the first project
-every day, you might prefer to spend that hour finding its translation
-team. The number of open issues tells you little about either choice.
-
-GitHub’s [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
-offers a checklist for evaluating a project. Among the most useful
-things to look for are signs that the team accepts contributions and
-examples of how people respond to newcomers.
-
-### Read past the label
-
-Some projects mark tasks with labels such as *good first issue*.
-Someone on the team thinks the task may suit a newcomer. Read the
-description and the latest replies to see what’s involved.
-
-For instance, “check the keyboard shortcuts” might take a few minutes
-if you already have the program running. It could take much longer if
-you need a computer and a special test version of the software first.
-Someone may also have started the work or be waiting for a decision
-about how the shortcuts should behave.
-
-Check how the project asks people to volunteer. If someone else has
-offered to do the work, see whether they’ve asked for a second person
-to test it. There’s no need to compete for the same assignment.
-
-## Becoming a User
-
-What would count as a successful first use? Getting a program to open
-might be a real achievement. Going a little further will tell you
-whether it can do the job you came for.
-
-Suppose you want to add captions to a short video. Your goal is to
-send a friend a video they can watch with the sound off. You’ll learn
-something at each step.
-
-- **Create the captions.** Can you tell where to enter the words and
-  how to set the time each line appears?
-- **Save your work.** Can you close the editor, come back later, and
-  correct a line?
-- **Share the result.** When your friend opens the video on a phone,
-  can they see the captions? Do they need a second file or a player
-  setting you didn’t know about?
-
-The last step is easy to miss when you’re following a tutorial.
-Everything may look right in the editor. Your friend’s experience
-tells you whether you reached your goal.
-
-### Give yourself a second try
-
-Follow the project’s example once, then try a small task of your own.
-Use a copy of a file you can share safely. Keep the original if you’ll
-need to repeat your steps.
-
-It’s worth coming back another day. On the first attempt you might
-follow instructions line by line. On the second, you’ll see which
-parts you can find on your own. Notice what went smoothly, too. If
-one illustration saved you ten minutes, the people revising the guide
-would benefit from knowing which one and why.
-
-You may get stuck before you can try the main feature. Write down the
-last step that worked, the next instruction, and what you saw instead.
-Check whether the instructions match your device and the version
-you’re using. If you need help, those details give someone a place to
-start.
-
-Being a user can be your whole relationship with a project. You’re
-welcome to keep using the software for as long as it serves you.
-
-## Exploring the Community
-
-The first page you find may be where developers discuss code. The
-people who can answer your question might spend most of their time
-somewhere else.
-
-Look for links labeled *Community*, *Support*, or *Contributing*.
-Some projects direct questions to a forum, track confirmed problems
-in an issue tracker, and coordinate translations in a separate space.
-Others use a single mailing list for all three. Follow the directions
-the community gives you.
-
-### Follow a conversation from the beginning
-
-Choose a recent question you understand. Read the first message, the
-replies, and any related discussion they link to. Look for the point
-where someone learned enough to help.
-
-Here’s a short example of what that might look like in a support forum.
-
-> **User**
->
-> The instructions say to choose Print from the File menu. I don’t
-> have a File menu.
->
-> **Volunteer**
->
-> Are you using the app in a browser or the version you installed on
-> your computer? We have two guides, and the search results look
-> almost identical.
->
-> **User**
->
-> I’m in the browser. I found the web guide after reading your reply.
-> The print button is right where it says.
-
-The volunteer knew there were two guides. The user knew how easy it
-was to end up in the wrong one. Together they uncovered a question
-for the documentation team. Can people tell which guide they’re
-opening from the search results?
-
-Now read a conversation where someone disagreed with a proposal.
-Did anyone explain the decision? Did the person who asked the
-question have a chance to clarify what they needed? A thoughtful
-refusal can tell you a lot about what it would be like to work with
-that group.
-
-### Decide whether you feel comfortable joining
-
-Read the **code of conduct**, where a community describes the behavior
-it expects and often explains how to report a concern. Look at how
-people actually treat each other. Repeated insults or ridicule of
-beginners are good reasons to look elsewhere.
-
-A quiet forum takes more interpretation. A small team may answer
-questions once a week. Work may have moved to a different channel.
-Look for an announcement, a release note, or a pinned message before
-drawing a conclusion from the date of the last reply.
-
-### Make a specific offer
-
-“Can someone give me a task?” can be a hard question to answer. A
-maintainer who has never met you would have to guess what interests
-you, which tools you have, and how much time you can give.
-
-In a community that welcomes introductions, you could write something
-like this.
-
-> I’ve been using the mobile site to register people for our weekly
-> events. I saw the request for help checking the new registration
-> form. I can try it on an Android phone this weekend. Would that be
-> useful, or has someone already covered it?
-
-Now the team can answer a small question. If the request already
-explains what to test and where to send the results, you can follow
-those instructions directly.
-
-Use the shared space the project recommends for ordinary questions.
-Asking the same question in three places can send three people looking
-for an answer independently. Give people in other time zones a chance
-to respond before following up. Use the designated private channel
-for sensitive concerns.
-
-You can learn a great deal by reading quietly. *The Open Source Way*
-looks at [how communities attract users](https://guidebook.theopensourceway.org/attracting-users)
-and the part those early encounters play in someone’s decision to
-participate.
-
-## Understanding the Project’s Mission
-
-A project’s **mission** tells you whom it aims to serve and what it
-helps them do. Its **scope** describes how much of that problem the
-team intends to take on.
-
-In [*Producing Open Source Software*](https://producingoss.com/en/getting-started.html),
-Karl Fogel encourages people starting a project to describe its purpose
-clearly and decide what they’ll leave out. As a prospective contributor,
-you can read that description alongside recent decisions to see how the
-team puts its priorities into practice.
-
-Suppose a team describes its note-taking app this way.
-
-> Keep personal notes on one device, even when you have no internet
-> connection. Your notes stay on that device unless you choose to
-> export them.
-
-You’re about to replace your phone. You’d like to sign in on the new
-one and find all your notes there. You search the project’s discussions
-and discover that the maintainers have declined several requests for
-online accounts. They want people to be able to use every feature
-without relying on a service the team would have to operate.
-
-Your need is still real. You want to move your notes to a new phone.
-Once you separate that need from the first solution you imagined,
-another question becomes possible.
-
-> I’d like to move my notes to a new phone. The guide shows how to
-> export them. Is there a way to check that everything arrived on
-> the new device before I erase the old one?
-
-That question could lead you to an existing guide, an opportunity
-to test the import feature, or a gap the team wants to address.
-
-Sometimes you’ll discover that the feature you need falls outside
-the project’s plans. If you regularly work across several devices
-and need them to stay in sync, you might choose another app. Learning
-that early saves time for you and the maintainers.
-
-## Writing About Your First Experience
-
-A **newcomer experience report** is a short account of what happened
-when you tried to use a project for the first time. It preserves details
-that become harder to remember once you know your way around.
-
-Start with your own notes. Who did you think the project was for?
-What did you want to accomplish? Which instructions did you follow?
-Include a detail that helped, a point where you hesitated, and any
-question you still have.
-
-### An example from a first-time user
-
-Imagine you’re learning vocabulary with a flashcard app. Here’s an
-example of a report you might write after two days of using it.
-
-> **Studying on the bus without a connection**
->
-> I wanted to practice ten new words on my way to class. There’s a
-> stretch of the route where my phone loses its signal. I chose this
-> app because the introduction says I can study offline.
->
-> I used version 2.4 on my Android phone. At home, I followed the
-> getting started guide and downloaded the sample set of cards. The
-> check mark beside the set made it easy to tell when the download
-> had finished.
->
-> On the bus, I could read all ten words and their translations.
-> I could hear the pronunciation of the first two words, but the
-> other eight were silent. The first two were the ones I’d listened
-> to at home.
->
-> The next day I tried a different set. I played the sound on just
-> the last card, then switched my phone to airplane mode. Only that
-> card played sound offline.
->
-> Does downloading a set include the recordings? A sentence next to
-> the download instructions explaining what I can use offline would
-> help me prepare before leaving home.
-
-The writer described a success, a surprise, and a second attempt that
-helped narrow the question. They left the cause open. A person who
-knows the app can now explain the intended behavior or try the same
-steps on another phone.
-
-If you couldn’t finish setting up the software, say how far you got.
-If everything worked, explain what made it easy and who else might
-benefit. A useful report can be much shorter than this one.
-
-### Decide what to share
-
-A report can stay in your notebook. If you decide to share it, choose
-the parts that will help the people reading it.
-
-- **For a fellow user**, describe the steps that worked and anything
-  you wish you’d known at the start.
-- **For an existing discussion**, add the observation that others
-  haven’t reported yet. In a thread about missing audio, the most
-  useful part of the flashcard report might be the test with the
-  second set of cards.
-- **For a project that invites first impressions**, follow its
-  submission instructions. Include the version you tried and links
-  to the pages you used so the team can find them.
-
-Check your examples and screenshots for personal details, private
-messages, and information about other people before sharing them.
-Use made-up sample data where possible. If the problem involves an
-accessibility barrier, the [W3C Web Accessibility Initiative’s guide
-to describing barriers](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/)
-offers examples of how to explain what you were trying to do and how
-the problem affected you.
-
-You’ve found a promising place to contribute when you can say what
-you use the project for, what its community is trying to achieve, and
-how you might help. Even the words you typed into a search box can
-be useful. If a team is revising its guide to exporting annotations,
-you’re the person who can tell them that a reader might search for
-“highlights.”
-
-What happens after someone replies? [The Human Side of Open Source](03-the-human-side.qmd)
-explores how people working together build trust over time.
+think about what happened after you found the answer. What did you do
+with the result?
+
+That part of your experience can be hard for the people who build
+software to see. They can open the exported document and check that
+every passage is there. They may never see you searching the book
+again for a page number the document left out.
+
+Someone reading a novel for a book club might use the same feature
+to choose passages for a discussion. They’d love to keep the questions
+they wrote in the margins next to each passage. A teacher preparing a
+handout might want to leave those personal notes out.
+
+All three readers could have followed the same instructions and
+successfully exported their highlights. Each knows something different
+about what makes the result useful. If the team ever considers changing
+what goes into that file, those differences matter.
+
+You bring that kind of knowledge to a project through the things you
+already do. You know what your teacher expects in an essay, how your
+colleagues share files, or where your phone loses its connection on
+the way home. It can take someone outside your situation a long time
+to discover what seems obvious to you.
+
+You can read a hundred books with that app and never contact the
+people who made it. Being a reader is reason enough to use it.
+
+## Finding Something Worth Using
+
+If you’re hoping to get involved in open source, a good place to look
+is the work you already have in front of you. What would you like to
+be able to do by the end of the week?
+
+Perhaps you’ve recorded an interview and want to cut out a long pause.
+Or you’ve collected measurements for a class and want to see how they
+change over time. Even if you have no particular project in mind, you
+have a reason to try an audio editor or a graphing tool.
+
+Ask someone who does similar work to show you how they do it. A friend
+might recommend three different programs for making graphs. Watching
+them add a new week of measurements to an existing graph can tell you
+which one you’d like to try first.
+
+You may already be using open source software. A program’s *About*
+page often links to its website, where you can look for the license
+and the project’s own examples. Look at who those examples are for.
+Can you imagine using one of them as a starting point for your work?
+
+Consider the conditions you’ll use it in, too. If you have access to
+a computer in a university lab once a week, you might be happy to make
+the graph there. If you’ll be adding measurements from your phone
+every afternoon, the part worth exploring first is how to enter and
+save a new observation on a small screen.
+
+If the program turns out to be a poor fit, you can take what you’ve
+learned to the next one. Now you know which part of the day you need
+help with.
+
+## Learning Through Exploration
+
+A tutorial gives you a way to begin. Someone has chosen an example
+that works, put the steps in order, and shown you what to expect.
+Follow along once. Then try something you care about, while you still
+have the example nearby.
+
+Suppose you follow a tutorial on adding captions to a video. You’d
+like to send a short clip to a friend who will watch it on a bus with
+the sound off. You type the words, adjust when they appear, and play
+the clip in the editor. Everything looks right.
+
+Your friend opens the video on their phone. There are no captions.
+
+### Let your question guide your reading
+
+You could go through the tutorial again. Before you do, take a look
+at where it ends. Perhaps the last step shows how to preview the
+captions in the editor. You’ve already done that. Your question now
+is “How do I send the captions with the video?”
+
+Open the project’s documentation and look for a guide to sharing or
+exporting a finished video. If the screen in the guide looks unfamiliar,
+check which version it describes and whether it covers the edition
+you’re using. The phone and desktop editions may have different menus.
+
+A **how-to guide** might show you which option to choose. A
+**reference** page might describe every option in that menu.
+An **explanation** of how video players display captions could
+help you understand why the choice matters.
+
+[Diátaxis](https://diataxis.fr/), a guide for people who write
+documentation, distinguishes these different needs. You can use the
+same idea as a reader. When a page stops answering your question,
+you may be ready for a different kind of page.
+
+### Try another way
+
+Imagine the editor gives you two ways to share the captions. You can
+save them in a separate file that a compatible player can open alongside
+the video. The viewer can then turn them on or off. You can also make
+the words part of the picture, so they’re always visible.
+
+For a clip you’re sending in a message, you might choose to make the
+words part of the picture. For a class that needs captions in two
+languages, you might prefer separate files so each student can choose
+a language in the player.
+
+You can learn a lot from ten seconds of video. Keep the original and
+try both options on a short copy. Open each result on the device where
+someone will watch it. Can you read the words on the smaller screen?
+What would you send to a friend along with the clip?
+
+The next time someone asks you how to share a video with captions,
+your first question might be “Where will people watch it?”
+
+## Developing a User’s Perspective
+
+There are things you’re especially well placed to notice on your first
+day with a project. A month later, you’ll have a different kind of
+knowledge. Both are valuable.
+
+On the first day, you remember looking for *highlights* before you
+learned the word *annotations*. If you show a friend how to use the
+reading app that evening, you’ll probably mention both words. A month
+later, you may go straight to the menu without remembering that you
+ever had to look for it.
+
+By then you may have discovered that you can tap a passage in the
+app’s list of highlights to return to its place in the book. You’ve
+found a quick way to look up those missing page numbers. You also
+know to do it while you still have the book on loan.
+
+### Notice what works well
+
+When something works well, it’s easy to take it for granted. Yet the
+people who look after a project sometimes have to decide what to keep
+when they simplify a feature or shorten a guide.
+
+Imagine a team revising a guide to a mapping app. They’re discussing
+whether to remove a picture of the screen that appears when a map
+has finished downloading. You recognize that picture and join the
+discussion.
+
+> I use this app on field trips. Before we leave campus, I show the
+> group that picture so everyone can check their own phone. It’s how
+> we know we’ll have the map when we lose our connection.
+
+The team knew what the picture showed. Now they know how a group
+uses it. That gives them a reason to keep it, or to make sure a new
+illustration serves the same purpose.
+
+### Give your first idea a little time
+
+Experience can also change what you think a project needs.
+
+Suppose you’re replacing your phone. You’ve kept two years of notes
+in an app, and you’d like to sign in on the new phone and find them
+all there. You start wondering how to ask the developers to add
+accounts.
+
+Then you read the project’s introduction. The team built the app for
+people who want to keep their notes on their own devices. Some of
+the people in the user forum chose it precisely because they could
+use it without creating an account.
+
+One of them describes moving their notes to a new phone using the
+app’s export and import options. You try it. The notes appear, but
+you’re still holding on to the old phone. What’s making you hesitate?
+
+> I can see my notes on the new phone. How can I check that the
+> pictures I attached to them came across too?
+
+That question gets much closer to what you need. Someone who has
+already made the move may know the answer. And if the guide leaves
+out what happens to pictures, you’ve just discovered why that detail
+matters to someone about to erase their old phone.
+
+When an open source project holds its discussions in public, you
+can read how people reached decisions like the one to leave out
+accounts. You get to hear from users whose needs differ from yours.
+Sometimes you discover that you want the same thing and have been
+describing it in different ways.
+
+## How Users Help Communities Grow
+
+Think of a piece of software you use often. How did you first hear
+about it?
+
+Perhaps you found a blog post in your own language or followed a video
+tutorial. Maybe you saw a friend do something in a few seconds that
+usually took you an hour.
+
+### A workshop at the university
+
+Imagine you’ve been using a reference manager for a few months. It
+helps you keep track of the books and articles you read and prepare
+a list of sources for each paper.
+
+A classmate watches you change the format of an entire bibliography
+with a couple of clicks. They’ve been editing each entry by hand.
+Could you show them how you did that?
+
+A few other students have the same question, so you offer a short
+hands-on workshop in a university computer lab. You give everyone
+a sample paper and show them how to change the citation style.
+Where the first paragraph used to say “(Silva, 2024)” there’s now
+a small number. The list of sources at the end of the paper changes
+along with it.
+
+Then someone opens a copy of their own paper, chooses the same style,
+and asks, “Why are all the names still there?”
+
+Looking at the two documents side by side, you realize you’ve left
+out a step. You used the reference manager to insert the citations
+in the sample paper. Your classmate typed theirs directly into the
+document. To the software, those citations are ordinary text.
+
+Together you replace one typed citation with one inserted through
+the reference manager. Now that citation changes when they switch
+styles. Your classmate knows how to get started on the rest of the
+paper, and you know where to begin the next time someone asks.
+
+### Beyond the classroom
+
+A student searching the web for “How do I format the references in
+my thesis?” may never have heard of a reference manager. A short
+blog post with that question as its title could be their first
+introduction to one.
+
+A tutorial in the language your classmates speak can reach students
+who find the project’s official guide difficult to follow. An example
+using your university’s citation style can help them recognize that
+the software solves a problem they have today. A link to the original
+guide gives them somewhere to go when their next question comes up.
+
+In [*The Open Source Way*](https://guidebook.theopensourceway.org/attracting-users),
+the authors describe how a community grows as more people discover
+and use its software. Some of those people will introduce it to others.
+A classmate from the workshop might be the person who shows next
+year’s students how to prepare their first bibliography.
+
+GitHub’s [*How to Contribute to Open Source*](https://opensource.guide/how-to-contribute/)
+includes organizing workshops and writing tutorials among the ways
+people contribute. You can do both without writing code or opening
+a **pull request**, a proposal to change files in the project’s
+repository. The workshop was a contribution in its own right.
+
+Sometimes the whole exchange takes place between two people. One
+asks, “How did you do that?” The other pulls up a chair.
+
+[The Human Side of Open Source](03-the-human-side.qmd) looks at the
+relationships that grow from exchanges like these and what makes
+people feel welcome enough to ask their next question.

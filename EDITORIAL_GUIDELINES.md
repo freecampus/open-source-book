@@ -68,6 +68,12 @@ Start with using the project and listening to the community. Show how readers
 can check existing discussions, respect maintainers’ time, and follow up.
 Sometimes confirming a fix in an existing thread is enough.
 
+Treat using a project as a worthwhile goal in itself. Show how people can
+help each other outside the repository. A tutorial in a local language or a
+workshop at a university can introduce a project to a new audience. Present
+these as contributions in their own right and leave readers free to decide
+whether to share what they learn.
+
 Give attention to documentation, translation, testing, mentoring, and support
 alongside code. When discussing portfolios, describe the problem, the people
 involved, and what improved. Counts of issues and pull requests tell readers

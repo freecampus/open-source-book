@@ -78,8 +78,8 @@ recognize them will help you wherever you choose to participate.
 ## How to Use This Book
 
 Start with [Discovering Open Source](chapters/01-discovering-open-source.qmd).
-If you already have a project in mind, [Finding Your Place](chapters/02-finding-your-place.qmd)
-will help you decide how to get involved.
+In [Becoming a User](chapters/02-finding-your-place.qmd), you’ll explore
+how people get to know a project and introduce it to others.
 You can follow the examples on a phone or read the PDF offline.
 
 As you read, think of a tool you use for a real task. Keep a few notes
