@@ -58,8 +58,8 @@ on giving useful feedback could open with a student’s question.
 
 > Why did the quieter bird call disappear when I filtered out the hiss?
 
-Here’s how the student might follow up with the authors of a noise reduction
-tutorial.
+Imagine the project invites feedback on its noise reduction tutorial in a public
+forum. Here’s how the student might reply there.
 
 > I tried the tutorial on a recording from our bird survey. At the suggested
 > setting, I could hear only one of the two calls. A gentler setting left a
@@ -97,6 +97,13 @@ identify invented scenarios and verify examples attributed to real projects.
 Start with using the project and listening to the community. Show how readers
 can check existing discussions, respect maintainers’ time, and follow up.
 Sometimes confirming a fix in an existing thread is enough.
+
+In examples of everyday questions, use the public channel the project
+recommends. Explain how other users can help and why a shared answer matters.
+Show direct messages to a mentor or maintainer only when that person has
+explicitly invited private contact about that topic. Keep personal details out
+of public examples. For sensitive concerns, point to the project’s private
+reporting process.
 
 Treat using a project as a worthwhile goal in itself. Show how people can help
 each other outside the repository. A tutorial in a local language or a workshop

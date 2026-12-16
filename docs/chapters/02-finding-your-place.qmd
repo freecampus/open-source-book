@@ -227,11 +227,31 @@ already made the move may know the answer. And if the guide leaves
 out what happens to pictures, you’ve just discovered why that detail
 matters to someone about to erase their old phone.
 
-When an open source project holds its discussions in public, you
-can read how people reached decisions like the one to leave out
-accounts. You get to hear from users whose needs differ from yours.
-Sometimes you discover that you want the same thing and have been
-describing it in different ways.
+### Where should you ask?
+
+The forum helped you understand why some people chose an app without
+accounts. It also showed you how to move your notes. If you ask about
+the pictures there, another user can answer and the next person
+replacing a phone can find both answers in one place.
+
+For everyday questions, **use the public channel the project
+recommends**. Look in the README or contribution guide for a link to
+a help forum, mailing list, or community chat. Asking there shows
+you’ve taken the time to learn how the community works. If nobody
+replies, give people time and follow up in the same discussion.
+
+When you’re new, it can feel easier to ask one person. An unexpected
+**direct message (DM)** can make a mentor or maintainer uncomfortable.
+They may feel personally responsible for answering right away,
+even if you’re happy to wait.
+
+If a mentor writes “Feel free to ask questions” in the forum, ask
+there. Send a mentor or maintainer a private message only when
+they’ve explicitly invited you to do so about that topic.
+
+You can ask about the pictures without sharing your personal
+notes or photos. For sensitive concerns such as harassment or a
+possible security issue, use the project’s private reporting process.
 
 ## How Users Help Communities Grow
 
