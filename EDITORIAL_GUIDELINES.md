@@ -28,17 +28,38 @@ enter any chapter without remembering a character or an earlier event. End the
 scene once it has illustrated the point. Leave out quizzes and course
 challenges.
 
+## Choose examples that spark curiosity
+
+Start with a question someone has a reason to care about. A surprising result, a
+decision with consequences, or a mismatch between two observations can draw
+readers in. In chapter 2, a graph seems to tell students how bright a star was
+at the very moment clouds blocked their view.
+
+Vary the fields across the book. Draw from engineering, digital signal
+processing (DSP), biology, physics, chemistry, finance, statistics, mathematics,
+astronomy, and other areas of study, work, or everyday life. Show how a user’s
+knowledge of the field shapes what they notice and what they can offer the
+community.
+
 ## Keep contribution examples project-neutral
 
-Use everyday situations that require little setup. For example, a section on
-reporting documentation problems could include this message.
+Be specific about the task and keep the software generic. Give readers enough
+context to understand the stakes without prior knowledge of the field. A lesson
+on giving useful feedback could open with a student’s question.
 
-> Step 3 asks me to open the sample file. I found the download link at the end
-> of the guide and followed the rest of the steps successfully. Would it help to
-> move the link to step 3?
+> Why did the quieter bird call disappear when I filtered out the hiss?
 
-The reader can see what the contributor tried, where they got stuck, and what
-helped. The example needs no introduction to the project or its maintainers.
+Here’s how the student might follow up with the authors of a noise reduction
+tutorial.
+
+> I tried the tutorial on a recording from our bird survey. At the suggested
+> setting, I could hear only one of the two calls. A gentler setting left a
+> little hiss, but I could hear both calls. Would a short clip comparing the two
+> settings help other readers hear the difference?
+
+The survey gives the student a reason to listen for something the tutorial
+authors might have missed. Readers can understand the offer without knowing how
+the filter works or which audio library the student used.
 
 Explain the purpose of a tool before introducing its interface. For instance,
 explain what reviewers need to know about a proposed change before describing
@@ -82,6 +103,7 @@ little about the value of that work.
 ## Before submitting a chapter
 
 - Can a first-time contributor explain the main idea in their own words?
+- Does the example give readers a reason to care about the outcome?
 - Does each example clarify a decision or concept with minimal background?
 - Does naming each project help the reader understand the topic?
 - Do the sources support the claims?
