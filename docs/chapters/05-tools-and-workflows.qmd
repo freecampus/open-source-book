@@ -1,29 +1,32 @@
 # Understanding the Tools and Workflows
 
-A classmate asks why your physics lab’s software calls a column
-`time_ms` in downloaded files. You remember the answer. The note
-on screen says the times are in milliseconds, but that note
-disappears when you download the data.
+**How can you tell whether someone is already working on a
+problem you found?**
 
-**Which link would you send your classmate?**
+Start with the project’s **issue tracker**, where people record
+problems, ideas and tasks. Suppose you find a report about the
+same installation error you just saw. It’s still marked *Open*,
+but the latest comment links to a proposed fix.
 
-A link to the file shows the name. A link to the discussion
-can show why the group chose it and which alternatives they
-considered. How do you get from one to the other?
+> This worked on Linux. Could someone try it on Windows?
 
-You can explore a public project’s files, discussions and reviews
-in a browser on your phone. Start with something you recognize
-from using the software, such as a column heading, an error
-message or a sentence from the guide.
+If you saw the error on your Windows computer, you already
+have a useful test case. With the proposed fix in place,
+can you install the software by following the same steps?
 
 ## Finding your way around a repository
 
 A **repository** holds a project’s files and their history.
-Some projects keep the software, website and documentation in
-separate repositories. Follow the links from the project’s
-website to find the one you need.
+You can explore a public repository in a browser on your phone.
+On GitHub, look for the repository’s
+[*Issues* tab](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests).
+On GitLab, look for issues under
+[*Work items*](https://docs.gitlab.com/user/work_items/).
+If the community uses a separate tracker, check the project’s
+website or contribution guide for a link.
 
-The list of files can be long. Let your question guide you.
+The list of files can be long. A few [common file names](https://opensource.guide/how-to-contribute/)
+can help you find your way.
 
 - **What does this project do?** Start with the `README`. It
   often links to examples and the user guide.
@@ -34,13 +37,116 @@ The list of files can be long. Let your question guide you.
 - **What behavior does the project expect?** Look for
   `CODE_OF_CONDUCT.md` and its reporting instructions.
 
-These are [common conventions](https://opensource.guide/how-to-contribute/).
-For the question about `time_ms`, try searching the repository’s
-files for that exact text. You might find it in a sample download,
-in the instructions for exporting data and in a test that checks
-the column names.
+## Following an issue
+
+In the tracker, search for a distinctive part of the error message.
+Leave out details specific to your computer, such as your
+username. Include closed issues in the search. Someone may
+have found a solution or linked to an earlier report.
+
+As you follow the links, notice what each conversation is for.
+
+- A **discussion** gives people room to explore a question.
+  Which operating systems should the project support?
+- An **issue** can track a specific problem. The installation
+  fails on one of the supported systems.
+- A **pull request** proposes a change for others to review.
+  You can see what the author changed and look for notes
+  about how they tested it.
+
+[GitHub](https://docs.github.com/en/get-started/using-github/github-flow)
+and [Codeberg](https://docs.codeberg.org/collaborating/pull-requests-and-git-flow/)
+use the term *pull request* (PR).
+[GitLab](https://docs.gitlab.com/user/project/merge_requests/)
+calls it a **merge request** (MR).
+
+A project may use its issue tracker for all kinds of questions.
+Check the contribution guide and follow any
+[links between issues and proposed changes](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+before starting a new thread.
+
+### Keeping a record of decisions
+
+If someone asks why the project made a choice, link to the
+comment that explains the reasoning. A link to the final
+change alone might leave them guessing.
+
+For example, a discussion might explain why a downloaded file
+uses `time_ms`. The note about milliseconds appears only on
+screen. If the group decides to include units in every column
+heading, record the rule in the project’s guide or wiki and
+link to the discussion. The next person adding a column can
+find the rule without knowing which issue to look for.
+
+## How projects plan their work
+
+Some communities plan their work in the issue tracker alone.
+Look for **labels** such as *documentation* or *needs testing*.
+Check who’s assigned to the issue and read the latest comments.
+Someone may have started work even if the assignment is blank.
+
+Other communities use several views of the same work. In
+[GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects),
+for example, an issue can appear in a table, on a project
+board and on a timeline.
+
+### Reading a Kanban board
+
+**Where does the work stand?** On a **Kanban board**, each
+card represents a task. The columns might read
+*Ready*, *In progress*, *In review* and *Done*. The installation
+issue can stay open as its card moves through several columns.
+
+Look at the column headings first. Some
+[GitLab issue boards](https://docs.gitlab.com/user/project/issue_board/)
+group cards by topic or by the person responsible. On a board
+like that, a card’s position tells you little about how close
+the work is to completion.
+
+In [Kanban](https://kanbanguides.org/the-kanban-guide/2025.5/),
+teams limit how much unfinished work they take on at once.
+You might see a **work in progress** (WIP) limit of three
+cards on *In review*. If all three slots are full, the
+group may need help finishing a review. Open a card and
+check what’s holding it up. One Windows test might be all
+that’s missing.
+
+### Milestones, roadmaps and Gantt charts
+
+**What needs to happen first?** Suppose a community plans to
+run a workshop in two languages. Volunteers need to update the
+installation guide, test the instructions on the classroom
+computers and translate the guide.
+
+A [milestone](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones)
+can group those tasks under a shared goal, such as *Workshop
+materials ready*. A **roadmap** shows how that goal fits
+into the project’s wider plans. The
+[GitHub Projects roadmap](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout)
+shows planned work on a timeline.
+
+A **Gantt chart** shows each task as a horizontal bar from
+its planned start to its finish. In tools such as
+[OpenProject](https://www.openproject.org/docs/user-guide/gantt-chart/),
+lines between bars can show **dependencies**, where one task
+relies on another.
+
+You can spot the same dependency in the issue tracker. If
+*Translate the guide* says
+[*Blocked by #42*](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies),
+open issue #42. You learn that testing has moved from Monday
+to Thursday. The workshop is on Friday.
+
+Knowing what’s delayed lets you offer to help with the part
+that’s ready.
+
+> Could I translate the introduction now and leave the
+> installation steps until you’ve tested them on Thursday?
 
 ## How Git keeps a history
+
+The guide has changed since you installed the software.
+How can you see exactly which steps changed?
 
 [Git](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
 is a **version control system**. It lets people work on the
@@ -48,40 +154,31 @@ same project and compare versions of its files. When someone
 makes a **commit**, Git records a snapshot of the project and
 gives it an identifier.
 
-Which commit introduced `time_ms`? Open the sample file and look
-for its **history**. Each entry tells you who made a change,
-when and what they wrote about it.
+Open the guide’s source file and look for its **history**.
+Each entry tells you who made a change, when and what they
+wrote about it.
 
 If the file has changed hundreds of times, try the **Blame**
 view on [GitHub](https://docs.github.com/en/repositories/working-with-files/using-files/viewing-and-understanding-files)
 or [GitLab](https://docs.gitlab.com/user/project/repository/files/git_blame/).
 It shows the commit that last changed each line. If the last
-edit to the heading only rearranged the columns, look further
-back in the file’s history.
+edit only corrected a spelling mistake, look further back in
+the file’s history.
 
 Read the commit message. If it mentions a review or a numbered
 issue, follow that link to see what people were trying to solve.
 
 A **branch** follows a line of development as people add commits.
-A link to the sample file on the main branch might show different
-contents next week. To share the exact version you read, use a
-[permanent link to the file at that commit](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files).
+A link to the guide on the main branch might show different
+instructions next week. To share the exact version you tested,
+use a [permanent link to the file at that commit](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files).
 
-## GitHub, GitLab and other platforms
+## How branches and forks work
 
 Git tracks changes to files. Hosting platforms give people
 a place to share repositories and review each other’s work.
-You’ll see different names for the same request.
 
-> Could someone review these changes and include them in the project?
-
-[GitHub](https://docs.github.com/en/get-started/using-github/github-flow)
-and [Codeberg](https://docs.codeberg.org/collaborating/pull-requests-and-git-flow/)
-call this a **pull request** (PR).
-[GitLab](https://docs.gitlab.com/user/project/merge_requests/)
-calls it a **merge request** (MR).
-
-Imagine you want to correct the export guide. You can make
+Imagine you want to correct the installation guide. You can make
 the edit on a separate branch while the published instructions
 stay as they are. If you can’t create a branch in the project’s
 repository, the contribution guide may ask you to work in a
@@ -101,42 +198,6 @@ The **source** is the branch with your edit. The **target** is
 the branch you want the project to update. Many projects use
 `main`, but a correction to an older guide might belong on a
 branch for that version.
-
-## Issues, discussions and pull requests
-
-What if the commit message just says “Update column headings”?
-Search the project’s conversations for `time_ms`. Try “units”
-and “download” too. People may have discussed the problem long
-before anyone suggested a name.
-
-- A **discussion** might explore how to fit the table on a
-  phone without losing the units.
-- An **issue** might track a specific task, such as giving
-  the downloaded file its own column headings.
-- A **pull request** might show the new headings and a test
-  that checks the units in the file.
-
-These records can [link to one another](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
-A project might also use its issue tracker for questions.
-Follow the project’s guide before starting a new thread.
-
-Include closed issues in your search. Read the last few
-comments to find out why each one was closed. Someone
-may have linked to a fix, pointed to an earlier report of the
-same problem or explained why the behavior will stay as it is.
-
-### Keeping a record of discussions and decisions
-
-You find a comment explaining why the unit needs to stay in
-the file. **Send your classmate a link to that comment.** It
-can save them a long search through the whole discussion.
-
-Where should that explanation live if the group wants to use
-the same rule for every download? The project’s guide or wiki
-can hold the rule and a link to the original discussion. The
-issue can link back to the guide. That way, the next person
-adding a column can find the rule even if they’ve never heard
-of `time_ms`.
 
 ## Reading a code review
 
