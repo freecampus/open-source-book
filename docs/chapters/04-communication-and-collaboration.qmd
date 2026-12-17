@@ -34,6 +34,13 @@ to follow.
 proposal is in a public discussion, reply there. Someone who
 joins weeks later can see why the units matter.
 
+On Discord, Slack, and similar platforms, a **thread** is a
+conversation attached to a message. If someone suggests a
+shorter column heading in a busy channel, reply in the
+existing thread or start one from the original message.
+This keeps the discussion about units together and makes
+other questions in the channel easier to find.
+
 For a new question, search the public channel the project
 recommends. If you find an answer that almost works, link to
 it and explain where your situation differs. GitHub’s
