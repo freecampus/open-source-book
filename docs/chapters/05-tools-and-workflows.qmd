@@ -17,6 +17,11 @@ can you install the software by following the same steps?
 ## Finding your way around a repository
 
 A **repository** holds a project’s files and their history.
+Many projects use **Git** to track changes to those files.
+Platforms such as GitHub, GitLab and Codeberg host Git
+repositories and give people a place to discuss and review
+changes.
+
 You can explore a public repository in a browser on your phone.
 On GitHub, look for the repository’s
 [*Issues* tab](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests).
@@ -85,10 +90,13 @@ Look for **labels** such as *documentation* or *needs testing*.
 Check who’s assigned to the issue and read the latest comments.
 Someone may have started work even if the assignment is blank.
 
-Other communities use several views of the same work. In
+On GitHub, check the repository’s
+[*Projects* tab](https://docs.github.com/en/issues/planning-and-tracking-with-projects/finding-your-projects)
+for linked plans. A team can [create tasks](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-items-in-your-project/adding-items-to-your-project)
+there or add existing issues and pull requests. In
 [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects),
-for example, an issue can appear in a table, on a project
-board and on a timeline.
+the same task can appear in a table, on a board and on a
+timeline.
 
 ### Reading a Kanban board
 
@@ -120,19 +128,16 @@ computers and translate the guide.
 
 A [milestone](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones)
 can group those tasks under a shared goal, such as *Workshop
-materials ready*. A **roadmap** shows how that goal fits
-into the project’s wider plans. The
-[GitHub Projects roadmap](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout)
-shows planned work on a timeline.
+materials ready*. To see how much time the group has planned
+for each task, look at the
+[roadmap view in GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/customizing-views-in-your-project/customizing-the-roadmap-layout).
+With start and target dates set, you can read the timeline
+much like a [Gantt chart](https://www.apm.org.uk/resources/find-a-resource/gantt-chart/).
+Each horizontal bar shows when a task should start and finish.
 
-A **Gantt chart** shows each task as a horizontal bar from
-its planned start to its finish. In tools such as
-[OpenProject](https://www.openproject.org/docs/user-guide/gantt-chart/),
-lines between bars can show **dependencies**, where one task
-relies on another.
-
-You can spot the same dependency in the issue tracker. If
-*Translate the guide* says
+Two tasks scheduled one after the other might be independent.
+To find a **dependency**, look for a task that has to wait for
+another. If *Translate the guide* says
 [*Blocked by #42*](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies),
 open issue #42. You learn that testing has moved from Monday
 to Thursday. The workshop is on Friday.
@@ -175,9 +180,6 @@ use a [permanent link to the file at that commit](https://docs.github.com/en/rep
 
 ## How branches and forks work
 
-Git tracks changes to files. Hosting platforms give people
-a place to share repositories and review each other’s work.
-
 Imagine you want to correct the installation guide. You can make
 the edit on a separate branch while the published instructions
 stay as they are. If you can’t create a branch in the project’s
@@ -199,13 +201,117 @@ the branch you want the project to update. Many projects use
 `main`, but a correction to an older guide might belong on a
 branch for that version.
 
-## Reading a code review
+## Choosing an editor or IDE
 
-You can also follow a change while people are still deciding
-how it should work. Suppose a weather station goes offline
-for a day. You leave that day’s rainfall blank in the file
-you upload, but the chart shows a dry day. Someone has
-proposed a fix. How can you tell if it covers your case?
+On your computer, start with an editor you’re comfortable
+using. You might already use Visual Studio Code (VS Code),
+Vim, Neovim or Emacs. An **integrated development environment**
+(IDE), such as JetBrains’ IntelliJ IDEA, brings an editor,
+tools for running tests and a debugger together. A debugger
+lets you pause a program and inspect what it’s doing.
+
+If you find yourself switching between tools for the same
+task, look for a **plugin** or **extension**. For example,
+the [Markdown plugin in IntelliJ IDEA](https://www.jetbrains.com/help/idea/markdown.html)
+lets you preview a guide as you edit it. With the
+[Python extension for VS Code](https://code.visualstudio.com/docs/python/testing),
+you can rerun a single failing test from the editor.
+
+## Making your setup reproducible
+
+You follow the installation guide on a new computer and hit
+an error about a missing library. The author tries again and
+everything works. It turns out they installed that library
+months ago for another project.
+
+The library is a **dependency**, something the software needs
+to work. A useful check for **reproducibility** is to start
+with a clean environment. Can another person follow the guide,
+install all the dependencies and get the same result?
+
+### Virtual environments
+
+A **virtual environment** gives a project its own set of
+packages. Two projects can use different versions of the same
+library without changing the packages installed for the
+whole computer.
+
+Look in the contribution guide for the setup the project uses.
+Python’s [`venv`](https://docs.python.org/3/library/venv.html)
+keeps Python packages separate. [Conda](https://conda.org/learn/)
+can also manage the Python version itself and libraries written
+in other languages. In R, [`renv`](https://rstudio.github.io/renv/articles/renv.html)
+gives each project its own package library.
+
+How do you know what to install? A Conda project might list
+its dependencies in [`environment.yml`](https://docs.conda.io/projects/conda/en/stable/user-guide/tasks/manage-environments.html).
+A **lockfile**, such as `renv.lock` in an R project, records
+the package versions used so others can restore them.
+
+If a test runs in your terminal but your editor reports a
+missing package, check that both are using the same
+[environment](https://code.visualstudio.com/docs/python/environments)
+before installing the package again.
+
+### Containers
+
+What if the project also needs a database? A **container**
+lets you run it in isolation on your computer. You start the
+container from an **image**, a package that includes the
+database software, libraries and other files it needs.
+
+If the guide uses [Docker](https://docs.docker.com/learn/content/what-is-a-container/)
+or [Podman](https://docs.podman.io/en/latest/Introduction.html),
+check which image and settings the project recommends. A test
+that passes with a newer database might fail on the version
+the project supports. When you share your results, include
+the version you tested.
+
+## Pre-commit hooks
+
+You correct a sentence in the guide and try to commit the
+change. The commit stops with the message “Files were
+modified by this hook.”
+
+A [**pre-commit hook**](https://git-scm.com/docs/githooks)
+is a script Git can run before it creates a commit. It might
+check formatting or run a quick test. In this case, a
+formatter removed extra spaces and stopped the commit so
+you could inspect the edits. Review the file, **stage**
+the changes (select them for the next commit) and try again.
+
+[Cloning a repository](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks)
+doesn’t install its Git hooks. Check the contribution guide
+for the setup step.
+
+- Projects using the [`pre-commit` tool](https://pre-commit.com/)
+  may ask you to run `pre-commit install` once in your clone.
+- In a Node.js project, an
+  [npm `prepare` script](https://docs.npmjs.com/cli/v11/using-npm/scripts/)
+  in `package.json` can set up [Husky](https://typicode.github.io/husky/get-started.html)
+  when you install dependencies. Having a `package.json`
+  file alone doesn’t enable hooks.
+
+## Sharing and reviewing a change
+
+If you’d like feedback while you’re still working, consider
+opening a [draft pull request on GitHub](https://docs.github.com/en/pull-requests/reference/pull-requests)
+or a [draft merge request on GitLab](https://docs.gitlab.com/user/project/merge_requests/drafts/).
+A draft lets others see and discuss the change while keeping
+it from being merged. Say what’s ready to look at and where
+you’d welcome advice.
+
+> I’ve updated the Linux instructions and I’m still checking
+> the Windows steps. Does the new example make it clear
+> which folder to open?
+
+### Reading a proposed change
+
+What if you’re the one giving feedback? Suppose a weather
+station goes offline for a day. You leave that day’s rainfall
+blank in the file you upload, but the chart shows a dry day.
+Someone has proposed a fix. How can you tell if it covers
+your case?
 
 A **diff** compares two versions of a file. Look under
 [Files changed](https://docs.github.com/en/pull-requests/reference/pull-requests)
@@ -234,7 +340,7 @@ The author can add commits to the same branch.
 If you return to the review later, check the latest diff.
 The author may already have addressed your question.
 
-## Automated testing and continuous integration
+### What an automated test checks
 
 Your question also suggests a test. Suppose the tool calculates
 average rainfall for days with a recorded measurement.
@@ -251,25 +357,62 @@ suggest the tool counted Wednesday as dry. An answer of 6 mm
 would suggest it skipped Tuesday, too.
 
 An **automated test** can give the software those three readings
-and compare its answer with 3 mm. Running it again after each
-change can catch the same problem if it comes back.
+and compare its answer with 3 mm. Where the test starts matters.
+Consider [two kinds of tests](https://learn.microsoft.com/en-us/dotnet/core/testing/).
+
+- A **unit test** can check the calculation on its own, with
+  Wednesday already marked as missing.
+- An **integration test** can read the uploaded file and pass
+  the readings to the calculation. If the software turns a
+  blank cell into zero while reading the file, this test
+  can fail even when the unit test passes.
+
+## Continuous integration
 
 With [continuous integration (CI)](https://martinfowler.com/articles/continuousIntegration.html),
 contributors combine their work frequently and use automated
-checks to catch problems as changes come together. Projects
-often run checks on proposed changes before merging them.
-A check might run tests, build the software or look for broken
-links in the documentation.
+checks to catch problems as changes come together. A project
+can use [GitHub Actions](https://docs.github.com/en/actions/get-started/continuous-integration)
+or [GitLab CI/CD](https://docs.gitlab.com/ci/) to run those
+checks on a proposed change. A contributor working on Linux
+can find out that the change breaks installation on Windows.
 
-When you read the [check results](https://docs.github.com/en/pull-requests/reference/status-checks),
+Run the tests the contribution guide recommends on your own
+computer when you can. You’ll get feedback before you push.
+When you read the [CI results](https://docs.github.com/en/pull-requests/reference/status-checks),
 look at **what ran**. A green check beside *Build documentation*
 tells you the guide built successfully. Did any check try a file
 with a missing reading?
 
-If a check failed, look for the first error in its log. A failed
-download might have stopped the job before the tests ran.
-“Expected 3, got 2” gives you a different question to investigate.
-Did the software turn the blank cell into a zero?
+### Getting ready for review
+
+**You can ask for help at any stage.** Before asking someone
+to review the whole change, check the CI results for your
+latest commit. If a check fails, open its
+[log](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs)
+and find the first error. A failed download may have stopped
+the job before any tests ran.
+
+Try to reproduce the failure on your computer. Fix what you
+can, push the new commits to the same branch and check the
+results again. If you’re stuck, link to the failing check in
+the pull request and tell the maintainers what you tried.
+
+> I changed the calculation to skip missing readings. The
+> unit test passes, but the file test still says “Expected
+> 3, got 2.” I checked that Wednesday’s cell is empty. Could
+> you point me to the part that reads that column?
+
+If a check hasn’t started, read its status message. Some
+projects skip checks on drafts. On GitHub, checks on a pull
+request from a fork may [need a maintainer’s approval](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks)
+before they can run.
+
+When you’re ready for a full review, mark the draft as ready
+and follow the project’s process for requesting feedback.
+On GitHub, look for [*Ready for review*](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/changing-the-stage-of-a-pull-request).
+Summarize what you tested and flag any checks you couldn’t
+run so reviewers know where their help would be useful.
 
 ## Releases and versioning
 
