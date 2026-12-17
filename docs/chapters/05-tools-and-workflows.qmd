@@ -1,17 +1,247 @@
 # Understanding the Tools and Workflows
 
-## Anatomy of a Repository
+A classmate asks why your physics lab’s software calls a column
+`time_ms` in downloaded files. You remember the answer. The note
+on screen says the times are in milliseconds, but that note
+disappears when you download the data.
 
-## Git and Version Control
+**Which link would you send your classmate?**
 
-## GitHub, GitLab, and Other Platforms
+A link to the file shows the name. A link to the discussion
+can show why the group chose it and which alternatives they
+considered. How do you get from one to the other?
 
-## Issues, Discussions, and Pull Requests
+You can explore a public project’s files, discussions and reviews
+in a browser on your phone. Start with something you recognize
+from using the software, such as a column heading, an error
+message or a sentence from the guide.
 
-### Keeping a Record of Discussions and Decisions
+## Finding your way around a repository
 
-## Code Review
+A **repository** holds a project’s files and their history.
+Some projects keep the software, website and documentation in
+separate repositories. Follow the links from the project’s
+website to find the one you need.
 
-## Automated Testing and Continuous Integration
+The list of files can be long. Let your question guide you.
 
-## Releases and Versioning
+- **What does this project do?** Start with the `README`. It
+  often links to examples and the user guide.
+- **Where should I ask about a change?** Look for `CONTRIBUTING`.
+  It may point to a forum, a mailing list or a separate guide.
+- **What can I reuse?** Check the `LICENSE` or `COPYING` file
+  and any notices that apply to the material you want.
+- **What behavior does the project expect?** Look for
+  `CODE_OF_CONDUCT.md` and its reporting instructions.
+
+These are [common conventions](https://opensource.guide/how-to-contribute/).
+For the question about `time_ms`, try searching the repository’s
+files for that exact text. You might find it in a sample download,
+in the instructions for exporting data and in a test that checks
+the column names.
+
+## How Git keeps a history
+
+[Git](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
+is a **version control system**. It lets people work on the
+same project and compare versions of its files. When someone
+makes a **commit**, Git records a snapshot of the project and
+gives it an identifier.
+
+Which commit introduced `time_ms`? Open the sample file and look
+for its **history**. Each entry tells you who made a change,
+when and what they wrote about it.
+
+If the file has changed hundreds of times, try the **Blame**
+view on [GitHub](https://docs.github.com/en/repositories/working-with-files/using-files/viewing-and-understanding-files)
+or [GitLab](https://docs.gitlab.com/user/project/repository/files/git_blame/).
+It shows the commit that last changed each line. If the last
+edit to the heading only rearranged the columns, look further
+back in the file’s history.
+
+Read the commit message. If it mentions a review or a numbered
+issue, follow that link to see what people were trying to solve.
+
+A **branch** follows a line of development as people add commits.
+A link to the sample file on the main branch might show different
+contents next week. To share the exact version you read, use a
+[permanent link to the file at that commit](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files).
+
+## GitHub, GitLab and other platforms
+
+Git tracks changes to files. Hosting platforms give people
+a place to share repositories and review each other’s work.
+You’ll see different names for the same request.
+
+> Could someone review these changes and include them in the project?
+
+[GitHub](https://docs.github.com/en/get-started/using-github/github-flow)
+and [Codeberg](https://docs.codeberg.org/collaborating/pull-requests-and-git-flow/)
+call this a **pull request** (PR).
+[GitLab](https://docs.gitlab.com/user/project/merge_requests/)
+calls it a **merge request** (MR).
+
+Imagine you want to correct the export guide. You can make
+the edit on a separate branch while the published instructions
+stay as they are. If you can’t create a branch in the project’s
+repository, the contribution guide may ask you to work in a
+[fork](https://docs.github.com/en/pull-requests/reference/forks).
+
+A fork on a hosting platform is a copy of a repository under
+another account. You can use one to propose a single correction.
+People often call the original repository **upstream**.
+
+A **clone** is a local copy of a repository. On a computer,
+you can clone your fork and make commits offline. When you
+reconnect, a **push** sends those commits to your fork.
+Discussions and reviews stay on the hosting platform.
+
+Before submitting a change, check both ends of the request.
+The **source** is the branch with your edit. The **target** is
+the branch you want the project to update. Many projects use
+`main`, but a correction to an older guide might belong on a
+branch for that version.
+
+## Issues, discussions and pull requests
+
+What if the commit message just says “Update column headings”?
+Search the project’s conversations for `time_ms`. Try “units”
+and “download” too. People may have discussed the problem long
+before anyone suggested a name.
+
+- A **discussion** might explore how to fit the table on a
+  phone without losing the units.
+- An **issue** might track a specific task, such as giving
+  the downloaded file its own column headings.
+- A **pull request** might show the new headings and a test
+  that checks the units in the file.
+
+These records can [link to one another](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
+A project might also use its issue tracker for questions.
+Follow the project’s guide before starting a new thread.
+
+Include closed issues in your search. Read the last few
+comments to find out why each one was closed. Someone
+may have linked to a fix, pointed to an earlier report of the
+same problem or explained why the behavior will stay as it is.
+
+### Keeping a record of discussions and decisions
+
+You find a comment explaining why the unit needs to stay in
+the file. **Send your classmate a link to that comment.** It
+can save them a long search through the whole discussion.
+
+Where should that explanation live if the group wants to use
+the same rule for every download? The project’s guide or wiki
+can hold the rule and a link to the original discussion. The
+issue can link back to the guide. That way, the next person
+adding a column can find the rule even if they’ve never heard
+of `time_ms`.
+
+## Reading a code review
+
+You can also follow a change while people are still deciding
+how it should work. Suppose a weather station goes offline
+for a day. You leave that day’s rainfall blank in the file
+you upload, but the chart shows a dry day. Someone has
+proposed a fix. How can you tell if it covers your case?
+
+A **diff** compares two versions of a file. Look under
+[Files changed](https://docs.github.com/en/pull-requests/reference/pull-requests)
+in a GitHub pull request or
+[Changes](https://docs.gitlab.com/user/project/merge_requests/changes/)
+in a GitLab merge request. A minus sign marks a line being
+removed. A plus sign marks a line being added.
+
+The proposed fix includes this edit to the guide.
+
+```text
+- We skip missing readings.
++ Leave missing values blank.
+```
+
+What would you enter if the station was working and no rain
+fell? You can review the instructions from a user’s perspective
+even if you’ve never read the code.
+
+> Could we show a dry day and a day with no reading side by
+> side? I’d like to see when to enter zero and when to leave
+> the cell empty.
+
+A reviewer can [leave a comment, request changes or approve the proposal](https://docs.github.com/en/pull-requests/reference/pull-request-reviews).
+The author can add commits to the same branch.
+If you return to the review later, check the latest diff.
+The author may already have addressed your question.
+
+## Automated testing and continuous integration
+
+Your question also suggests a test. Suppose the tool calculates
+average rainfall for days with a recorded measurement.
+
+| Day | Reading |
+|:----|:--------|
+| Monday | 6 mm |
+| Tuesday | 0 mm |
+| Wednesday | No reading |
+
+The expected average is **3 mm**. Tuesday counts as a day
+with a measurement. Wednesday doesn’t. An answer of 2 mm would
+suggest the tool counted Wednesday as dry. An answer of 6 mm
+would suggest it skipped Tuesday, too.
+
+An **automated test** can give the software those three readings
+and compare its answer with 3 mm. Running it again after each
+change can catch the same problem if it comes back.
+
+With [continuous integration (CI)](https://martinfowler.com/articles/continuousIntegration.html),
+contributors combine their work frequently and use automated
+checks to catch problems as changes come together. Projects
+often run checks on proposed changes before merging them.
+A check might run tests, build the software or look for broken
+links in the documentation.
+
+When you read the [check results](https://docs.github.com/en/pull-requests/reference/status-checks),
+look at **what ran**. A green check beside *Build documentation*
+tells you the guide built successfully. Did any check try a file
+with a missing reading?
+
+If a check failed, look for the first error in its log. A failed
+download might have stopped the job before the tests ran.
+“Expected 3, got 2” gives you a different question to investigate.
+Did the software turn the blank cell into a zero?
+
+## Releases and versioning
+
+The reviewer approves the fix, the tests pass, and a maintainer
+**merges** the change into the target branch. You try the same
+file again. The average is still 2 mm.
+
+**Which version are you using?**
+
+A project can merge a change today and publish a **release**
+weeks later. A **tag** gives a name to a particular point in
+the Git history. Projects often use tags to mark the commits
+they release.
+
+Suppose the [release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+for version 2.4.1 mention the rainfall fix. Your university lab
+still has 2.4.0. Someone asking about the same result in the
+forum would benefit from a link to those notes.
+
+Some projects follow [Semantic Versioning](https://semver.org/).
+Once a project has a stable public interface, its version number
+can tell you what to expect. Starting from 2.4.0, a compatible
+bug fix could become 2.4.1, a compatible new feature 2.5.0,
+and a change that breaks compatibility 3.0.0.
+
+What counts as breaking compatibility? If the project promises
+to keep its export format stable, renaming `time_ms` could break
+every script that looks for that column. Other projects use
+dates or their own numbering systems. Check the release notes
+for the change you care about.
+
+Sometimes the most useful contribution is connecting two people
+who found the same problem months apart. Other times, there’s
+still work to do. How can you tell where your help would make
+a difference? We’ll explore that in
+[Making Meaningful Contributions](06-meaningful-contributions.qmd).

@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
 
-*This book is in development. The first four chapters and a selection of [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 5–12 and the other appendices are outlines.*
+*This book is in development. The first five chapters and a selection of [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 6–12 and the other appendices are outlines.*
 
 ::: {.content-visible when-format="html"}
 ::: {.fc-actions}
@@ -84,6 +84,8 @@ how people get to know a project and introduce it to others.
 looks at how people learn to work together and respect each other’s time.
 [Communication and Collaboration](chapters/04-communication-and-collaboration.qmd)
 shows how to ask for help, give feedback, and work through a disagreement.
+[Understanding the Tools and Workflows](chapters/05-tools-and-workflows.qmd)
+shows how to trace a change from the first discussion to the version you use.
 
 You can follow the examples on a phone or read the PDF offline.
 
