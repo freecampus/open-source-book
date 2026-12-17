@@ -29,7 +29,8 @@ book:
     - chapters/09-healthy-communities.qmd
     - chapters/10-governance-and-organizations.qmd
     - chapters/11-economics-of-open-source.qmd
-    - chapters/12-growing-through-open-source.qmd
+    - chapters/12-best-practices.qmd
+    - chapters/13-growing-through-open-source.qmd
   appendices:
     - appendices/glossary.qmd
     - appendices/contribution-checklist.qmd

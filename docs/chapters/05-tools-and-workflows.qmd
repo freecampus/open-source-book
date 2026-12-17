@@ -159,6 +159,11 @@ same project and compare versions of its files. When someone
 makes a **commit**, Git records a snapshot of the project and
 gives it an identifier.
 
+Before you make your own commit, see
+[Git best practices](12-best-practices.qmd#git-best-practices)
+for advice on choosing which files belong in it and what to
+do if you accidentally include a large file.
+
 Open the guide’s source file and look for its **history**.
 Each entry tells you who made a change, when and what they
 wrote about it.

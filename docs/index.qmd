@@ -1,6 +1,6 @@
 # Preface {.unnumbered}
 
-*This book is in development. The first five chapters and a selection of [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 6–12 and the other appendices are outlines.*
+*This book is in development. Chapters 1–5, [chapter 12](chapters/12-best-practices.qmd) and a selection of [recommended readings](appendices/recommended-reading.qmd) are available. Chapters 6–11, chapter 13 and the other appendices are outlines.*
 
 ::: {.content-visible when-format="html"}
 ::: {.fc-actions}
@@ -86,6 +86,11 @@ looks at how people learn to work together and respect each other’s time.
 shows how to ask for help, give feedback, and work through a disagreement.
 [Understanding the Tools and Workflows](chapters/05-tools-and-workflows.qmd)
 shows how to trace a change from the first discussion to the version you use.
+
+When you’re ready to work on the code, you can go straight to
+[Software Engineering Best Practices](chapters/12-best-practices.qmd).
+It covers what to put in a commit, how to track down a bug and how to
+tell whether a change makes the software faster.
 
 You can follow the examples on a phone or read the PDF offline.
 
