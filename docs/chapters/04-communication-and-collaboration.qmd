@@ -40,6 +40,22 @@ it and explain where your situation differs. GitHub’s
 [Open Source Guides](https://opensource.guide/how-to-contribute/)
 offer more examples of how to give people enough context to help.
 
+In a chat channel on Discord, Slack, or a similar platform,
+post a new topic directly in the channel.
+
+Would someone need to read an earlier message to understand
+yours? If so, reply in its **thread**, a conversation attached
+to that message. If there’s no thread yet, start one from the
+original message. This keeps follow-up questions, answers,
+and updates together so people can follow one discussion
+even when several are happening at once.
+
+In a forum, such as a
+[Discord forum channel](https://support.discord.com/hc/en-us/articles/6208479917079-Forum-Channels-FAQ),
+give each new topic its own post with a descriptive title.
+If a post already covers your topic, reply there so others
+can find the whole discussion in one place.
+
 If a mentor answered a similar question, you might be tempted
 to write to them directly. Asking in public gives other people
 a chance to help. Send a direct message only if the person

@@ -1,5 +1,22 @@
 # Recommended Reading
 
+## Where can you practice reviewing a change?
+
+GitHub’s [Hello World tutorial](https://docs.github.com/en/get-started/using-github/hello-world)
+walks you through a small edit in your own repository. You’ll need a
+GitHub account and a browser. Before you merge the change, look at the
+two versions of the file. Can you tell what will change just by reading
+the lines marked with a plus or minus sign?
+
+To see how Git keeps track of those versions, open
+[*Pro Git*](https://git-scm.com/book/en/v2) by Scott Chacon and Ben Straub.
+The diagrams in [Branches in a Nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+show what happens to two branches when you add a commit to one of them.
+
+If you have a computer and want to try Git from the command line,
+Software Carpentry’s [Version Control with Git](https://swcarpentry.github.io/git-novice/)
+includes a lesson on [exploring a file’s history](https://swcarpentry.github.io/git-novice/05-history.html).
+
 ## How can you disagree and still work together?
 
 Marshall B. Rosenberg’s [*Nonviolent Communication: A Language of Life*](https://nonviolentcommunication.com/product/nvc/)

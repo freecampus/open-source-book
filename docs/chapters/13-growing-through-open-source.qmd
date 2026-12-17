@@ -1,5 +1,10 @@
 # Growing Through Open Source
 
+---
+aliases:
+  - 12-growing-through-open-source.html
+---
+
 ## Developing Sustainable Habits
 
 ## Learning Through Collaboration

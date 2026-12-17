@@ -1,0 +1,327 @@
+# Software Engineering Best Practices
+
+A contributor fixes a spelling mistake in a chart. The pull
+request changes 84 files. Where did the other 83 come from?
+
+Building the guide regenerated every chart, each with a new
+timestamp. Now the reviewer has to work out which images
+changed on purpose. Everyone who downloads the full history
+gets another set of charts.
+
+**Whose work gets easier if we do this?** That question can
+help you decide which engineering practices to use, whether
+you’re preparing a change for review or tracking down a
+surprising result a year later.
+
+## Git best practices
+
+A good commit gives someone a change they can understand, test
+and, if necessary, undo on its own. A fix and the test that
+demonstrates it usually belong together. Reformatting a dozen
+unrelated files makes the fix harder to find.
+
+### Check what you’re about to commit
+
+On a computer, you can inspect the changes in your editor’s
+Git view or use two commands in a terminal.
+
+- [`git status`](https://git-scm.com/docs/git-status) lists
+  changes you’ve selected for the next commit, changes you
+  haven’t selected and, by default, untracked files or folders
+  that Git hasn’t been told to ignore.
+- [`git diff --staged`](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository)
+  shows what you’ve selected, or **staged**. If you edited a
+  line after staging it, the earlier version of that line can
+  still be the one about to go into the commit.
+
+For the chart correction, check how the project publishes its
+guide. If the website builds the charts from source, the only
+file you need to commit might be the one containing the label.
+If the project keeps the finished images in Git, include the
+corrected chart and check why the others changed.
+
+Follow the project’s conventions for
+[commit messages](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project).
+“Correct the spelling of February on the rainfall chart” tells
+a future reader which change to look for. “Fix review comments”
+requires them to find the review first.
+
+### Large files and binary files
+
+**Size and format cause different problems.** A small PNG icon
+is a binary file. Git can store it, but an ordinary
+[line-by-line comparison](https://git-scm.com/book/en/v2/Customizing-Git-Git-Attributes)
+may tell a reviewer only that the file changed. A preview of
+the old and new icons helps. A text file with millions of
+measurements can take a long time to download even though
+Git can show which lines changed.
+
+Suppose you’re testing a tool that reads sound recordings.
+The bug occurs in the first second of a two-hour recording.
+Could a short clip you made yourself reproduce it? A small
+sample can make the test easier to run for everyone,
+especially people on slow connections.
+
+When the full file matters, ask where the project stores large
+assets. Some use [Git Large File Storage (Git LFS)](https://git-lfs.com/).
+Git stores a small pointer, and the file itself lives in
+separate storage. Other projects keep datasets in an archive
+and document how to download the version used in the tests.
+
+### If you included a large file by mistake
+
+**How far did the file get?** That determines what to do next.
+
+- **Staged.** If you just added a new file called `a.wav`,
+  [`git restore --staged a.wav`](https://git-scm.com/docs/git-restore)
+  removes it from the next commit and keeps your local copy.
+- **Committed locally.** Pause before pushing. Removing the
+  file in a later commit leaves the original in
+  [Git’s history](https://git-scm.com/book/en/v2/Git-Internals-Maintenance-and-Data-Recovery).
+  A full clone will still download it. If you added it in your
+  most recent unpublished commit, you can stop tracking it
+  and
+  [amend that commit](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
+  to leave the file out.
+- **Already shared.** Tell the maintainers which file and
+  commit are involved. Rewriting shared history changes
+  commit identifiers and can disrupt other people’s work.
+  A [force push](https://git-scm.com/docs/git-push) can also
+  overwrite commits someone else has added. Agree on a plan
+  with the people using the branch first.
+
+If the project regularly generates files that should stay
+local, check its [`.gitignore`](https://git-scm.com/docs/gitignore).
+An ignore rule helps keep untracked files out of future
+commits. It has no effect on files Git already tracks.
+
+### When two people change the same lines
+
+A [merge conflict](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+means Git needs help combining changes. Suppose you updated
+the units in a chart label while someone else translated it.
+Accepting either version as it stands would lose the other
+person’s work.
+
+Read both changes, combine the translated label with the
+correct units and preview the chart. If you’re unsure which
+unit the translation describes, ask in the pull request
+before resolving the conflict.
+
+## Coding style and readability
+
+Open a nearby file before you write a new one. How does the
+project name things? How does it report errors? Look for its
+style guide and use the formatter the project recommends.
+Even [Python’s style guide](https://peps.python.org/pep-0008/)
+gives priority to conventions in the project you’re editing.
+
+A formatter can fix indentation. It takes a reader to notice
+that `delay` might mean seconds in one place and milliseconds
+in another. A name such as `delay_ms` makes the unit visible
+where someone uses the value.
+
+### When conditions get too deeply nested
+
+Imagine a program that sends a weather alert when a valid
+wind reading exceeds a limit. Here’s the logic in pseudocode,
+so you can follow it without knowing a particular language.
+
+```text
+if reading exists:
+  if reading is valid:
+    if wind > limit:
+      send alert
+```
+
+To find out when the alert goes out, you have to keep three
+conditions in mind. A [**guard clause**](https://refactoring.com/catalog/replaceNestedConditionalWithGuardClauses.html)
+handles a case early and leaves the rest of the function
+easier to follow.
+
+```text
+if reading is missing:
+  return
+if reading is invalid:
+  return
+
+if wind > limit:
+  send alert
+```
+
+Here, `return` ends the function for this reading. The last
+two lines now show the rule for sending the alert.
+
+“Never nest” is a useful reminder to look again when the
+indentation keeps growing. A short nested condition can be
+perfectly clear. Before introducing an early return, check
+what happens after the original block. If the function also
+records rejected readings, returning early could silently
+skip that work.
+
+## Using SOLID to think about design
+
+A project imports observations from a telescope. A second
+observatory wants to use the same analysis, but its instrument
+writes a different file format. How much of the software
+should have to change?
+
+[SOLID](https://blog.cleancoder.com/uncle-bob/2020/10/18/Solid-Relevance.html)
+is a set of five design principles often used in object-oriented
+programming. Each gives you a question to ask about the change.
+Here, a **reader** is the part of the program that turns a file
+into observations. Its **interface** describes what other parts
+of the program can ask it to do and what they can expect back.
+
+### What needs to change together?
+
+**Single responsibility.** The instrument team decides how
+to store observations. Astronomers decide how to analyze them.
+If a new file format forces you to edit the calculations, two
+independent reasons for change have become tangled. Keeping
+file reading separate lets each group change its own rules.
+
+**Open/closed.** Could you add a reader for the second format
+while leaving the tested analysis code alone? The analysis
+can be open to new sources of data while its existing logic
+stays stable.
+
+### Can one reader replace another?
+
+**Liskov substitution.** Suppose the interface promises to
+return angles in degrees. A reader that returns radians can
+produce plausible numbers and still give the wrong result.
+Both readers need to honor the same
+[behavioral contract](https://www.cs.cmu.edu/~wing/publications/LiskovWing94.pdf).
+One way to check is to store the same observation in both
+formats and verify that each reader returns the same angle.
+
+**Interface segregation.** The analysis only needs to read
+observations. If the interface also requires every reader to
+save changes, someone writing a reader for a read-only archive
+has to invent a way to handle a request that makes no sense.
+Keep reading and writing separate for callers that need only
+one of them.
+
+### Who chooses the reader?
+
+**Dependency inversion.** The analysis can describe the
+operation it needs, such as “give me the next observation.”
+Another part of the program can choose which reader provides
+that operation. The analysis then depends on that small
+interface and the readers implement it. For a test, you can
+supply a handful of observations from memory.
+
+You might use just one of these ideas in a contribution.
+If a project has one file format and a short, clear reader,
+a request to correct a unit conversion is a good reason to
+add a test. A redesign deserves a separate discussion about
+what it would make easier.
+
+## Debugging a surprising result
+
+An audio tool reports a recording’s **peak amplitude**, the
+largest distance a sample reaches from zero. You can see a
+large downward spike in the waveform, but the tool reports
+a much smaller peak.
+
+**Can you make the problem small enough to solve by hand?**
+[Software Carpentry’s guide to debugging](https://swcarpentry.github.io/python-novice-inflammation/11-debugging.html)
+suggests trying simpler inputs. On a computer, try a short
+recording or a test that supplies just a few sample values.
+You can work through the reasoning here on paper.
+
+| Samples | Expected peak | Tool reports |
+|:--------|--------------:|-------------:|
+| 3, 8    | 8 | 8 |
+| −8, 3   | 8 | 3 |
+| −3, −8  | 8 | −3 |
+
+The last result is especially helpful. A distance from zero
+can’t be negative. The tool seems to be choosing the largest
+signed value. That’s a **hypothesis** you can check.
+
+Set a [**breakpoint**](https://code.visualstudio.com/docs/debugtest/debugging)
+in a debugger to pause the program just before it chooses
+the peak. Inspect the samples. If −8 has already disappeared,
+move the breakpoint earlier, to where the program reads the
+recording.
+
+If the program receives −8 and 3 and picks 3, check the order
+of operations. Taking the absolute value of the largest sample
+still gives 3. Taking the absolute value of **each** sample
+first gives 8 and 3, so the peak is 8.
+
+Once you find the cause, turn the small example into a
+**regression test** that will catch the bug if it returns.
+Watch it fail on the original code, then pass after the fix.
+Keep the positive example too. It protects behavior that
+already worked.
+
+### When did it start?
+
+If an older version worked, the same test can help you
+search the project’s history. [`git bisect`](https://git-scm.com/docs/git-bisect)
+picks a commit between a known working version and a failing
+one. You run the test and tell Git the result. Each answer
+narrows the search until you find the change that introduced
+the failure.
+
+This works best when the test gives a consistent answer.
+If it passes and fails on the same version, investigate
+that variation first. Otherwise, a single misleading result
+can send the search in the wrong direction.
+
+## Performance and profiling
+
+A research group waits ten seconds for a report with twelve
+monthly charts. Someone suggests rewriting the calculation
+of the monthly averages. **How much time could that save?**
+
+A [**benchmark**](https://nnethercote.github.io/perf-book/benchmarking.html)
+measures a specific task under repeatable conditions.
+For this group, the task starts when someone requests the
+report and ends when all twelve charts are ready. Use an
+input about the size the group usually works with.
+
+A [**profiler**](https://nnethercote.github.io/perf-book/profiling.html)
+helps you find where a program spends time or uses memory.
+Suppose you measure the following times for one run, with
+each step finishing before the next begins.
+
+| Step | Time |
+|:-----|-----:|
+| Read the data | 8.0 s |
+| Calculate averages | 0.2 s |
+| Draw the charts | 1.8 s |
+
+Even if the calculation took no time at all, the report
+would still take 9.8 seconds. Looking more closely at the
+first step, you find that the program reads the entire
+file once for each month.
+
+### Avoiding premature optimization
+
+[Premature optimization](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#rper-knuth)
+means spending effort on a performance improvement before
+you know it will help. Here, reading the file once looks
+promising. Keeping the whole dataset in memory, though,
+could make the report unusable on a laptop with little RAM.
+
+A useful experiment would be to read the file once and
+keep a running total and count for each month. Before
+suggesting the change, check three things.
+
+- **Correctness.** Do the monthly results still match,
+  including months with missing readings?
+- **Speed.** Run both versions several times on the same
+  computer with the same input. Compare the full report
+  times and mention how much they varied.
+- **Memory.** Check the highest memory use during each run.
+  Would the new version still work on the machines people
+  use?
+
+Share enough detail for another contributor to repeat the
+comparison. If the difference is smaller than the variation
+between runs, say so. That finding may give the group a good
+reason to keep the simpler code.
