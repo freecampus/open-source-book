@@ -34,18 +34,27 @@ to follow.
 proposal is in a public discussion, reply there. Someone who
 joins weeks later can see why the units matter.
 
-On Discord, Slack, and similar platforms, a **thread** is a
-conversation attached to a message. If someone suggests a
-shorter column heading in a busy channel, reply in the
-existing thread or start one from the original message.
-This keeps the discussion about units together and makes
-other questions in the channel easier to find.
-
 For a new question, search the public channel the project
 recommends. If you find an answer that almost works, link to
 it and explain where your situation differs. GitHub’s
 [Open Source Guides](https://opensource.guide/how-to-contribute/)
 offer more examples of how to give people enough context to help.
+
+In a chat channel on Discord, Slack, or a similar platform,
+post a new topic directly in the channel.
+
+Would someone need to read an earlier message to understand
+yours? If so, reply in its **thread**, a conversation attached
+to that message. If there’s no thread yet, start one from the
+original message. This keeps follow-up questions, answers,
+and updates together so people can follow one discussion
+even when several are happening at once.
+
+In a forum, such as a
+[Discord forum channel](https://support.discord.com/hc/en-us/articles/6208479917079-Forum-Channels-FAQ),
+give each new topic its own post with a descriptive title.
+If a post already covers your topic, reply there so others
+can find the whole discussion in one place.
 
 If a mentor answered a similar question, you might be tempted
 to write to them directly. Asking in public gives other people
